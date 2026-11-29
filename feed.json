@@ -1,7 +1,7 @@
 {
  "version": 1,
  "season": 2027,
- "generatedAt": "2026-11-29T14:58:38+09:00",
+ "generatedAt": "2026-11-29T21:00:19+09:00",
  "nextUrl": null,
  "companies": [
   {
@@ -14710,6 +14710,27 @@
    "category": "digital",
    "brand": "final",
    "officialUrl": "https://final-inc.com/pages/happy-bag2027",
+   "verifiedAt": "2026-11-29"
+  },
+  {
+   "id": "mos-2027-【ブラックフライデー】鰻重バーガー入ライスバーガー",
+   "companyId": "mos",
+   "name": "【ブラックフライデー】鰻重バーガー入 ライスバーガー福袋",
+   "price": 6980,
+   "contents": "鰻重バーガー入りライスバーガー",
+   "channel": "ネット",
+   "startAt": null,
+   "startTime": null,
+   "endAt": null,
+   "endTime": null,
+   "resultAt": null,
+   "saleAt": null,
+   "saleTime": null,
+   "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": null,
+   "officialUrl": "https://www.mos.jp/",
    "verifiedAt": "2026-11-29"
   }
  ]
