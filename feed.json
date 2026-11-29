@@ -1,7 +1,7 @@
 {
  "version": 1,
  "season": 2027,
- "generatedAt": "2026-11-29T11:00:14+09:00",
+ "generatedAt": "2026-11-29T12:00:16+09:00",
  "nextUrl": null,
  "companies": [
   {
@@ -9,1407 +9,1648 @@
    "name": "マクドナルド",
    "genre": "飲食",
    "color": "#f6c244",
-   "officialUrl": "https://www.mcdonalds.co.jp/campaign/lb-2027-fgvi2/"
+   "officialUrl": "https://www.mcdonalds.co.jp/campaign/lb-2027-fgvi2/",
+   "category": "restaurant"
   },
   {
    "id": "lotteria",
    "name": "ロッテリア",
    "genre": "飲食",
    "color": "#d33a3a",
-   "officialUrl": "https://www.lotteria.jp/campaign/"
+   "officialUrl": "https://www.lotteria.jp/campaign/",
+   "category": "restaurant"
   },
   {
    "id": "starbucks",
    "name": "スターバックス",
    "genre": "飲食",
    "color": "#25774a",
-   "officialUrl": "https://www.starbucks.co.jp/youkou/luckybag/"
+   "officialUrl": "https://www.starbucks.co.jp/youkou/luckybag/",
+   "category": "restaurant"
   },
   {
    "id": "misterdonut",
    "name": "ミスタードーナツ",
    "genre": "飲食",
    "color": "#b8737a",
-   "officialUrl": "https://www.misterdonut.jp/m_menu/goods/"
+   "officialUrl": "https://www.misterdonut.jp/m_menu/goods/",
+   "category": "restaurant"
   },
   {
    "id": "disneystore",
    "name": "ディズニーストア",
    "genre": "その他",
    "color": "#1d4f9c",
-   "officialUrl": "https://store.disney.co.jp/goods/4550586611887.html"
+   "officialUrl": "https://store.disney.co.jp/goods/4550586611887.html",
+   "category": "hobby"
   },
   {
    "id": "threecoins",
    "name": "3COINS",
    "genre": "その他",
    "color": "#2f6f5e",
-   "officialUrl": "https://www.palcloset.jp/display/item/2626-CSHAPPYBOX/"
+   "officialUrl": "https://www.palcloset.jp/display/item/2626-CSHAPPYBOX/",
+   "category": "living"
   },
   {
    "id": "krispykreme",
    "name": "クリスピー・クリーム・ドーナツ",
    "genre": "飲食",
    "color": "#006341",
-   "officialUrl": "https://krispykreme.jp/news/16675/"
+   "officialUrl": "https://krispykreme.jp/news/16675/",
+   "category": "food"
   },
   {
    "id": "kfc",
    "name": "ケンタッキー",
    "genre": "飲食",
    "color": "#c8102e",
-   "officialUrl": "https://japan.kfc.co.jp/news_release"
+   "officialUrl": "https://japan.kfc.co.jp/news_release",
+   "category": "restaurant"
   },
   {
    "id": "mos",
    "name": "モスバーガー",
    "genre": "飲食",
    "color": "#2f7d32",
-   "officialUrl": "https://www.mos.jp/"
+   "officialUrl": "https://www.mos.jp/",
+   "category": "restaurant"
   },
   {
    "id": "tullys",
    "name": "タリーズコーヒー",
    "genre": "飲食",
    "color": "#7b3f2a",
-   "officialUrl": "https://www.tullys.co.jp/company/pressrelease/"
+   "officialUrl": "https://www.tullys.co.jp/company/pressrelease/",
+   "category": "restaurant"
   },
   {
    "id": "doutor",
    "name": "ドトールコーヒー",
    "genre": "飲食",
    "color": "#5b3a29",
-   "officialUrl": "https://www.doutor.co.jp/dcs/campaign/2027_fukubukuro/index.html?utm_source=pr&utm_medium=official&utm_campaign=pr2027fuku"
+   "officialUrl": "https://www.doutor.co.jp/dcs/campaign/2027_fukubukuro/index.html?utm_source=pr&utm_medium=official&utm_campaign=pr2027fuku",
+   "category": "restaurant"
   },
   {
    "id": "baskin",
    "name": "サーティワン",
    "genre": "飲食",
    "color": "#e5509a",
-   "officialUrl": "https://www.31ice.co.jp/contents/topics/"
+   "officialUrl": "https://www.31ice.co.jp/contents/topics/",
+   "category": "food"
   },
   {
    "id": "komeda",
    "name": "コメダ珈琲店",
    "genre": "飲食",
    "color": "#8a5a34",
-   "officialUrl": "https://www.komeda.co.jp/"
+   "officialUrl": "https://www.komeda.co.jp/",
+   "category": "restaurant"
   },
   {
    "id": "kaldi",
    "name": "カルディ",
    "genre": "その他",
    "color": "#c0392b",
-   "officialUrl": "https://www.kaldi.co.jp/ec/ext/fukubukuro2027.html"
+   "officialUrl": "https://www.kaldi.co.jp/ec/ext/fukubukuro2027.html",
+   "category": "food"
   },
   {
    "id": "muji",
    "name": "無印良品",
    "genre": "その他",
    "color": "#756556",
-   "officialUrl": "https://www.muji.com/jp/ja/special-feature/fukukan/"
+   "officialUrl": "https://www.muji.com/jp/ja/special-feature/fukukan/",
+   "category": null
   },
   {
    "id": "yodobashi",
    "name": "ヨドバシカメラ",
    "genre": "家電",
    "color": "#3a6fd8",
-   "officialUrl": "https://www.yodobashi.com/"
+   "officialUrl": "https://www.yodobashi.com/",
+   "category": null
   },
   {
    "id": "biccamera",
    "name": "ビックカメラ",
    "genre": "家電",
    "color": "#e8731a",
-   "officialUrl": "https://www.biccamera.com/bc/c/sale/special/fukubako/index.html"
+   "officialUrl": "https://www.biccamera.com/bc/c/sale/special/fukubako/index.html",
+   "category": "digital"
   },
   {
    "id": "nojima",
    "name": "ノジマ",
    "genre": "家電",
    "color": "#1f9d55",
-   "officialUrl": "https://www.nojima.co.jp/campaign/lucky-bag/"
+   "officialUrl": "https://www.nojima.co.jp/campaign/lucky-bag/",
+   "category": "digital"
   },
   {
    "id": "edion",
    "name": "エディオン",
    "genre": "家電",
    "color": "#d6336c",
-   "officialUrl": "https://www.edion.com/special.html?identificationid=hbsale"
+   "officialUrl": "https://www.edion.com/special.html?identificationid=hbsale",
+   "category": "digital"
   },
   {
    "id": "joshin",
    "name": "ジョーシン",
    "genre": "家電",
    "color": "#0b5cab",
-   "officialUrl": "https://joshinweb.jp/fukuhatu.html"
+   "officialUrl": "https://joshinweb.jp/fukuhatu.html",
+   "category": "digital"
   },
   {
    "id": "deandeluca",
    "name": "DEAN & DELUCA",
    "genre": "飲食",
    "color": "#1f1f1f",
-   "officialUrl": "https://www.deandeluca.co.jp/contents/special/detail/happy-bag"
+   "officialUrl": "https://www.deandeluca.co.jp/contents/special/detail/happy-bag",
+   "category": "food"
   },
   {
    "id": "yakinikuking",
    "name": "焼肉きんぐ",
    "genre": "飲食",
    "color": "#b3121b",
-   "officialUrl": "https://www.yakiniku-king.jp/lp/fukubukuro2027/"
+   "officialUrl": "https://www.yakiniku-king.jp/lp/fukubukuro2027/",
+   "category": "restaurant"
   },
   {
    "id": "jollypasta",
    "name": "ジョリーパスタ",
    "genre": "飲食",
    "color": "#c8102e",
-   "officialUrl": "https://www.jolly-pasta.co.jp/"
+   "officialUrl": "https://www.jolly-pasta.co.jp/",
+   "category": "restaurant"
   },
   {
    "id": "familymart",
    "name": "ファミリーマート",
    "genre": "その他",
    "color": "#00a040",
-   "officialUrl": "https://www.family.co.jp/company/news_releases/2026/20261106_01.html"
+   "officialUrl": "https://www.family.co.jp/company/news_releases/2026/20261106_01.html",
+   "category": "other"
   },
   {
    "id": "stmiya",
    "name": "ステーキ宮",
    "genre": "飲食",
    "color": "#8b2b1f",
-   "officialUrl": "https://www.colowide.co.jp/datafile_new/pr_news_pdf_file_3098.pdf"
+   "officialUrl": "https://www.colowide.co.jp/datafile_new/pr_news_pdf_file_3098.pdf",
+   "category": "restaurant"
   },
   {
    "id": "kourakuen",
    "name": "幸楽苑",
    "genre": "飲食",
    "color": "#d7261e",
-   "officialUrl": "https://www.kourakuen.co.jp/news/927"
+   "officialUrl": "https://www.kourakuen.co.jp/news/927",
+   "category": "restaurant"
   },
   {
    "id": "kappasushi",
    "name": "かっぱ寿司",
    "genre": "飲食",
    "color": "#1a7a35",
-   "officialUrl": "https://www.kappasushi.jp/2027/kappa-no-fukubukuro"
+   "officialUrl": "https://www.kappasushi.jp/2027/kappa-no-fukubukuro",
+   "category": "restaurant"
   },
   {
    "id": "afternoontea",
    "name": "アフタヌーンティー",
    "genre": "その他",
    "color": "#6b4f3a",
-   "officialUrl": "https://www.afternoon-tea.net/article/tearoom-campaign/newyearsbag2027/"
+   "officialUrl": "https://www.afternoon-tea.net/article/tearoom-campaign/newyearsbag2027/",
+   "category": "restaurant"
   },
   {
    "id": "ueshima",
    "name": "上島珈琲店",
    "genre": "飲食",
    "color": "#5a3a22",
-   "officialUrl": "https://www.ueshima-coffee-ten.jp/news/information/happybag2027-1/"
+   "officialUrl": "https://www.ueshima-coffee-ten.jp/news/information/happybag2027-1/",
+   "category": "restaurant"
   },
   {
    "id": "karubitaisho",
    "name": "カルビ大将",
    "genre": "飲食",
    "color": "#7a1f12",
-   "officialUrl": "https://fuku-atom.com/"
+   "officialUrl": "https://fuku-atom.com/",
+   "category": "restaurant"
   },
   {
    "id": "ootoya",
    "name": "大戸屋",
    "genre": "飲食",
    "color": "#2f4f2f",
-   "officialUrl": "https://prtimes.jp/main/html/rd/p/000000404.000017712.html"
+   "officialUrl": "https://prtimes.jp/main/html/rd/p/000000404.000017712.html",
+   "category": "restaurant"
   },
   {
    "id": "wendys",
    "name": "ウェンディーズ・ファーストキッチン",
    "genre": "飲食",
    "color": "#a3131f",
-   "officialUrl": "https://wendys-firstkitchen.co.jp/news/?nwid=1369"
+   "officialUrl": "https://wendys-firstkitchen.co.jp/news/?nwid=1369",
+   "category": "restaurant"
   },
   {
    "id": "cocos",
    "name": "ココス",
    "genre": "飲食",
    "color": "#9e1b32",
-   "officialUrl": "https://www.cocos-jpn.co.jp/luckybag2027/"
+   "officialUrl": "https://www.cocos-jpn.co.jp/luckybag2027/",
+   "category": "restaurant"
   },
   {
    "id": "pronto",
    "name": "プロント",
    "genre": "飲食",
    "color": "#1d3b6e",
-   "officialUrl": "https://www.pronto.co.jp/special/pandorobo-anime/"
+   "officialUrl": "https://www.pronto.co.jp/special/pandorobo-anime/",
+   "category": "restaurant"
   },
   {
    "id": "pisola",
    "name": "ピソラ",
    "genre": "飲食",
    "color": "#7b2d26",
-   "officialUrl": "https://pisola.jp/fukubukuro2027-2"
+   "officialUrl": "https://pisola.jp/fukubukuro2027-2",
+   "category": "restaurant"
   },
   {
    "id": "crie",
    "name": "カフェ・ド・クリエ",
    "genre": "飲食",
    "color": "#5b3a29",
-   "officialUrl": "https://c-united.co.jp/crie/campaign/2026-winter/"
+   "officialUrl": "https://c-united.co.jp/crie/campaign/2026-winter/",
+   "category": "restaurant"
   },
   {
    "id": "matsuya",
    "name": "松屋",
    "genre": "飲食",
    "color": "#8a5a00",
-   "officialUrl": "https://e-shop.matsuyafoods.co.jp/products/fuku-k2027"
+   "officialUrl": "https://e-shop.matsuyafoods.co.jp/products/fuku-k2027",
+   "category": "restaurant"
   },
   {
    "id": "maruyamacoffee",
    "name": "丸山珈琲",
    "genre": "飲食",
    "color": "#3e2a1e",
-   "officialUrl": "https://shop.maruyamacoffee.com/blogs/feature/15409"
+   "officialUrl": "https://shop.maruyamacoffee.com/blogs/feature/15409",
+   "category": "food"
   },
   {
    "id": "nanas",
    "name": "nana's green tea",
    "genre": "飲食",
    "color": "#3d6b35",
-   "officialUrl": "https://www.nanasgreentea.com/pages/2027fukubukuro"
+   "officialUrl": "https://www.nanasgreentea.com/pages/2027fukubukuro",
+   "category": "restaurant"
   },
   {
    "id": "kuzefuku",
    "name": "久世福商店",
    "genre": "その他",
    "color": "#3b2f2f",
-   "officialUrl": "https://kuzefuku.com/?p=117855"
+   "officialUrl": "https://kuzefuku.com/?p=117855",
+   "category": "food"
   },
   {
    "id": "papabubble",
    "name": "PAPABUBBLE",
    "genre": "その他",
    "color": "#ad1457",
-   "officialUrl": "https://papabubble.co.jp/pages/2027happybag"
+   "officialUrl": "https://papabubble.co.jp/pages/2027happybag",
+   "category": "food"
   },
   {
    "id": "sbfoods",
    "name": "エスビー食品",
    "genre": "その他",
    "color": "#b71c1c",
-   "officialUrl": "https://www.sbotodoke.com/shop/pages/fukubukuro2027.aspx"
+   "officialUrl": "https://www.sbotodoke.com/shop/pages/fukubukuro2027.aspx",
+   "category": "food"
   },
   {
    "id": "stcousair",
    "name": "サンクゼール",
    "genre": "その他",
    "color": "#4a3b6b",
-   "officialUrl": "https://prtimes.jp/main/html/rd/p/000000253.000158568.html"
+   "officialUrl": "https://prtimes.jp/main/html/rd/p/000000253.000158568.html",
+   "category": "food"
   },
   {
    "id": "meganeichiba",
    "name": "眼鏡市場",
    "genre": "その他",
    "color": "#1f3f8f",
-   "officialUrl": "https://www.meganeichiba.jp/lp/fukubukuro2027/"
+   "officialUrl": "https://www.meganeichiba.jp/lp/fukubukuro2027/",
+   "category": "fashion"
   },
   {
    "id": "yojiya",
    "name": "よーじや",
    "genre": "その他",
    "color": "#8e2b3a",
-   "officialUrl": "https://www.yojiya.co.jp/archives/6025"
+   "officialUrl": "https://www.yojiya.co.jp/archives/6025",
+   "category": "cosme"
   },
   {
    "id": "cosmekitchen",
    "name": "コスメキッチン",
    "genre": "その他",
    "color": "#4b5d3a",
-   "officialUrl": "https://www.cosmekitchen-webstore.jp/Page/Lp/luckybag/"
+   "officialUrl": "https://www.cosmekitchen-webstore.jp/Page/Lp/luckybag/",
+   "category": "cosme"
   },
   {
    "id": "lilybrown",
    "name": "LILY BROWN",
    "genre": "その他",
    "color": "#8a3b52",
-   "officialUrl": "https://prtimes.jp/main/html/rd/p/000004570.000018505.html"
+   "officialUrl": "https://prtimes.jp/main/html/rd/p/000004570.000018505.html",
+   "category": "fashion"
   },
   {
    "id": "himaraya",
    "name": "ヒマラヤ",
    "genre": "その他",
    "color": "#c62828",
-   "officialUrl": "https://www.himaraya.co.jp/category/feature_fukubukuro"
+   "officialUrl": "https://www.himaraya.co.jp/category/feature_fukubukuro",
+   "category": "sports"
   },
   {
    "id": "feiler",
    "name": "フェイラー",
    "genre": "その他",
    "color": "#7b1f3a",
-   "officialUrl": "https://prtimes.jp/main/html/rd/p/000000250.000030941.html"
+   "officialUrl": "https://prtimes.jp/main/html/rd/p/000000250.000030941.html",
+   "category": "fashion"
   },
   {
    "id": "andvogue",
    "name": "&Vogue",
    "genre": "その他",
    "color": "#37474f",
-   "officialUrl": "https://www.and-vogue.shop/c/happybag"
+   "officialUrl": "https://www.and-vogue.shop/c/happybag",
+   "category": "fashion"
   },
   {
    "id": "mikihouse",
    "name": "ミキハウス",
    "genre": "その他",
    "color": "#b71c1c",
-   "officialUrl": "https://www.mikihouse.com/shop/ja/events/detail/fukubukuro-2027"
+   "officialUrl": "https://www.mikihouse.com/shop/ja/events/detail/fukubukuro-2027",
+   "category": "kids"
   },
   {
    "id": "biople",
    "name": "Biople",
    "genre": "その他",
    "color": "#2e5d4b",
-   "officialUrl": "https://prtimes.jp/main/html/rd/p/000004581.000018505.html"
+   "officialUrl": "https://prtimes.jp/main/html/rd/p/000004581.000018505.html",
+   "category": "cosme"
   },
   {
    "id": "haba",
    "name": "ハーバー研究所",
    "genre": "その他",
    "color": "#1a4f8b",
-   "officialUrl": "https://www.atpress.ne.jp/news/636779"
+   "officialUrl": "https://www.atpress.ne.jp/news/636779",
+   "category": "cosme"
   },
   {
    "id": "delfonics",
    "name": "デルフォニックス",
    "genre": "その他",
    "color": "#263238",
-   "officialUrl": "https://www.delfonics.com/journal/product/41872"
+   "officialUrl": "https://www.delfonics.com/journal/product/41872",
+   "category": "books"
   },
   {
    "id": "kohikan",
    "name": "珈琲館",
    "genre": "飲食",
    "color": "#4e342e",
-   "officialUrl": "https://prtimes.jp/main/html/rd/p/000000191.000079423.html"
+   "officialUrl": "https://prtimes.jp/main/html/rd/p/000000191.000079423.html",
+   "category": "restaurant"
   },
   {
    "id": "seijoishii",
    "name": "成城石井",
    "genre": "飲食",
    "color": "#7a1f12",
-   "officialUrl": "https://seijoishii.com/collections/hukubukuro_2027winter"
+   "officialUrl": "https://seijoishii.com/collections/hukubukuro_2027winter",
+   "category": "food"
   },
   {
    "id": "giontsujiri",
    "name": "祇園辻利",
    "genre": "飲食",
    "color": "#2f4f2f",
-   "officialUrl": "https://shop.giontsujiri.co.jp/collections/happybag2027"
+   "officialUrl": "https://shop.giontsujiri.co.jp/collections/happybag2027",
+   "category": "food"
   },
   {
    "id": "stylebread",
    "name": "スタイルブレッド",
    "genre": "飲食",
    "color": "#1d3b6e",
-   "officialUrl": "https://prtimes.jp/main/html/rd/p/000000193.000012525.html"
+   "officialUrl": "https://prtimes.jp/main/html/rd/p/000000193.000012525.html",
+   "category": "food"
   },
   {
    "id": "fuacha",
    "name": "fuacha(CROSSASIA)",
    "genre": "飲食",
    "color": "#5b3a29",
-   "officialUrl": "https://prtimes.jp/main/html/rd/p/000000043.000016224.html"
+   "officialUrl": "https://prtimes.jp/main/html/rd/p/000000043.000016224.html",
+   "category": "food"
   },
   {
    "id": "veloce",
    "name": "カフェ・ベローチェ",
    "genre": "飲食",
    "color": "#3e2a1e",
-   "officialUrl": "https://c-united.co.jp/veloce/pdf/ve261105.pdf"
+   "officialUrl": "https://c-united.co.jp/veloce/pdf/ve261105.pdf",
+   "category": "restaurant"
   },
   {
    "id": "saintmarc",
    "name": "サンマルクカフェ",
    "genre": "飲食",
    "color": "#3d6b35",
-   "officialUrl": "https://saintmarc-cafe-happybag.com"
+   "officialUrl": "https://saintmarc-cafe-happybag.com",
+   "category": "restaurant"
   },
   {
    "id": "excelsior",
    "name": "エクセルシオール カフェ",
    "genre": "飲食",
    "color": "#4a3b6b",
-   "officialUrl": "https://www.doutor.co.jp/exc/products/happybag/2027_winter/index.html"
+   "officialUrl": "https://www.doutor.co.jp/exc/products/happybag/2027_winter/index.html",
+   "category": "restaurant"
   },
   {
    "id": "baketart",
    "name": "BAKE CHEESE TART",
    "genre": "飲食",
    "color": "#1f3f8f",
-   "officialUrl": "https://prtimes.jp/main/html/rd/p/000000324.000014043.html"
+   "officialUrl": "https://prtimes.jp/main/html/rd/p/000000324.000014043.html",
+   "category": "food"
   },
   {
    "id": "ucc",
    "name": "UCC上島珈琲",
    "genre": "飲食",
    "color": "#8e2b3a",
-   "officialUrl": "https://www.ucc.co.jp/company/news/2026/rel261111.html"
+   "officialUrl": "https://www.ucc.co.jp/company/news/2026/rel261111.html",
+   "category": "food"
   },
   {
    "id": "uccmercard",
    "name": "UCCカフェメルカード",
    "genre": "飲食",
    "color": "#4b5d3a",
-   "officialUrl": "https://www.coffeestyleucc.co.jp/mercard_luckybag2027/"
+   "officialUrl": "https://www.coffeestyleucc.co.jp/mercard_luckybag2027/",
+   "category": "food"
   },
   {
    "id": "yoshinoya",
    "name": "吉野家",
    "genre": "飲食",
    "color": "#8a3b52",
-   "officialUrl": "https://www.yoshinoya.com/wp-content/uploads/2026/11/11173759/news_2026111201.pdf"
+   "officialUrl": "https://www.yoshinoya.com/wp-content/uploads/2026/11/11173759/news_2026111201.pdf",
+   "category": "restaurant"
   },
   {
    "id": "kamakurabeniya",
    "name": "鎌倉紅谷",
    "genre": "飲食",
    "color": "#263238",
-   "officialUrl": "https://www.kamakurabeniya.com/blogs/news/happybag2027"
+   "officialUrl": "https://www.kamakurabeniya.com/blogs/news/happybag2027",
+   "category": "food"
   },
   {
    "id": "cheesegarden",
    "name": "チーズガーデン",
    "genre": "飲食",
    "color": "#37474f",
-   "officialUrl": "https://cheesegarden.jp/pages/onlineshop"
+   "officialUrl": "https://cheesegarden.jp/pages/onlineshop",
+   "category": "food"
   },
   {
    "id": "bronco",
    "name": "ブロンコビリー",
    "genre": "飲食",
    "color": "#4e342e",
-   "officialUrl": "https://www.bronco.co.jp/2027_fukubukuro/"
+   "officialUrl": "https://www.bronco.co.jp/2027_fukubukuro/",
+   "category": "restaurant"
   },
   {
    "id": "tonden",
    "name": "北海道生まれ和食処とんでん",
    "genre": "飲食",
    "color": "#1a4f8b",
-   "officialUrl": "https://www.tonden.co.jp/info/detail/2736053"
+   "officialUrl": "https://www.tonden.co.jp/info/detail/2736053",
+   "category": "restaurant"
   },
   {
    "id": "nishikiya",
    "name": "ニシキヤキッチン",
    "genre": "飲食",
    "color": "#2e5d4b",
-   "officialUrl": "https://nishikiya-shop.com/pages/hukubukuro2027"
+   "officialUrl": "https://nishikiya-shop.com/pages/hukubukuro2027",
+   "category": "restaurant"
   },
   {
    "id": "pepperlunch",
    "name": "ペッパーランチ",
    "genre": "飲食",
    "color": "#7b1f3a",
-   "officialUrl": "https://pepperlunch.com/news/16509/"
+   "officialUrl": "https://pepperlunch.com/news/16509/",
+   "category": "restaurant"
   },
   {
    "id": "tenkaippin",
    "name": "天下一品",
    "genre": "飲食",
    "color": "#b71c1c",
-   "officialUrl": "https://prtimes.jp/main/html/rd/p/000000047.000152950.html"
+   "officialUrl": "https://prtimes.jp/main/html/rd/p/000000047.000152950.html",
+   "category": "restaurant"
   },
   {
    "id": "buttersand",
    "name": "PRESS BUTTER SAND",
    "genre": "飲食",
    "color": "#ad1457",
-   "officialUrl": "https://buttersand.com/news/happybox_2027/"
+   "officialUrl": "https://buttersand.com/news/happybox_2027/",
+   "category": "food"
   },
   {
    "id": "ringo",
    "name": "RINGO",
    "genre": "飲食",
    "color": "#5d4037",
-   "officialUrl": "https://ringo-applepie.com/news/happybox2027/"
+   "officialUrl": "https://ringo-applepie.com/news/happybox2027/",
+   "category": "food"
   },
   {
    "id": "teamotivation",
    "name": "TEA MOTIVATION",
    "genre": "飲食",
    "color": "#7a1f12",
-   "officialUrl": "https://danball-hompo.com/shop/g/gTNHB27100/"
+   "officialUrl": "https://danball-hompo.com/shop/g/gTNHB27100/",
+   "category": "restaurant"
   },
   {
    "id": "milaowen",
    "name": "Mila Owen",
    "genre": "その他",
    "color": "#2f4f2f",
-   "officialUrl": "https://prtimes.jp/main/html/rd/p/000004590.000018505.html"
+   "officialUrl": "https://prtimes.jp/main/html/rd/p/000004590.000018505.html",
+   "category": "fashion"
   },
   {
    "id": "snidel",
    "name": "SNIDEL",
    "genre": "その他",
    "color": "#1d3b6e",
-   "officialUrl": "https://prtimes.jp/main/html/rd/p/000004597.000018505.html"
+   "officialUrl": "https://prtimes.jp/main/html/rd/p/000004597.000018505.html",
+   "category": "fashion"
   },
   {
    "id": "bebe",
    "name": "BeBe/WASK(べべ)",
    "genre": "その他",
    "color": "#5b3a29",
-   "officialUrl": "https://bebe.co.jp/news/17714"
+   "officialUrl": "https://bebe.co.jp/news/17714",
+   "category": "kids"
   },
   {
    "id": "owndays",
    "name": "OWNDAYS",
    "genre": "その他",
    "color": "#3e2a1e",
-   "officialUrl": "https://prtimes.jp/main/html/rd/p/000000310.000005214.html"
+   "officialUrl": "https://prtimes.jp/main/html/rd/p/000000310.000005214.html",
+   "category": "fashion"
   },
   {
    "id": "zoff",
    "name": "Zoff",
    "genre": "その他",
    "color": "#3d6b35",
-   "officialUrl": "https://prtimes.jp/main/html/rd/p/000001036.000002864.html"
+   "officialUrl": "https://prtimes.jp/main/html/rd/p/000001036.000002864.html",
+   "category": "fashion"
   },
   {
    "id": "ecostore",
    "name": "ecostore",
    "genre": "その他",
    "color": "#4a3b6b",
-   "officialUrl": "https://prtimes.jp/main/html/rd/p/000004552.000018505.html"
+   "officialUrl": "https://prtimes.jp/main/html/rd/p/000004552.000018505.html",
+   "category": "living"
   },
   {
    "id": "greenocean",
    "name": "隠れ工房GreenOcean",
    "genre": "その他",
    "color": "#1f3f8f",
-   "officialUrl": "https://prtimes.jp/main/html/rd/p/000000012.000178264.html"
+   "officialUrl": "https://prtimes.jp/main/html/rd/p/000000012.000178264.html",
+   "category": "living"
   },
   {
    "id": "petemo",
    "name": "ペテモ",
    "genre": "その他",
    "color": "#8e2b3a",
-   "officialUrl": "https://www.aeonpet.com/campaign/luckybag-2027.html"
+   "officialUrl": "https://www.aeonpet.com/campaign/luckybag-2027.html",
+   "category": "pet"
   },
   {
    "id": "fagiano",
    "name": "ファジアーノ岡山",
    "genre": "その他",
    "color": "#4b5d3a",
-   "officialUrl": "https://www.fagiano-okayama.com/news/202611061400"
+   "officialUrl": "https://www.fagiano-okayama.com/news/202611061400",
+   "category": "other"
   },
   {
    "id": "chifure",
    "name": "ちふれ化粧品",
    "genre": "その他",
    "color": "#8a3b52",
-   "officialUrl": "https://abenoharukas.d-kintetsu.co.jp/pages/202611fukubukuro_reserve1/index.html"
+   "officialUrl": "https://abenoharukas.d-kintetsu.co.jp/pages/202611fukubukuro_reserve1/index.html",
+   "category": "cosme"
   },
   {
    "id": "loalive",
    "name": "ロアリブ",
    "genre": "その他",
    "color": "#263238",
-   "officialUrl": "https://abenoharukas.d-kintetsu.co.jp/pages/202611fukubukuro_reserve1/index.html"
+   "officialUrl": "https://abenoharukas.d-kintetsu.co.jp/pages/202611fukubukuro_reserve1/index.html",
+   "category": "cosme"
   },
   {
    "id": "seikatsu",
    "name": "生活の木",
    "genre": "その他",
    "color": "#37474f",
-   "officialUrl": "https://abenoharukas.d-kintetsu.co.jp/pages/202611fukubukuro_reserve1/index.html"
+   "officialUrl": "https://abenoharukas.d-kintetsu.co.jp/pages/202611fukubukuro_reserve1/index.html",
+   "category": "cosme"
   },
   {
    "id": "anpan",
    "name": "アンパンマンキッズコレクション",
    "genre": "その他",
    "color": "#4e342e",
-   "officialUrl": "https://abenoharukas.d-kintetsu.co.jp/pages/202611fukubukuro_reserve1/index.html"
+   "officialUrl": "https://abenoharukas.d-kintetsu.co.jp/pages/202611fukubukuro_reserve1/index.html",
+   "category": "kids"
   },
   {
    "id": "kp",
    "name": "KP・KPBOY",
    "genre": "その他",
    "color": "#1a4f8b",
-   "officialUrl": "https://abenoharukas.d-kintetsu.co.jp/pages/202611fukubukuro_reserve1/index.html"
+   "officialUrl": "https://abenoharukas.d-kintetsu.co.jp/pages/202611fukubukuro_reserve1/index.html",
+   "category": "kids"
   },
   {
    "id": "sanrio",
    "name": "サンリオ",
    "genre": "その他",
    "color": "#2e5d4b",
-   "officialUrl": "https://abenoharukas.d-kintetsu.co.jp/pages/202611fukubukuro_reserve1/index.html"
+   "officialUrl": "https://abenoharukas.d-kintetsu.co.jp/pages/202611fukubukuro_reserve1/index.html",
+   "category": "hobby"
   },
   {
    "id": "lakealster",
    "name": "レイクアルスター",
    "genre": "その他",
    "color": "#7b1f3a",
-   "officialUrl": "https://abenoharukas.d-kintetsu.co.jp/pages/202611fukubukuro_reserve1/index.html"
+   "officialUrl": "https://abenoharukas.d-kintetsu.co.jp/pages/202611fukubukuro_reserve1/index.html",
+   "category": "fashion"
   },
   {
    "id": "histoire",
    "name": "イストワール",
    "genre": "その他",
    "color": "#b71c1c",
-   "officialUrl": "https://abenoharukas.d-kintetsu.co.jp/pages/202611fukubukuro_reserve1/index.html"
+   "officialUrl": "https://abenoharukas.d-kintetsu.co.jp/pages/202611fukubukuro_reserve1/index.html",
+   "category": "fashion"
   },
   {
    "id": "kiya",
    "name": "日本橋木屋",
    "genre": "その他",
    "color": "#ad1457",
-   "officialUrl": "https://www.tobu-dept.jp/ikebukuro/event/detail/9253"
+   "officialUrl": "https://www.tobu-dept.jp/ikebukuro/event/detail/9253",
+   "category": "living"
   },
   {
    "id": "vita",
    "name": "ビタクラフト",
    "genre": "その他",
    "color": "#5d4037",
-   "officialUrl": "https://www.tobu-dept.jp/ikebukuro/event/detail/9253"
+   "officialUrl": "https://www.tobu-dept.jp/ikebukuro/event/detail/9253",
+   "category": "living"
   },
   {
    "id": "ace",
    "name": "エース",
    "genre": "その他",
    "color": "#7a1f12",
-   "officialUrl": "https://www.tobu-dept.jp/ikebukuro/event/detail/9253"
+   "officialUrl": "https://www.tobu-dept.jp/ikebukuro/event/detail/9253",
+   "category": "fashion"
   },
   {
    "id": "steamcream",
    "name": "スチームクリーム",
    "genre": "その他",
    "color": "#2f4f2f",
-   "officialUrl": "https://www.tobu-dept.jp/ikebukuro/event/detail/9253"
+   "officialUrl": "https://www.tobu-dept.jp/ikebukuro/event/detail/9253",
+   "category": "cosme"
   },
   {
    "id": "nikke",
    "name": "ニッケ",
    "genre": "その他",
    "color": "#1d3b6e",
-   "officialUrl": "https://www.tobu-dept.jp/ikebukuro/event/detail/9253"
+   "officialUrl": "https://www.tobu-dept.jp/ikebukuro/event/detail/9253",
+   "category": "living"
   },
   {
    "id": "royalcph",
    "name": "ロイヤルコペンハーゲン",
    "genre": "その他",
    "color": "#5b3a29",
-   "officialUrl": "https://www.daimaru-matsuzakaya.jp/special/fukubukuro/"
+   "officialUrl": "https://www.daimaru-matsuzakaya.jp/special/fukubukuro/",
+   "category": "living"
   },
   {
    "id": "iittala",
    "name": "イッタラ",
    "genre": "その他",
    "color": "#3e2a1e",
-   "officialUrl": "https://www.daimaru-matsuzakaya.jp/special/fukubukuro/"
+   "officialUrl": "https://www.daimaru-matsuzakaya.jp/special/fukubukuro/",
+   "category": "living"
   },
   {
    "id": "arabia",
    "name": "アラビア",
    "genre": "その他",
    "color": "#3d6b35",
-   "officialUrl": "https://www.daimaru-matsuzakaya.jp/special/fukubukuro/"
+   "officialUrl": "https://www.daimaru-matsuzakaya.jp/special/fukubukuro/",
+   "category": "living"
   },
   {
    "id": "runnie",
    "name": "ルーニィ",
    "genre": "その他",
    "color": "#4a3b6b",
-   "officialUrl": "https://www.daimaru-matsuzakaya.jp/special/fukubukuro/"
+   "officialUrl": "https://www.daimaru-matsuzakaya.jp/special/fukubukuro/",
+   "category": "fashion"
   },
   {
    "id": "samantha",
    "name": "サマンサタバサ",
    "genre": "その他",
    "color": "#1f3f8f",
-   "officialUrl": "https://www.daimaru-matsuzakaya.jp/special/fukubukuro/"
+   "officialUrl": "https://www.daimaru-matsuzakaya.jp/special/fukubukuro/",
+   "category": "fashion"
   },
   {
    "id": "acca",
    "name": "ACCA",
    "genre": "その他",
    "color": "#8e2b3a",
-   "officialUrl": "https://www.daimaru-matsuzakaya.jp/special/fukubukuro/"
+   "officialUrl": "https://www.daimaru-matsuzakaya.jp/special/fukubukuro/",
+   "category": "fashion"
   },
   {
    "id": "dreamer",
    "name": "DreaMer.",
    "genre": "その他",
    "color": "#4b5d3a",
-   "officialUrl": "https://www.daimaru-matsuzakaya.jp/special/fukubukuro/"
+   "officialUrl": "https://www.daimaru-matsuzakaya.jp/special/fukubukuro/",
+   "category": "fashion"
   },
   {
    "id": "healcreek",
    "name": "ヒールクリーク",
    "genre": "その他",
    "color": "#8a3b52",
-   "officialUrl": "https://www.daimaru-matsuzakaya.jp/special/fukubukuro/"
+   "officialUrl": "https://www.daimaru-matsuzakaya.jp/special/fukubukuro/",
+   "category": "fashion"
   },
   {
    "id": "fauchonkyoto",
    "name": "フォションホテル京都",
    "genre": "その他",
    "color": "#263238",
-   "officialUrl": "https://www.hokkaido-np.co.jp/article/1382688/"
+   "officialUrl": "https://www.hokkaido-np.co.jp/article/1382688/",
+   "category": "food"
   },
   {
    "id": "takashimaya",
    "name": "高島屋",
    "genre": "その他",
    "color": "#7a1f12",
-   "officialUrl": "https://prtimes.jp/main/html/rd/p/000001619.000069859.html"
+   "officialUrl": "https://prtimes.jp/main/html/rd/p/000001619.000069859.html",
+   "category": null
   },
   {
    "id": "golfplaza",
    "name": "ゴルフプラザアクティブ",
    "genre": "その他",
    "color": "#2f4f2f",
-   "officialUrl": "https://www.daimaru-matsuzakaya.jp/special/fukubukuro"
+   "officialUrl": "https://www.daimaru-matsuzakaya.jp/special/fukubukuro",
+   "category": "sports"
   },
   {
    "id": "mezzopiano",
    "name": "メゾピアノ",
    "genre": "その他",
    "color": "#1d3b6e",
-   "officialUrl": "https://www.hankyu-dept.co.jp/honten/shopnews/detail/12718300_2067.html"
+   "officialUrl": "https://www.hankyu-dept.co.jp/honten/shopnews/detail/12718300_2067.html",
+   "category": "kids"
   },
   {
    "id": "matsukitaen",
    "name": "松北園",
    "genre": "飲食",
    "color": "#5b3a29",
-   "officialUrl": "https://www.mistore.jp/shopping/product/900000000000000002535859.html"
+   "officialUrl": "https://www.mistore.jp/shopping/product/900000000000000002535859.html",
+   "category": "food"
   },
   {
    "id": "kafer",
    "name": "ケーファー",
    "genre": "飲食",
    "color": "#3e2a1e",
-   "officialUrl": "https://www.mistore.jp/shopping/product/900000000000000003749963.html"
+   "officialUrl": "https://www.mistore.jp/shopping/product/900000000000000003749963.html",
+   "category": "food"
   },
   {
    "id": "snoopy",
    "name": "スヌーピー",
    "genre": "その他",
    "color": "#3d6b35",
-   "officialUrl": "https://www.mistore.jp/shopping/product/900000000000000003741512.html"
+   "officialUrl": "https://www.mistore.jp/shopping/product/900000000000000003741512.html",
+   "category": "hobby"
   },
   {
    "id": "sweetdrops",
    "name": "SWEET DROPS HOME",
    "genre": "その他",
    "color": "#4a3b6b",
-   "officialUrl": "https://www.mistore.jp/shopping/product/900000000000000003741513.html"
+   "officialUrl": "https://www.mistore.jp/shopping/product/900000000000000003741513.html",
+   "category": "living"
   },
   {
    "id": "modernnotes",
    "name": "MODERN NOTES",
    "genre": "その他",
    "color": "#1f3f8f",
-   "officialUrl": "https://www.mistore.jp/shopping/product/900000000000000003761654.html"
+   "officialUrl": "https://www.mistore.jp/shopping/product/900000000000000003761654.html",
+   "category": "living"
   },
   {
    "id": "marugen",
    "name": "丸源ラーメン",
    "genre": "飲食",
    "color": "#b5121b",
-   "officialUrl": "https://www.syodai-marugen.jp/lp/fukubukuro2027/"
+   "officialUrl": "https://www.syodai-marugen.jp/lp/fukubukuro2027/",
+   "category": "restaurant"
   },
   {
    "id": "hattendo",
    "name": "八天堂",
    "genre": "飲食",
    "color": "#7a4a12",
-   "officialUrl": "https://prtimes.jp/main/html/rd/p/000000407.000061362.html"
+   "officialUrl": "https://prtimes.jp/main/html/rd/p/000000407.000061362.html",
+   "category": "food"
   },
   {
    "id": "ovgo",
    "name": "ovgo Baker",
    "genre": "飲食",
    "color": "#8a4b1f",
-   "officialUrl": "https://prtimes.jp/main/html/rd/p/000000047.000069636.html"
+   "officialUrl": "https://prtimes.jp/main/html/rd/p/000000047.000069636.html",
+   "category": "food"
   },
   {
    "id": "lupicia",
    "name": "ルピシア",
    "genre": "飲食",
    "color": "#2f6b3a",
-   "officialUrl": "https://www.lupicia.com/shop/e/efuku/"
+   "officialUrl": "https://www.lupicia.com/shop/e/efuku/",
+   "category": "food"
   },
   {
    "id": "viedefrance",
    "name": "ヴィ・ド・フランス",
    "genre": "飲食",
    "color": "#8c3b1a",
-   "officialUrl": "https://www.viedefrance.co.jp/%E3%80%8E%E6%96%B0%E6%98%A5%E7%A6%8F%E8%A2%8B2027%E3%80%8F%EF%BD%9E2026%E5%B9%B412%E6%9C%881%E6%97%A5%E3%82%88%E3%82%8A%E4%BA%88%E7%B4%84%E9%96%8B%E5%A7%8B%EF%BC%81%EF%BD%9E/"
+   "officialUrl": "https://www.viedefrance.co.jp/%E3%80%8E%E6%96%B0%E6%98%A5%E7%A6%8F%E8%A2%8B2027%E3%80%8F%EF%BD%9E2026%E5%B9%B412%E6%9C%881%E6%97%A5%E3%82%88%E3%82%8A%E4%BA%88%E7%B4%84%E9%96%8B%E5%A7%8B%EF%BC%81%EF%BD%9E/",
+   "category": "food"
   },
   {
    "id": "sugakiya",
    "name": "スガキヤ",
    "genre": "飲食",
    "color": "#a3231f",
-   "officialUrl": "https://www.sugakiyagoods.com/"
+   "officialUrl": "https://www.sugakiyagoods.com/",
+   "category": "restaurant"
   },
   {
    "id": "shanghaitb",
    "name": "上海湯包小館",
    "genre": "飲食",
    "color": "#9a2a14",
-   "officialUrl": "https://www.fiverecipe.co.jp/shanghaitangbao/news/entry-654.html"
+   "officialUrl": "https://www.fiverecipe.co.jp/shanghaitangbao/news/entry-654.html",
+   "category": "restaurant"
   },
   {
    "id": "choushimaru",
    "name": "銚子丸",
    "genre": "飲食",
    "color": "#1d4f8a",
-   "officialUrl": "https://appli.choushimaru.co.jp/ec/2027winterfukubukuro"
+   "officialUrl": "https://appli.choushimaru.co.jp/ec/2027winterfukubukuro",
+   "category": "restaurant"
   },
   {
    "id": "kairikiya",
    "name": "ラーメン魁力屋",
    "genre": "飲食",
    "color": "#8f1d1d",
-   "officialUrl": "https://www.kairikiya.co.jp/news/7081"
+   "officialUrl": "https://www.kairikiya.co.jp/news/7081",
+   "category": "restaurant"
   },
   {
    "id": "seven",
    "name": "セブン-イレブン",
    "genre": "その他",
    "color": "#1f6b3a",
-   "officialUrl": "https://7net.omni7.jp/general/027017/261119luckybag.html"
+   "officialUrl": "https://7net.omni7.jp/general/027017/261119luckybag.html",
+   "category": "other"
   },
   {
    "id": "jurlique",
    "name": "ジュリーク",
    "genre": "その他",
    "color": "#3d5a3a",
-   "officialUrl": "https://prtimes.jp/main/html/rd/p/000000123.000048065.html"
+   "officialUrl": "https://prtimes.jp/main/html/rd/p/000000123.000048065.html",
+   "category": "cosme"
   },
   {
    "id": "kamogawa",
    "name": "鴨川シーワールド",
    "genre": "その他",
    "color": "#1d4f8a",
-   "officialUrl": "https://www.kamogawa-seaworld.jp/event/event_info/16416/"
+   "officialUrl": "https://www.kamogawa-seaworld.jp/event/event_info/16416/",
+   "category": "other"
   },
   {
    "id": "sunshineaq",
    "name": "サンシャイン水族館",
    "genre": "その他",
    "color": "#1d5f8a",
-   "officialUrl": "https://prtimes.jp/main/html/rd/p/000001190.000020364.html"
+   "officialUrl": "https://prtimes.jp/main/html/rd/p/000001190.000020364.html",
+   "category": "other"
   },
   {
    "id": "urawa",
    "name": "浦和レッドダイヤモンズ",
    "genre": "その他",
    "color": "#b5121b",
-   "officialUrl": "https://www.urawa-reds.co.jp/clubinfo/9030229.html"
+   "officialUrl": "https://www.urawa-reds.co.jp/clubinfo/9030229.html",
+   "category": "other"
   },
   {
    "id": "kokuyo",
    "name": "コクヨ",
    "genre": "その他",
    "color": "#a3231f",
-   "officialUrl": "https://kokuyo.jp/pr/fuku-bukuro2027"
+   "officialUrl": "https://kokuyo.jp/pr/fuku-bukuro2027",
+   "category": "books"
   },
   {
    "id": "phiten",
    "name": "ファイテン",
    "genre": "その他",
    "color": "#1f3f8f",
-   "officialUrl": "https://www.phiten.com/news/item/happy-recovery-set-2027/"
+   "officialUrl": "https://www.phiten.com/news/item/happy-recovery-set-2027/",
+   "category": "other"
   },
   {
    "id": "imperialhotel",
    "name": "帝国ホテル",
    "genre": "飲食",
    "color": "#7a1f2b",
-   "officialUrl": "https://another.imperialhotel.co.jp/special-happybag.html"
+   "officialUrl": "https://another.imperialhotel.co.jp/special-happybag.html",
+   "category": "food"
   },
   {
    "id": "botanist",
    "name": "BOTANIST",
    "genre": "その他",
    "color": "#3d5a3a",
-   "officialUrl": "https://botanistofficial.com/shop/default.aspx"
+   "officialUrl": "https://botanistofficial.com/shop/default.aspx",
+   "category": "cosme"
   },
   {
    "id": "yolu",
    "name": "YOLU",
    "genre": "その他",
    "color": "#3b3a7a",
-   "officialUrl": "https://prtimes.jp/main/html/rd/p/000001042.000012002.html"
+   "officialUrl": "https://prtimes.jp/main/html/rd/p/000001042.000012002.html",
+   "category": "cosme"
   },
   {
    "id": "laline",
    "name": "Laline",
    "genre": "その他",
    "color": "#8a3b6b",
-   "officialUrl": "https://www.laline.jp/pages/lp-happybag-2027"
+   "officialUrl": "https://www.laline.jp/pages/lp-happybag-2027",
+   "category": "cosme"
   },
   {
    "id": "aimerfeel",
    "name": "aimerfeel",
    "genre": "その他",
    "color": "#8a2a5a",
-   "officialUrl": "https://shop.aimerfeel.jp/shop/g/g9245/"
+   "officialUrl": "https://shop.aimerfeel.jp/shop/g/g9245/",
+   "category": "fashion"
   },
   {
    "id": "birthday",
    "name": "バースデイ",
    "genre": "その他",
    "color": "#b53a5a",
-   "officialUrl": "https://x.com/birthday_gr"
+   "officialUrl": "https://x.com/birthday_gr",
+   "category": "kids"
   },
   {
    "id": "fujio",
    "name": "フジオフード",
    "genre": "飲食",
    "color": "#8f1d1d",
-   "officialUrl": "https://fujiogroup.com/company/news/2026/10/2027.html"
+   "officialUrl": "https://fujiogroup.com/company/news/2026/10/2027.html",
+   "category": "restaurant"
   },
   {
    "id": "amiyaki",
    "name": "あみやき亭",
    "genre": "飲食",
    "color": "#8f2a1d",
-   "officialUrl": "https://prtimes.jp/main/html/rd/p/000000401.000130952.html"
+   "officialUrl": "https://prtimes.jp/main/html/rd/p/000000401.000130952.html",
+   "category": "restaurant"
   },
   {
    "id": "cabeton",
    "name": "きゃべとん",
    "genre": "飲食",
    "color": "#a3341f",
-   "officialUrl": "https://prtimes.jp/main/html/rd/p/000001607.000044964.html"
+   "officialUrl": "https://prtimes.jp/main/html/rd/p/000001607.000044964.html",
+   "category": "restaurant"
   },
   {
    "id": "yamanakaya",
    "name": "焼肉冷麺やまなか家",
    "genre": "飲食",
    "color": "#8f1d1d",
-   "officialUrl": "https://prtimes.jp/main/html/rd/p/000000045.000124459.html"
+   "officialUrl": "https://prtimes.jp/main/html/rd/p/000000045.000124459.html",
+   "category": "restaurant"
   },
   {
    "id": "freshness",
    "name": "フレッシュネスバーガー",
    "genre": "飲食",
    "color": "#2f6b3a",
-   "officialUrl": "https://digitalpr.jp/r/148747"
+   "officialUrl": "https://digitalpr.jp/r/148747",
+   "category": "restaurant"
   },
   {
    "id": "zetteria",
    "name": "ゼッテリア",
    "genre": "飲食",
    "color": "#a3231f",
-   "officialUrl": "https://prtimes.jp/main/html/rd/p/000001210.000097263.html"
+   "officialUrl": "https://prtimes.jp/main/html/rd/p/000001210.000097263.html",
+   "category": "restaurant"
   },
   {
    "id": "subway",
    "name": "サブウェイ",
    "genre": "飲食",
    "color": "#1f6b3a",
-   "officialUrl": "https://subway.co.jp/news/9p61j8ilw/"
+   "officialUrl": "https://subway.co.jp/news/9p61j8ilw/",
+   "category": "restaurant"
   },
   {
    "id": "cocoichi",
    "name": "カレーハウスCoCo壱番屋",
    "genre": "飲食",
    "color": "#8a4b1f",
-   "officialUrl": "https://www.ichibanya.co.jp/cp/fukubukuro2027/"
+   "officialUrl": "https://www.ichibanya.co.jp/cp/fukubukuro2027/",
+   "category": "restaurant"
   },
   {
    "id": "yoneno",
    "name": "米乃家",
    "genre": "飲食",
    "color": "#9a2a14",
-   "officialUrl": "https://prtimes.jp/main/html/rd/p/000000042.000078366.html"
+   "officialUrl": "https://prtimes.jp/main/html/rd/p/000000042.000078366.html",
+   "category": "food"
   },
   {
    "id": "fujiya",
    "name": "不二家",
    "genre": "飲食",
    "color": "#a3231f",
-   "officialUrl": "https://prtimes.jp/main/html/rd/p/000000514.000097396.html"
+   "officialUrl": "https://prtimes.jp/main/html/rd/p/000000514.000097396.html",
+   "category": "food"
   },
   {
    "id": "ichiran",
    "name": "一蘭",
    "genre": "飲食",
    "color": "#8f1d1d",
-   "officialUrl": "https://prtimes.jp/main/html/rd/p/000000106.000009803.html"
+   "officialUrl": "https://prtimes.jp/main/html/rd/p/000000106.000009803.html",
+   "category": "restaurant"
   },
   {
    "id": "yuraku",
    "name": "有楽製菓(ブラックサンダー)",
    "genre": "飲食",
    "color": "#3a2a1e",
-   "officialUrl": "https://shop.yurakuseika.co.jp/pages/campaign202612"
+   "officialUrl": "https://shop.yurakuseika.co.jp/pages/campaign202612",
+   "category": "food"
   },
   {
    "id": "ishii",
    "name": "石井食品",
    "genre": "飲食",
    "color": "#8a4b1f",
-   "officialUrl": "https://prtimes.jp/main/html/rd/p/000000244.000034294.html"
+   "officialUrl": "https://prtimes.jp/main/html/rd/p/000000244.000034294.html",
+   "category": "food"
   },
   {
    "id": "kakiyasu",
    "name": "柿安本店",
    "genre": "飲食",
    "color": "#7a1f2b",
-   "officialUrl": "https://www.kakiyasuhonten.co.jp/cate/brand/detail.php?id=1398"
+   "officialUrl": "https://www.kakiyasuhonten.co.jp/cate/brand/detail.php?id=1398",
+   "category": "food"
   },
   {
    "id": "rokumei",
    "name": "ロクメイコーヒー",
    "genre": "飲食",
    "color": "#4a3020",
-   "officialUrl": "https://prtimes.jp/main/html/rd/p/000000033.000041634.html"
+   "officialUrl": "https://prtimes.jp/main/html/rd/p/000000033.000041634.html",
+   "category": "food"
   },
   {
    "id": "koedonuts",
    "name": "koe donuts",
    "genre": "飲食",
    "color": "#7a4a12",
-   "officialUrl": "https://prtimes.jp/main/html/rd/p/000001370.000036659.html"
+   "officialUrl": "https://prtimes.jp/main/html/rd/p/000001370.000036659.html",
+   "category": "food"
   },
   {
    "id": "paqtomog",
    "name": "パクとモグ",
    "genre": "飲食",
    "color": "#8a3b1f",
-   "officialUrl": "https://www.paqtomog.com/shop/c/chappybag/"
+   "officialUrl": "https://www.paqtomog.com/shop/c/chappybag/",
+   "category": "food"
   },
   {
    "id": "bensaiten",
    "name": "弁才天",
    "genre": "飲食",
    "color": "#6b3a7a",
-   "officialUrl": "https://ec.benzaiten-daifuku.jp/products/benzaiten-fukubukuro-ume-2027"
+   "officialUrl": "https://ec.benzaiten-daifuku.jp/products/benzaiten-fukubukuro-ume-2027",
+   "category": "food"
   },
   {
    "id": "daimaru",
    "name": "大丸松坂屋",
    "genre": "その他",
    "color": "#1f3f8f",
-   "officialUrl": "https://www.daimaru-matsuzakaya.jp/special/fukubukuro/"
+   "officialUrl": "https://www.daimaru-matsuzakaya.jp/special/fukubukuro/",
+   "category": null
   },
   {
    "id": "tokyu",
    "name": "東急百貨店",
    "genre": "その他",
    "color": "#a3231f",
-   "officialUrl": "https://online.tokyu-dept.co.jp/fukubukuro/"
+   "officialUrl": "https://online.tokyu-dept.co.jp/fukubukuro/",
+   "category": null
   },
   {
    "id": "odakyu",
    "name": "小田急百貨店",
    "genre": "その他",
    "color": "#1d4f8a",
-   "officialUrl": "https://shop.odakyu-dept.co.jp/ec/fukubukuro"
+   "officialUrl": "https://shop.odakyu-dept.co.jp/ec/fukubukuro",
+   "category": null
   },
   {
    "id": "tobu",
    "name": "東武百貨店",
    "genre": "その他",
    "color": "#2f4f8a",
-   "officialUrl": "https://www.tobu-dept.jp/ikebukuro/event/detail/9253"
+   "officialUrl": "https://www.tobu-dept.jp/ikebukuro/event/detail/9253",
+   "category": null
   },
   {
    "id": "yonayona",
    "name": "よなよなエール",
    "genre": "飲食",
    "color": "#1f3f6b",
-   "officialUrl": "https://yohobrewing.com/press_room/products/fukubukuro2027"
+   "officialUrl": "https://yohobrewing.com/press_room/products/fukubukuro2027",
+   "category": "food"
   },
   {
    "id": "kurand",
    "name": "KURAND",
    "genre": "飲食",
    "color": "#3a2a1e",
-   "officialUrl": "https://kurand.jp/pages/sakegacha-winter"
+   "officialUrl": "https://kurand.jp/pages/sakegacha-winter",
+   "category": "food"
   },
   {
    "id": "golf5",
    "name": "ゴルフ5(アルペン)",
    "genre": "その他",
    "color": "#1f5f3a",
-   "officialUrl": "https://store.alpen-group.jp/"
+   "officialUrl": "https://store.alpen-group.jp/",
+   "category": "sports"
   },
   {
    "id": "callaway",
    "name": "キャロウェイ",
    "genre": "その他",
    "color": "#1f3f8f",
-   "officialUrl": "https://golf-fukubukuro.com/calendar/"
+   "officialUrl": "https://golf-fukubukuro.com/calendar/",
+   "category": "sports"
   },
   {
    "id": "ping",
    "name": "ピン(PING)",
    "genre": "その他",
    "color": "#8f1d1d",
-   "officialUrl": "https://golf-fukubukuro.com/calendar/"
+   "officialUrl": "https://golf-fukubukuro.com/calendar/",
+   "category": "sports"
   },
   {
    "id": "xebio",
    "name": "ゼビオ・ヴィクトリアゴルフ",
    "genre": "その他",
    "color": "#a3231f",
-   "officialUrl": "https://golf-fukubukuro.com/calendar/"
+   "officialUrl": "https://golf-fukubukuro.com/calendar/",
+   "category": "sports"
   },
   {
    "id": "tsuruya",
    "name": "つるやゴルフ",
    "genre": "その他",
    "color": "#7a1f2b",
-   "officialUrl": "https://golf-fukubukuro.com/calendar/"
+   "officialUrl": "https://golf-fukubukuro.com/calendar/",
+   "category": "sports"
   },
   {
    "id": "munsing",
    "name": "マンシングウェア",
    "genre": "その他",
    "color": "#1d4f8a",
-   "officialUrl": "https://golf-fukubukuro.com/calendar/"
+   "officialUrl": "https://golf-fukubukuro.com/calendar/",
+   "category": "sports"
   },
   {
    "id": "lecoq",
    "name": "ルコックゴルフ",
    "genre": "その他",
    "color": "#1f3f6b",
-   "officialUrl": "https://golf-fukubukuro.com/calendar/"
+   "officialUrl": "https://golf-fukubukuro.com/calendar/",
+   "category": "sports"
   },
   {
    "id": "puma",
    "name": "プーマゴルフ",
    "genre": "その他",
    "color": "#3a2a1e",
-   "officialUrl": "https://golf-fukubukuro.com/calendar/"
+   "officialUrl": "https://golf-fukubukuro.com/calendar/",
+   "category": "sports"
   },
   {
    "id": "adidasgolf",
    "name": "アディダスゴルフ",
    "genre": "その他",
    "color": "#2a2a2a",
-   "officialUrl": "https://golf-fukubukuro.com/calendar/"
+   "officialUrl": "https://golf-fukubukuro.com/calendar/",
+   "category": "sports"
   },
   {
    "id": "logos",
    "name": "ロゴス",
    "genre": "その他",
    "color": "#a3341f",
-   "officialUrl": "https://www.logos.ne.jp/news/1735"
+   "officialUrl": "https://www.logos.ne.jp/news/1735",
+   "category": "sports"
   },
   {
    "id": "ringerhut",
    "name": "リンガーハット",
    "genre": "飲食",
    "color": "#2f6b3a",
-   "officialUrl": "https://www.ringerhut.jp/news/2026/1125_1/"
+   "officialUrl": "https://www.ringerhut.jp/news/2026/1125_1/",
+   "category": "restaurant"
   },
   {
    "id": "bigboy",
    "name": "ビッグボーイ",
    "genre": "飲食",
    "color": "#a3231f",
-   "officialUrl": "https://www.bigboyjapan.co.jp/special/bb-winter-fukubukuro2027/"
+   "officialUrl": "https://www.bigboyjapan.co.jp/special/bb-winter-fukubukuro2027/",
+   "category": "restaurant"
   },
   {
    "id": "dennys",
    "name": "デニーズ",
    "genre": "飲食",
    "color": "#8a4b1f",
-   "officialUrl": "https://www.dennys.jp/campaign/fukubukuro/"
+   "officialUrl": "https://www.dennys.jp/campaign/fukubukuro/",
+   "category": "restaurant"
   },
   {
    "id": "kamakurapasta",
    "name": "鎌倉パスタ",
    "genre": "飲食",
    "color": "#a3341f",
-   "officialUrl": "https://www.saint-marc-hd.com/kamakura/contents/2027fk/"
+   "officialUrl": "https://www.saint-marc-hd.com/kamakura/contents/2027fk/",
+   "category": "restaurant"
   },
   {
    "id": "kurashiki",
    "name": "倉式珈琲店",
    "genre": "飲食",
    "color": "#4a3020",
-   "officialUrl": "https://www.saint-marc-hd.com/kurashiki/news/1636/"
+   "officialUrl": "https://www.saint-marc-hd.com/kurashiki/news/1636/",
+   "category": "restaurant"
   },
   {
    "id": "godiva",
    "name": "ゴディバ",
    "genre": "飲食",
    "color": "#5a3a1a",
-   "officialUrl": "https://www.godiva.co.jp/news/news20261120_2.html"
+   "officialUrl": "https://www.godiva.co.jp/news/news20261120_2.html",
+   "category": "food"
   },
   {
    "id": "dhc",
    "name": "DHC",
    "genre": "その他",
    "color": "#1f3f8f",
-   "officialUrl": "https://www.dhc.co.jp/contents/limited/page_lp_fuku_202612.html"
+   "officialUrl": "https://www.dhc.co.jp/contents/limited/page_lp_fuku_202612.html",
+   "category": "cosme"
   },
   {
    "id": "attenir",
    "name": "アテニア",
    "genre": "その他",
    "color": "#7a2a5a",
-   "officialUrl": "https://www.attenir.co.jp/campaign/01/2611_99_a/index.html"
+   "officialUrl": "https://www.attenir.co.jp/campaign/01/2611_99_a/index.html",
+   "category": "cosme"
   },
   {
    "id": "pokemoncenter",
    "name": "ポケモンセンター",
    "genre": "その他",
    "color": "#b5121b",
-   "officialUrl": "https://www.pokemoncenter-online.com/4521329453866.html"
+   "officialUrl": "https://www.pokemoncenter-online.com/4521329453866.html",
+   "category": "hobby"
   },
   {
    "id": "moomin",
    "name": "ムーミン(MOOMIN SHOP)",
    "genre": "その他",
    "color": "#2f5f8a",
-   "officialUrl": "https://www.moomin.co.jp/news/products/6abcb3640e550"
+   "officialUrl": "https://www.moomin.co.jp/news/products/6abcb3640e550",
+   "category": "hobby"
   },
   {
    "id": "mitsukoshi",
    "name": "三越伊勢丹",
    "genre": "その他",
    "color": "#a3231f",
-   "officialUrl": "https://www.mistore.jp/shopping/feature/shops/f3/fukubukuro_sp.html"
+   "officialUrl": "https://www.mistore.jp/shopping/feature/shops/f3/fukubukuro_sp.html",
+   "category": null
   },
   {
    "id": "sogoseibu",
    "name": "そごう・西武(e.デパート)",
    "genre": "その他",
    "color": "#1f3f8f",
-   "officialUrl": "https://edepart.sogo-seibu.jp/brand/002622"
+   "officialUrl": "https://edepart.sogo-seibu.jp/brand/002622",
+   "category": null
   },
   {
    "id": "matsuyaginza",
    "name": "松屋銀座",
    "genre": "その他",
    "color": "#7a1f2b",
-   "officialUrl": "https://store.matsuya.com/cp.html?fkey=luckybag"
+   "officialUrl": "https://store.matsuya.com/cp.html?fkey=luckybag",
+   "category": null
   },
   {
    "id": "keio",
    "name": "京王百貨店",
    "genre": "その他",
    "color": "#a3231f",
-   "officialUrl": "https://www.keionet.com/info/shinjuku/topics/007269.html"
+   "officialUrl": "https://www.keionet.com/info/shinjuku/topics/007269.html",
+   "category": null
   },
   {
    "id": "kintetsu",
    "name": "近鉄百貨店",
    "genre": "その他",
    "color": "#8f1d1d",
-   "officialUrl": "https://www.d-kintetsu.co.jp/pages/2027fukubukuro/index.html"
+   "officialUrl": "https://www.d-kintetsu.co.jp/pages/2027fukubukuro/index.html",
+   "category": null
   },
   {
    "id": "zozotown",
    "name": "ZOZOTOWN",
    "genre": "その他",
    "color": "#2a2a2a",
-   "officialUrl": "https://zozo.jp/event/fukubukuro/"
+   "officialUrl": "https://zozo.jp/event/fukubukuro/",
+   "category": null
   },
   {
    "id": "aeonstyle",
    "name": "イオンスタイルオンライン",
    "genre": "その他",
    "color": "#a3341f",
-   "officialUrl": "https://aeonretail.com/Page/f-fukubukuro.aspx"
+   "officialUrl": "https://aeonretail.com/Page/f-fukubukuro.aspx",
+   "category": null
   },
   {
    "id": "shimamura",
    "name": "しまむら",
    "genre": "その他",
    "color": "#b5121b",
-   "officialUrl": "https://www.shimamura.gr.jp/shimamura/2026_27year/happybag/"
+   "officialUrl": "https://www.shimamura.gr.jp/shimamura/2026_27year/happybag/",
+   "category": null
   },
   {
    "id": "bape",
    "name": "A BATHING APE(BAPE)",
    "genre": "その他",
    "color": "#2a2a2a",
-   "officialUrl": "https://jp.bape.com/blogs/news/happybag2027-pre-order"
+   "officialUrl": "https://jp.bape.com/blogs/news/happybag2027-pre-order",
+   "category": "fashion"
   },
   {
    "id": "maisondefleur",
    "name": "Maison de FLEUR",
    "genre": "その他",
    "color": "#8a3b6b",
-   "officialUrl": "https://stripe-club.com/brand/maisondefleur/item/1008A26J0001"
+   "officialUrl": "https://stripe-club.com/brand/maisondefleur/item/1008A26J0001",
+   "category": "fashion"
   },
   {
    "id": "kinokuniya",
    "name": "紀ノ國屋",
    "genre": "飲食",
    "color": "#a3231f",
-   "officialUrl": "https://www.super-kinokuniya.jp/c/feature/happy-box"
+   "officialUrl": "https://www.super-kinokuniya.jp/c/feature/happy-box",
+   "category": "food"
   },
   {
    "id": "lamaison",
    "name": "ラ・メゾン アンソレイユターブル",
    "genre": "飲食",
    "color": "#7a4a12",
-   "officialUrl": "https://www.la-maison-online.jp/view/page/fukubukuro"
+   "officialUrl": "https://www.la-maison-online.jp/view/page/fukubukuro",
+   "category": "food"
   },
   {
    "id": "sucrey",
    "name": "シュクレイ",
    "genre": "飲食",
    "color": "#8a3b1f",
-   "officialUrl": "https://sucreyshopping.jp/shop/r/rProductType1-2-1/"
+   "officialUrl": "https://sucreyshopping.jp/shop/r/rProductType1-2-1/",
+   "category": "food"
   },
   {
    "id": "imuraya",
    "name": "井村屋",
    "genre": "飲食",
    "color": "#a3231f",
-   "officialUrl": "https://www.imuraya-webshop.jp/shop/r/r3005"
+   "officialUrl": "https://www.imuraya-webshop.jp/shop/r/r3005",
+   "category": "food"
   },
   {
    "id": "orion",
    "name": "オリオンビール",
    "genre": "飲食",
    "color": "#1d4f8a",
-   "officialUrl": "https://shop.orionbeer.co.jp/pages/fukubukuro"
+   "officialUrl": "https://shop.orionbeer.co.jp/pages/fukubukuro",
+   "category": "food"
   },
   {
    "id": "itoen",
    "name": "伊藤園(JAPANESE TEA STORE)",
    "genre": "飲食",
    "color": "#2f6b3a",
-   "officialUrl": "https://shop.itoen.jp/japanese-tea-store/feature/fuku2027/"
+   "officialUrl": "https://shop.itoen.jp/japanese-tea-store/feature/fuku2027/",
+   "category": "food"
   },
   {
    "id": "sapporo",
    "name": "サッポロビール(シュパーク)",
    "genre": "飲食",
    "color": "#1f3f6b",
-   "officialUrl": "https://shupark.sapporobeer.jp/"
+   "officialUrl": "https://shupark.sapporobeer.jp/",
+   "category": "food"
   },
   {
    "id": "alpen",
    "name": "アルペン(Alpen Online)",
    "genre": "その他",
    "color": "#1f5f3a",
-   "officialUrl": "https://store.alpen-group.jp/"
+   "officialUrl": "https://store.alpen-group.jp/",
+   "category": "sports"
   },
   {
    "id": "akachan",
    "name": "アカチャンホンポ",
    "genre": "その他",
    "color": "#b53a5a",
-   "officialUrl": "https://shop.akachan.jp/shop/g/g264785002/"
+   "officialUrl": "https://shop.akachan.jp/shop/g/g264785002/",
+   "category": "kids"
   },
   {
    "id": "princekamakura",
    "name": "鎌倉プリンスホテル",
    "genre": "飲食",
    "color": "#1f3f6b",
-   "officialUrl": "https://www.princehotels.co.jp/kamakura/newyear/"
+   "officialUrl": "https://www.princehotels.co.jp/kamakura/newyear/",
+   "category": "other"
+  },
+  {
+   "id": "villagev",
+   "name": "ヴィレッジヴァンガード",
+   "genre": "その他",
+   "color": "#a3231f",
+   "officialUrl": "https://www.village-v.co.jp/fukubukuro2027/",
+   "category": "hobby"
+  },
+  {
+   "id": "towelmuseum",
+   "name": "タオル美術館",
+   "genre": "その他",
+   "color": "#2f6b8a",
+   "officialUrl": "https://towelmuseum-shop.jp/pages/2027fukubukuro",
+   "category": "living"
+  },
+  {
+   "id": "nishikawa",
+   "name": "西川",
+   "genre": "その他",
+   "color": "#1f3f8f",
+   "officialUrl": "https://www.nishikawa1566.com/shop/e/eluckyny/",
+   "category": "living"
+  },
+  {
+   "id": "moonbat",
+   "name": "MOONBAT(オンワード・クローゼット)",
+   "genre": "その他",
+   "color": "#3a2a5a",
+   "officialUrl": "https://crosset.onward.co.jp/items/528_24-499-18050",
+   "category": "fashion"
+  },
+  {
+   "id": "newbalance",
+   "name": "ニューバランス",
+   "genre": "その他",
+   "color": "#6b6b6b",
+   "officialUrl": "https://www.rakuten.co.jp/newbalance-store/contents/luckybag/",
+   "category": "fashion"
   }
  ],
  "bags": [
@@ -1428,6 +1669,9 @@
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "スターバックス",
    "officialUrl": "https://www.starbucks.co.jp/youkou/luckybag/",
    "verifiedAt": "2026-11-29"
   },
@@ -1446,6 +1690,9 @@
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "コメダ珈琲店",
    "officialUrl": "https://www.komeda.co.jp/pdf/2027komeda_fuku.pdf",
    "verifiedAt": "2026-11-29"
   },
@@ -1464,6 +1711,9 @@
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "コメダ珈琲店",
    "officialUrl": "https://www.komeda.co.jp/pdf/2027komeda_fuku.pdf",
    "verifiedAt": "2026-11-29"
   },
@@ -1482,6 +1732,9 @@
    "saleAt": "2026-12-01",
    "saleTime": "11:00",
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "DEAN & DELUCA",
    "officialUrl": "https://www.deandeluca.co.jp/contents/special/detail/happy-bag",
    "verifiedAt": "2026-11-29"
   },
@@ -1500,6 +1753,9 @@
    "saleAt": "2026-12-08",
    "saleTime": "11:00",
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "DEAN & DELUCA",
    "officialUrl": "https://www.deandeluca.co.jp/contents/special/detail/happy-bag",
    "verifiedAt": "2026-11-29"
   },
@@ -1518,6 +1774,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "DEAN & DELUCA",
    "officialUrl": "https://www.deandeluca.co.jp/contents/special/detail/happy-bag",
    "verifiedAt": "2026-11-29"
   },
@@ -1536,6 +1795,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "焼肉きんぐ",
    "officialUrl": "https://www.yakiniku-king.jp/lp/fukubukuro2027/",
    "verifiedAt": "2026-11-06"
   },
@@ -1554,6 +1816,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "カルディ",
    "officialUrl": "https://www.kaldi.co.jp/ec/ext/fukubukuro2027.html",
    "verifiedAt": "2026-11-28"
   },
@@ -1572,6 +1837,9 @@
    "saleAt": "2027-01-01",
    "saleTime": "10:00",
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "カルディ",
    "officialUrl": "https://www.kaldi.co.jp/ec/ext/fukubukuro2027.html",
    "verifiedAt": "2026-11-28"
   },
@@ -1590,6 +1858,9 @@
    "saleAt": "2027-01-01",
    "saleTime": "10:00",
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "カルディ",
    "officialUrl": "https://www.kaldi.co.jp/ec/ext/fukubukuro2027.html",
    "verifiedAt": "2026-11-28"
   },
@@ -1608,6 +1879,9 @@
    "saleAt": "2027-01-01",
    "saleTime": "10:00",
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "カルディ",
    "officialUrl": "https://www.kaldi.co.jp/ec/ext/fukubukuro2027.html",
    "verifiedAt": "2026-11-28"
   },
@@ -1626,6 +1900,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "ミスタードーナツ",
    "officialUrl": "https://www.misterdonut.jp/businessinfo/news_release/",
    "verifiedAt": "2026-11-29"
   },
@@ -1644,6 +1921,9 @@
    "saleAt": "2026-12-30",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "モスバーガー",
    "officialUrl": "https://www.mos.jp/oc/haikyu2611/",
    "verifiedAt": "2026-11-13"
   },
@@ -1662,6 +1942,9 @@
    "saleAt": "2026-12-11",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "タリーズコーヒー",
    "officialUrl": "https://www.tullys.co.jp/company/pressrelease/2026/11/2027_happy_bag.html",
    "verifiedAt": "2026-11-13"
   },
@@ -1680,6 +1963,9 @@
    "saleAt": "2026-12-11",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "タリーズコーヒー",
    "officialUrl": "https://www.tullys.co.jp/company/pressrelease/2026/11/2027_happy_bag.html",
    "verifiedAt": "2026-11-13"
   },
@@ -1698,6 +1984,9 @@
    "saleAt": "2026-12-28",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "ミスタードーナツ",
    "officialUrl": "https://www.misterdonut.jp/m_menu/goods/fukubukuro2027_lp/",
    "verifiedAt": "2026-11-13"
   },
@@ -1716,6 +2005,9 @@
    "saleAt": "2026-12-28",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "ミスタードーナツ",
    "officialUrl": "https://www.misterdonut.jp/m_menu/goods/fukubukuro2027_lp/",
    "verifiedAt": "2026-11-13"
   },
@@ -1734,6 +2026,9 @@
    "saleAt": "2026-12-26",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "ドトールコーヒー",
    "officialUrl": "https://www.doutor.co.jp/dcs/campaign/2027_fukubukuro/index.html?utm_source=pr&utm_medium=official&utm_campaign=pr2027fuku",
    "verifiedAt": "2026-11-28"
   },
@@ -1752,6 +2047,9 @@
    "saleAt": "2026-12-26",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "ドトールコーヒー",
    "officialUrl": "https://www.doutor.co.jp/dcs/campaign/2027_fukubukuro/index.html?utm_source=pr&utm_medium=official&utm_campaign=pr2027fuku",
    "verifiedAt": "2026-11-28"
   },
@@ -1770,6 +2068,9 @@
    "saleAt": "2026-12-26",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "ドトールコーヒー",
    "officialUrl": "https://www.doutor.co.jp/dcs/campaign/2027_fukubukuro/index.html?utm_source=pr&utm_medium=official&utm_campaign=pr2027fuku",
    "verifiedAt": "2026-11-28"
   },
@@ -1788,6 +2089,9 @@
    "saleAt": "2026-12-26",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "ドトールコーヒー",
    "officialUrl": "https://www.doutor.co.jp/dcs/campaign/2027_fukubukuro/index.html?utm_source=pr&utm_medium=official&utm_campaign=pr2027fuku",
    "verifiedAt": "2026-11-28"
   },
@@ -1806,6 +2110,9 @@
    "saleAt": "2026-12-26",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "ドトールコーヒー",
    "officialUrl": "https://www.doutor.co.jp/dcs/campaign/2027_fukubukuro/index.html?utm_source=pr&utm_medium=official&utm_campaign=pr2027fuku",
    "verifiedAt": "2026-11-28"
   },
@@ -1824,6 +2131,9 @@
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "コメダ珈琲店",
    "officialUrl": "https://www.komeda.co.jp/pdf/2027komeda_fuku.pdf",
    "verifiedAt": "2026-11-29"
   },
@@ -1842,6 +2152,9 @@
    "saleAt": "2026-12-21",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "ジョリーパスタ",
    "officialUrl": "https://www.jolly-pasta.co.jp/special/fukubukuro_winter_01/",
    "verifiedAt": "2026-11-13"
   },
@@ -1860,6 +2173,9 @@
    "saleAt": "2027-01-01",
    "saleTime": "10:00",
    "payBy": null,
+   "kind": "product",
+   "category": "other",
+   "brand": "ファミリーマート",
    "officialUrl": "https://www.family.co.jp/company/news_releases/2026/20261106_01.html",
    "verifiedAt": "2026-11-13"
   },
@@ -1878,6 +2194,9 @@
    "saleAt": "2026-12-15",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "ステーキ宮",
    "officialUrl": "https://www.colowide.co.jp/datafile_new/pr_news_pdf_file_3098.pdf",
    "verifiedAt": "2026-11-13"
   },
@@ -1896,6 +2215,9 @@
    "saleAt": "2026-12-15",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "ステーキ宮",
    "officialUrl": "https://www.colowide.co.jp/datafile_new/pr_news_pdf_file_3098.pdf",
    "verifiedAt": "2026-11-13"
   },
@@ -1914,6 +2236,9 @@
    "saleAt": "2026-12-26",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "幸楽苑",
    "officialUrl": "https://www.kourakuen.co.jp/news/927",
    "verifiedAt": "2026-11-28"
   },
@@ -1932,6 +2257,9 @@
    "saleAt": "2026-12-26",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "かっぱ寿司",
    "officialUrl": "https://www.kappasushi.jp/2027/kappa-no-fukubukuro",
    "verifiedAt": "2026-11-13"
   },
@@ -1950,6 +2278,9 @@
    "saleAt": "2026-12-14",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "アフタヌーンティー",
    "officialUrl": "https://www.afternoon-tea.net/article/tearoom-campaign/newyearsbag2027/",
    "verifiedAt": "2026-11-28"
   },
@@ -1968,6 +2299,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "上島珈琲店",
    "officialUrl": "https://www.ueshima-coffee-ten.jp/news/information/happybag2027-1/",
    "verifiedAt": "2026-11-13"
   },
@@ -1986,6 +2320,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "上島珈琲店",
    "officialUrl": "https://www.ueshima-coffee-ten.jp/news/information/happybag2027-1/",
    "verifiedAt": "2026-11-13"
   },
@@ -2004,6 +2341,9 @@
    "saleAt": "2026-12-15",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "カルビ大将",
    "officialUrl": "https://fuku-atom.com/",
    "verifiedAt": "2026-11-13"
   },
@@ -2022,6 +2362,9 @@
    "saleAt": "2026-12-28",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "大戸屋",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000404.000017712.html",
    "verifiedAt": "2026-11-13"
   },
@@ -2040,6 +2383,9 @@
    "saleAt": "2026-12-18",
    "saleTime": "10:00",
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "ウェンディーズ・ファーストキッチン",
    "officialUrl": "https://wendys-firstkitchen.co.jp/news/?nwid=1369",
    "verifiedAt": "2026-11-13"
   },
@@ -2058,6 +2404,9 @@
    "saleAt": "2026-12-28",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "ココス",
    "officialUrl": "https://www.cocos-jpn.co.jp/luckybag2027/",
    "verifiedAt": "2026-11-13"
   },
@@ -2076,6 +2425,9 @@
    "saleAt": "2026-12-26",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "プロント",
    "officialUrl": "https://www.pronto.co.jp/special/pandorobo-anime/",
    "verifiedAt": "2026-11-13"
   },
@@ -2094,6 +2446,9 @@
    "saleAt": "2026-12-26",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "ピソラ",
    "officialUrl": "https://pisola.jp/fukubukuro2027-2",
    "verifiedAt": "2026-11-13"
   },
@@ -2112,6 +2467,9 @@
    "saleAt": "2026-12-02",
    "saleTime": "20:00",
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "カフェ・ド・クリエ",
    "officialUrl": "https://c-united.co.jp/crie/campaign/2026-winter/",
    "verifiedAt": "2026-11-29"
   },
@@ -2130,6 +2488,9 @@
    "saleAt": "2026-10-03",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "松屋",
    "officialUrl": "https://e-shop.matsuyafoods.co.jp/products/fuku-k2027",
    "verifiedAt": "2026-11-13"
   },
@@ -2148,6 +2509,9 @@
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "丸山珈琲",
    "officialUrl": "https://shop.maruyamacoffee.com/blogs/feature/15409",
    "verifiedAt": "2026-11-13"
   },
@@ -2166,6 +2530,9 @@
    "saleAt": "2026-12-24",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "nana's green tea",
    "officialUrl": "https://www.nanasgreentea.com/pages/2027fukubukuro",
    "verifiedAt": "2026-11-29"
   },
@@ -2184,6 +2551,9 @@
    "saleAt": "2026-12-25",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "久世福商店",
    "officialUrl": "https://kuzefuku.com/?p=117855",
    "verifiedAt": "2026-11-13"
   },
@@ -2202,6 +2572,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "PAPABUBBLE",
    "officialUrl": "https://papabubble.co.jp/pages/2027happybag",
    "verifiedAt": "2026-11-13"
   },
@@ -2220,6 +2593,9 @@
    "saleAt": "2026-12-01",
    "saleTime": "13:00",
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "エスビー食品",
    "officialUrl": "https://www.sbotodoke.com/shop/pages/fukubukuro2027.aspx",
    "verifiedAt": "2026-11-29"
   },
@@ -2238,6 +2614,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "サンクゼール",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000253.000158568.html",
    "verifiedAt": "2026-11-28"
   },
@@ -2256,6 +2635,9 @@
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "眼鏡市場",
    "officialUrl": "https://www.meganeichiba.jp/lp/fukubukuro2027/",
    "verifiedAt": "2026-11-29"
   },
@@ -2274,6 +2656,9 @@
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "眼鏡市場",
    "officialUrl": "https://www.meganeichiba.jp/lp/fukubukuro2027/",
    "verifiedAt": "2026-11-13"
   },
@@ -2292,6 +2677,9 @@
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "cosme",
+   "brand": "よーじや",
    "officialUrl": "https://www.yojiya.co.jp/archives/6025",
    "verifiedAt": "2026-11-28"
   },
@@ -2310,6 +2698,9 @@
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "cosme",
+   "brand": "コスメキッチン",
    "officialUrl": "https://www.cosmekitchen-webstore.jp/Page/Lp/luckybag/",
    "verifiedAt": "2026-11-23"
   },
@@ -2328,6 +2719,9 @@
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "cosme",
+   "brand": "コスメキッチン",
    "officialUrl": "https://www.cosmekitchen-webstore.jp/Page/Lp/luckybag/",
    "verifiedAt": "2026-11-23"
   },
@@ -2346,6 +2740,9 @@
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "cosme",
+   "brand": "コスメキッチン",
    "officialUrl": "https://www.cosmekitchen-webstore.jp/Page/Lp/luckybag/",
    "verifiedAt": "2026-11-23"
   },
@@ -2364,6 +2761,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "LILY BROWN",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000004570.000018505.html",
    "verifiedAt": "2026-11-28"
   },
@@ -2382,6 +2782,9 @@
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "sports",
+   "brand": "ヒマラヤ",
    "officialUrl": "https://www.himaraya.co.jp/category/feature_fukubukuro",
    "verifiedAt": "2026-11-13"
   },
@@ -2400,6 +2803,9 @@
    "saleAt": "2026-12-23",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "フェイラー",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000250.000030941.html",
    "verifiedAt": "2026-11-13"
   },
@@ -2418,6 +2824,9 @@
    "saleAt": "2026-12-23",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "フェイラー",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000250.000030941.html",
    "verifiedAt": "2026-11-13"
   },
@@ -2436,6 +2845,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "&Vogue",
    "officialUrl": "https://www.and-vogue.shop/c/happybag",
    "verifiedAt": "2026-11-13"
   },
@@ -2454,6 +2866,9 @@
    "saleAt": "2026-12-03",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "kids",
+   "brand": "ミキハウス",
    "officialUrl": "https://www.mikihouse.com/shop/ja/events/detail/fukubukuro-2027",
    "verifiedAt": "2026-11-13"
   },
@@ -2472,6 +2887,9 @@
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "cosme",
+   "brand": "Biople",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000004581.000018505.html",
    "verifiedAt": "2026-11-13"
   },
@@ -2490,6 +2908,9 @@
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "cosme",
+   "brand": "Biople",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000004581.000018505.html",
    "verifiedAt": "2026-11-13"
   },
@@ -2508,6 +2929,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "cosme",
+   "brand": "ハーバー研究所",
    "officialUrl": "https://www.haba.co.jp/f/h-005009434",
    "verifiedAt": "2026-11-28"
   },
@@ -2526,6 +2950,9 @@
    "saleAt": "2026-12-01",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "books",
+   "brand": "デルフォニックス",
    "officialUrl": "https://www.delfonics.com/journal/product/41872",
    "verifiedAt": "2026-11-13"
   },
@@ -2544,6 +2971,9 @@
    "saleAt": "2026-12-03",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "珈琲館",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000191.000079423.html",
    "verifiedAt": "2026-11-13"
   },
@@ -2562,6 +2992,9 @@
    "saleAt": "2026-11-04",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "成城石井",
    "officialUrl": "https://seijoishii.com/collections/hukubukuro_2027winter",
    "verifiedAt": "2026-11-13"
   },
@@ -2580,6 +3013,9 @@
    "saleAt": "2026-11-04",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "成城石井",
    "officialUrl": "https://seijoishii.com/collections/hukubukuro_2027winter",
    "verifiedAt": "2026-11-13"
   },
@@ -2598,6 +3034,9 @@
    "saleAt": "2026-11-04",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "成城石井",
    "officialUrl": "https://seijoishii.com/collections/hukubukuro_2027winter",
    "verifiedAt": "2026-11-13"
   },
@@ -2616,6 +3055,9 @@
    "saleAt": "2026-11-04",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "成城石井",
    "officialUrl": "https://seijoishii.com/collections/hukubukuro_2027winter",
    "verifiedAt": "2026-11-13"
   },
@@ -2634,6 +3076,9 @@
    "saleAt": "2026-12-25",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "祇園辻利",
    "officialUrl": "https://shop.giontsujiri.co.jp/collections/happybag2027",
    "verifiedAt": "2026-11-29"
   },
@@ -2652,6 +3097,9 @@
    "saleAt": "2027-01-08",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "スタイルブレッド",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000193.000012525.html",
    "verifiedAt": "2026-11-13"
   },
@@ -2670,6 +3118,9 @@
    "saleAt": "2027-01-08",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "スタイルブレッド",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000193.000012525.html",
    "verifiedAt": "2026-11-13"
   },
@@ -2688,6 +3139,9 @@
    "saleAt": "2027-01-09",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "fuacha(CROSSASIA)",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000043.000016224.html",
    "verifiedAt": "2026-11-13"
   },
@@ -2706,6 +3160,9 @@
    "saleAt": "2026-12-03",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "カフェ・ベローチェ",
    "officialUrl": "https://c-united.co.jp/veloce/pdf/ve261105.pdf",
    "verifiedAt": "2026-11-13"
   },
@@ -2724,6 +3181,9 @@
    "saleAt": "2026-12-26",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "サンマルクカフェ",
    "officialUrl": "https://saintmarc-cafe-happybag.com",
    "verifiedAt": "2026-11-13"
   },
@@ -2742,6 +3202,9 @@
    "saleAt": "2026-12-26",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "サンマルクカフェ",
    "officialUrl": "https://saintmarc-cafe-happybag.com",
    "verifiedAt": "2026-11-13"
   },
@@ -2760,6 +3223,9 @@
    "saleAt": "2026-12-26",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "サンマルクカフェ",
    "officialUrl": "https://saintmarc-cafe-happybag.com",
    "verifiedAt": "2026-11-13"
   },
@@ -2778,6 +3244,9 @@
    "saleAt": "2026-12-26",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "サンマルクカフェ",
    "officialUrl": "https://saintmarc-cafe-happybag.com",
    "verifiedAt": "2026-11-13"
   },
@@ -2796,6 +3265,9 @@
    "saleAt": "2026-12-23",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "エクセルシオール カフェ",
    "officialUrl": "https://www.doutor.co.jp/exc/products/happybag/2027_winter/index.html",
    "verifiedAt": "2026-11-13"
   },
@@ -2814,6 +3286,9 @@
    "saleAt": "2026-12-23",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "エクセルシオール カフェ",
    "officialUrl": "https://www.doutor.co.jp/exc/products/happybag/2027_winter/index.html",
    "verifiedAt": "2026-11-13"
   },
@@ -2832,6 +3307,9 @@
    "saleAt": "2026-12-23",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "エクセルシオール カフェ",
    "officialUrl": "https://www.doutor.co.jp/exc/products/happybag/2027_winter/index.html",
    "verifiedAt": "2026-11-13"
   },
@@ -2850,6 +3328,9 @@
    "saleAt": "2026-12-26",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "BAKE CHEESE TART",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000324.000014043.html",
    "verifiedAt": "2026-11-28"
   },
@@ -2868,6 +3349,9 @@
    "saleAt": "2026-12-26",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "BAKE CHEESE TART",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000324.000014043.html",
    "verifiedAt": "2026-11-28"
   },
@@ -2886,6 +3370,9 @@
    "saleAt": "2027-01-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "BAKE CHEESE TART",
    "officialUrl": "https://bake-the-online.com/products/bake-cheese-tart-happy-box2027",
    "verifiedAt": "2026-11-13"
   },
@@ -2904,6 +3391,9 @@
    "saleAt": "2026-11-19",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "UCC上島珈琲",
    "officialUrl": "https://www.ucc.co.jp/company/news/2026/rel261111.html",
    "verifiedAt": "2026-11-13"
   },
@@ -2922,6 +3412,9 @@
    "saleAt": "2026-11-19",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "UCC上島珈琲",
    "officialUrl": "https://www.ucc.co.jp/company/news/2026/rel261111.html",
    "verifiedAt": "2026-11-13"
   },
@@ -2940,6 +3433,9 @@
    "saleAt": "2026-11-19",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "UCC上島珈琲",
    "officialUrl": "https://www.ucc.co.jp/company/news/2026/rel261111.html",
    "verifiedAt": "2026-11-13"
   },
@@ -2958,6 +3454,9 @@
    "saleAt": "2026-12-18",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "UCC上島珈琲",
    "officialUrl": "https://www.ucc.co.jp/company/news/2026/rel261111.html",
    "verifiedAt": "2026-11-13"
   },
@@ -2976,6 +3475,9 @@
    "saleAt": "2026-12-18",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "UCC上島珈琲",
    "officialUrl": "https://www.ucc.co.jp/company/news/2026/rel261111.html",
    "verifiedAt": "2026-11-13"
   },
@@ -2994,6 +3496,9 @@
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "UCCカフェメルカード",
    "officialUrl": "https://www.coffeestyleucc.co.jp/mercard_luckybag2027/",
    "verifiedAt": "2026-11-13"
   },
@@ -3012,6 +3517,9 @@
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "UCCカフェメルカード",
    "officialUrl": "https://www.coffeestyleucc.co.jp/mercard_luckybag2027/",
    "verifiedAt": "2026-11-13"
   },
@@ -3030,6 +3538,9 @@
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "UCCカフェメルカード",
    "officialUrl": "https://www.coffeestyleucc.co.jp/mercard_luckybag2027/",
    "verifiedAt": "2026-11-13"
   },
@@ -3048,6 +3559,9 @@
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "UCCカフェメルカード",
    "officialUrl": "https://www.coffeestyleucc.co.jp/mercard_luckybag2027/",
    "verifiedAt": "2026-11-13"
   },
@@ -3066,6 +3580,9 @@
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "UCCカフェメルカード",
    "officialUrl": "https://www.coffeestyleucc.co.jp/mercard_luckybag2027/",
    "verifiedAt": "2026-11-13"
   },
@@ -3084,6 +3601,9 @@
    "saleAt": "2026-11-12",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "吉野家",
    "officialUrl": "https://www.yoshinoya.com/wp-content/uploads/2026/11/11173759/news_2026111201.pdf",
    "verifiedAt": "2026-11-13"
   },
@@ -3102,6 +3622,9 @@
    "saleAt": "2026-11-12",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "吉野家",
    "officialUrl": "https://www.yoshinoya.com/wp-content/uploads/2026/11/11173759/news_2026111201.pdf",
    "verifiedAt": "2026-11-13"
   },
@@ -3120,6 +3643,9 @@
    "saleAt": "2026-11-12",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "吉野家",
    "officialUrl": "https://www.yoshinoya.com/wp-content/uploads/2026/11/11173759/news_2026111201.pdf",
    "verifiedAt": "2026-11-13"
   },
@@ -3138,6 +3664,9 @@
    "saleAt": "2027-01-06",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "鎌倉紅谷",
    "officialUrl": "https://www.kamakurabeniya.com/blogs/news/happybag2027",
    "verifiedAt": "2026-11-13"
   },
@@ -3156,6 +3685,9 @@
    "saleAt": "2027-01-06",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "鎌倉紅谷",
    "officialUrl": "https://www.kamakurabeniya.com/blogs/news/happybag2027",
    "verifiedAt": "2026-11-13"
   },
@@ -3174,6 +3706,9 @@
    "saleAt": "2027-01-14",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "鎌倉紅谷",
    "officialUrl": "https://beniya-ajisai.co.jp/news/post_news/20729/",
    "verifiedAt": "2026-11-13"
   },
@@ -3192,6 +3727,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "鎌倉紅谷",
    "officialUrl": "https://beniya-ajisai.co.jp/news/post_news/20729/",
    "verifiedAt": "2026-11-13"
   },
@@ -3210,6 +3748,9 @@
    "saleAt": "2026-12-24",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "チーズガーデン",
    "officialUrl": "https://cheesegarden.jp/pages/onlineshop",
    "verifiedAt": "2026-11-13"
   },
@@ -3228,6 +3769,9 @@
    "saleAt": "2026-12-24",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "チーズガーデン",
    "officialUrl": "https://cheesegarden.jp/pages/onlineshop",
    "verifiedAt": "2026-11-13"
   },
@@ -3246,6 +3790,9 @@
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "チーズガーデン",
    "officialUrl": "https://cheesegarden.jp/pages/onlineshop",
    "verifiedAt": "2026-11-13"
   },
@@ -3264,6 +3811,9 @@
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "チーズガーデン",
    "officialUrl": "https://cheesegarden.jp/pages/onlineshop",
    "verifiedAt": "2026-11-13"
   },
@@ -3282,6 +3832,9 @@
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "北海道生まれ和食処とんでん",
    "officialUrl": "https://www.tonden.co.jp/info/detail/2736053",
    "verifiedAt": "2026-11-28"
   },
@@ -3300,6 +3853,9 @@
    "saleAt": "2026-12-25",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "ペッパーランチ",
    "officialUrl": "https://pepperlunch.com/news/16509/",
    "verifiedAt": "2026-11-13"
   },
@@ -3318,6 +3874,9 @@
    "saleAt": "2026-12-25",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "ペッパーランチ",
    "officialUrl": "https://pepperlunch.com/news/16509/",
    "verifiedAt": "2026-11-13"
   },
@@ -3336,6 +3895,9 @@
    "saleAt": "2026-12-25",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "ペッパーランチ",
    "officialUrl": "https://pepperlunch.com/news/16509/",
    "verifiedAt": "2026-11-13"
   },
@@ -3354,6 +3916,9 @@
    "saleAt": "2026-12-26",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "天下一品",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000047.000152950.html",
    "verifiedAt": "2026-11-29"
   },
@@ -3372,6 +3937,9 @@
    "saleAt": "2026-12-17",
    "saleTime": "12:00",
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "PRESS BUTTER SAND",
    "officialUrl": "https://buttersand.com/news/happybox_2027/",
    "verifiedAt": "2026-11-13"
   },
@@ -3390,6 +3958,9 @@
    "saleAt": "2026-12-17",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "PRESS BUTTER SAND",
    "officialUrl": "https://buttersand.com/news/happybox_2027/",
    "verifiedAt": "2026-11-13"
   },
@@ -3408,6 +3979,9 @@
    "saleAt": "2026-12-17",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "PRESS BUTTER SAND",
    "officialUrl": "https://buttersand.com/news/happybox_2027/",
    "verifiedAt": "2026-11-13"
   },
@@ -3426,6 +4000,9 @@
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "PRESS BUTTER SAND",
    "officialUrl": "https://buttersand.com/news/happybox_2027/",
    "verifiedAt": "2026-11-13"
   },
@@ -3444,6 +4021,9 @@
    "saleAt": "2026-12-26",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "RINGO",
    "officialUrl": "https://ringo-applepie.com/news/happybox2027/",
    "verifiedAt": "2026-11-13"
   },
@@ -3462,6 +4042,9 @@
    "saleAt": "2026-12-26",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "RINGO",
    "officialUrl": "https://ringo-applepie.com/news/happybox2027/",
    "verifiedAt": "2026-11-13"
   },
@@ -3480,6 +4063,9 @@
    "saleAt": "2027-01-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "RINGO",
    "officialUrl": "https://ringo-applepie.com/news/happybox2027/",
    "verifiedAt": "2026-11-13"
   },
@@ -3498,6 +4084,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "TEA MOTIVATION",
    "officialUrl": "https://danball-hompo.com/shop/g/gTNHB27100/",
    "verifiedAt": "2026-11-13"
   },
@@ -3516,6 +4105,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "Mila Owen",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000004590.000018505.html",
    "verifiedAt": "2026-11-13"
   },
@@ -3534,6 +4126,9 @@
    "saleAt": "2026-11-17",
    "saleTime": "12:00",
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "SNIDEL",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000004597.000018505.html",
    "verifiedAt": "2026-11-13"
   },
@@ -3552,6 +4147,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "kids",
+   "brand": "BeBe/WASK(べべ)",
    "officialUrl": "https://bebe.co.jp/news/17714",
    "verifiedAt": "2026-11-13"
   },
@@ -3570,6 +4168,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "kids",
+   "brand": "BeBe/WASK(べべ)",
    "officialUrl": "https://bebe.co.jp/news/17714",
    "verifiedAt": "2026-11-13"
   },
@@ -3588,6 +4189,9 @@
    "saleAt": "2026-12-28",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "OWNDAYS",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000310.000005214.html",
    "verifiedAt": "2026-11-13"
   },
@@ -3606,6 +4210,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "Zoff",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000001036.000002864.html",
    "verifiedAt": "2026-11-13"
   },
@@ -3624,6 +4231,9 @@
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "living",
+   "brand": "ecostore",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000004552.000018505.html",
    "verifiedAt": "2026-11-13"
   },
@@ -3642,6 +4252,9 @@
    "saleAt": "2027-01-02",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "living",
+   "brand": "ecostore",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000004552.000018505.html",
    "verifiedAt": "2026-11-13"
   },
@@ -3660,6 +4273,9 @@
    "saleAt": "2026-12-29",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "pet",
+   "brand": "ペテモ",
    "officialUrl": "https://www.aeonpet.com/campaign/luckybag-2027.html",
    "verifiedAt": "2026-11-13"
   },
@@ -3678,6 +4294,9 @@
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "pet",
+   "brand": "ペテモ",
    "officialUrl": "https://www.aeonpet.com/campaign/luckybag-2027.html",
    "verifiedAt": "2026-11-13"
   },
@@ -3696,6 +4315,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "pet",
+   "brand": "ペテモ",
    "officialUrl": "https://www.aeonpet.com/campaign/luckybag-2027.html",
    "verifiedAt": "2026-11-13"
   },
@@ -3714,6 +4336,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "pet",
+   "brand": "ペテモ",
    "officialUrl": "https://www.aeonpet.com/campaign/luckybag-2027.html",
    "verifiedAt": "2026-11-13"
   },
@@ -3732,6 +4357,9 @@
    "saleAt": "2027-01-02",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "cosme",
+   "brand": "ちふれ化粧品",
    "officialUrl": "https://abenoharukas.d-kintetsu.co.jp/pages/202611fukubukuro_reserve1/index.html",
    "verifiedAt": "2026-11-13"
   },
@@ -3750,6 +4378,9 @@
    "saleAt": "2027-01-02",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "cosme",
+   "brand": "生活の木",
    "officialUrl": "https://abenoharukas.d-kintetsu.co.jp/pages/202611fukubukuro_reserve1/index.html",
    "verifiedAt": "2026-11-13"
   },
@@ -3768,6 +4399,9 @@
    "saleAt": "2027-01-02",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "cosme",
+   "brand": "生活の木",
    "officialUrl": "https://abenoharukas.d-kintetsu.co.jp/pages/202611fukubukuro_reserve1/index.html",
    "verifiedAt": "2026-11-13"
   },
@@ -3786,6 +4420,9 @@
    "saleAt": "2027-01-02",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "cosme",
+   "brand": "生活の木",
    "officialUrl": "https://abenoharukas.d-kintetsu.co.jp/pages/202611fukubukuro_reserve1/index.html",
    "verifiedAt": "2026-11-13"
   },
@@ -3804,6 +4441,9 @@
    "saleAt": "2026-12-25",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "kids",
+   "brand": "アンパンマンキッズコレクション",
    "officialUrl": "https://abenoharukas.d-kintetsu.co.jp/pages/202611fukubukuro_reserve1/index.html",
    "verifiedAt": "2026-11-13"
   },
@@ -3822,6 +4462,9 @@
    "saleAt": "2027-01-02",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "kids",
+   "brand": "KP・KPBOY",
    "officialUrl": "https://abenoharukas.d-kintetsu.co.jp/pages/202611fukubukuro_reserve1/index.html",
    "verifiedAt": "2026-11-13"
   },
@@ -3840,6 +4483,9 @@
    "saleAt": "2026-12-26",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "hobby",
+   "brand": "サンリオ",
    "officialUrl": "https://www.sanrio.co.jp/news/goods/mx-happybag-20261120/",
    "verifiedAt": "2026-11-29"
   },
@@ -3858,6 +4504,9 @@
    "saleAt": "2027-01-02",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "イストワール",
    "officialUrl": "https://abenoharukas.d-kintetsu.co.jp/pages/202611fukubukuro_reserve1/index.html",
    "verifiedAt": "2026-11-13"
   },
@@ -3876,6 +4525,9 @@
    "saleAt": "2027-01-04",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "cosme",
+   "brand": "スチームクリーム",
    "officialUrl": "https://www.tobu-dept.jp/ikebukuro/event/detail/9253",
    "verifiedAt": "2026-11-13"
   },
@@ -3894,6 +4546,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "living",
+   "brand": "ロイヤルコペンハーゲン",
    "officialUrl": "https://www.daimaru-matsuzakaya.jp/special/fukubukuro/",
    "verifiedAt": "2026-11-13"
   },
@@ -3912,6 +4567,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "living",
+   "brand": "イッタラ",
    "officialUrl": "https://www.daimaru-matsuzakaya.jp/special/fukubukuro/",
    "verifiedAt": "2026-11-13"
   },
@@ -3930,6 +4588,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "living",
+   "brand": "アラビア",
    "officialUrl": "https://www.daimaru-matsuzakaya.jp/special/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -3948,6 +4609,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "ルーニィ",
    "officialUrl": "https://www.daimaru-matsuzakaya.jp/special/fukubukuro/",
    "verifiedAt": "2026-11-13"
   },
@@ -3966,6 +4630,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "ACCA",
    "officialUrl": "https://www.daimaru-matsuzakaya.jp/special/fukubukuro/",
    "verifiedAt": "2026-11-13"
   },
@@ -3984,6 +4651,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "ヒールクリーク",
    "officialUrl": "https://www.daimaru-matsuzakaya.jp/special/fukubukuro/",
    "verifiedAt": "2026-11-13"
   },
@@ -4002,6 +4672,9 @@
    "saleAt": "2027-01-01",
    "saleTime": "10:00",
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "フォションホテル京都",
    "officialUrl": "https://www.hokkaido-np.co.jp/article/1382688/",
    "verifiedAt": "2026-11-13"
   },
@@ -4020,6 +4693,9 @@
    "saleAt": "2026-12-30",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "成城石井",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000168.000027211.html",
    "verifiedAt": "2026-11-13"
   },
@@ -4038,6 +4714,9 @@
    "saleAt": "2026-12-26",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "成城石井",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000168.000027211.html",
    "verifiedAt": "2026-11-13"
   },
@@ -4056,6 +4735,9 @@
    "saleAt": "2026-12-26",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "living",
+   "brand": "日本橋木屋",
    "officialUrl": "https://www.tobu-dept.jp/ikebukuro/event/detail/9253",
    "verifiedAt": "2026-11-13"
   },
@@ -4074,6 +4756,9 @@
    "saleAt": "2027-01-03",
    "saleTime": "13:00",
    "payBy": null,
+   "kind": "product",
+   "category": "living",
+   "brand": "ビタクラフト",
    "officialUrl": "https://www.tobu-dept.jp/ikebukuro/event/detail/9253",
    "verifiedAt": "2026-11-13"
   },
@@ -4092,6 +4777,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "other",
+   "brand": "高島屋",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000001619.000069859.html",
    "verifiedAt": "2026-11-13"
   },
@@ -4110,6 +4798,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "高島屋",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000001619.000069859.html",
    "verifiedAt": "2026-11-13"
   },
@@ -4128,6 +4819,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "高島屋",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000001619.000069859.html",
    "verifiedAt": "2026-11-13"
   },
@@ -4146,6 +4840,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "高島屋",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000001619.000069859.html",
    "verifiedAt": "2026-11-13"
   },
@@ -4164,6 +4861,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "cosme",
+   "brand": "高島屋",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000001619.000069859.html",
    "verifiedAt": "2026-11-13"
   },
@@ -4182,6 +4882,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "sports",
+   "brand": "ゴルフプラザアクティブ",
    "officialUrl": "https://www.daimaru-matsuzakaya.jp/special/fukubukuro",
    "verifiedAt": "2026-11-13"
   },
@@ -4200,6 +4903,9 @@
    "saleAt": "2027-01-03",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "kids",
+   "brand": "メゾピアノ",
    "officialUrl": "https://www.hankyu-dept.co.jp/honten/shopnews/detail/12718300_2067.html",
    "verifiedAt": "2026-11-13"
   },
@@ -4218,6 +4924,9 @@
    "saleAt": "2026-12-18",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "松北園",
    "officialUrl": "https://www.mistore.jp/shopping/product/900000000000000002535859.html",
    "verifiedAt": "2026-11-13"
   },
@@ -4236,6 +4945,9 @@
    "saleAt": "2026-12-18",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "ケーファー",
    "officialUrl": "https://www.mistore.jp/shopping/product/900000000000000003749963.html",
    "verifiedAt": "2026-11-13"
   },
@@ -4254,6 +4966,9 @@
    "saleAt": "2027-01-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "hobby",
+   "brand": "スヌーピー",
    "officialUrl": "https://www.mistore.jp/shopping/product/900000000000000003741512.html",
    "verifiedAt": "2026-11-13"
   },
@@ -4272,6 +4987,9 @@
    "saleAt": "2027-01-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "living",
+   "brand": "SWEET DROPS HOME",
    "officialUrl": "https://www.mistore.jp/shopping/product/900000000000000003741513.html",
    "verifiedAt": "2026-11-13"
   },
@@ -4290,6 +5008,9 @@
    "saleAt": "2026-12-18",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "living",
+   "brand": "MODERN NOTES",
    "officialUrl": "https://www.mistore.jp/shopping/product/900000000000000003761654.html",
    "verifiedAt": "2026-11-13"
   },
@@ -4308,6 +5029,9 @@
    "saleAt": "2026-12-04",
    "saleTime": "09:00",
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ビックカメラ",
    "officialUrl": "https://www.biccamera.com/bc/c/sale/special/fukubako/index.html",
    "verifiedAt": "2026-11-19"
   },
@@ -4326,6 +5050,9 @@
    "saleAt": "2026-12-27",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "クリスピー・クリーム・ドーナツ",
    "officialUrl": "https://krispykreme.jp/news/16675/",
    "verifiedAt": "2026-11-19"
   },
@@ -4344,6 +5071,9 @@
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "クリスピー・クリーム・ドーナツ",
    "officialUrl": "https://krispykreme.jp/news/16675/",
    "verifiedAt": "2026-11-19"
   },
@@ -4362,6 +5092,9 @@
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "クリスピー・クリーム・ドーナツ",
    "officialUrl": "https://krispykreme.jp/news/16675/",
    "verifiedAt": "2026-11-19"
   },
@@ -4380,6 +5113,9 @@
    "saleAt": "2026-12-27",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "hobby",
+   "brand": "ディズニーストア",
    "officialUrl": "https://store.disney.co.jp/goods/4550586611887.html",
    "verifiedAt": "2026-11-23"
   },
@@ -4398,6 +5134,9 @@
    "saleAt": "2027-01-01",
    "saleTime": "10:00",
    "payBy": null,
+   "kind": "product",
+   "category": "hobby",
+   "brand": "ディズニーストア",
    "officialUrl": "https://store.disney.co.jp/goods/4550586611894.html",
    "verifiedAt": "2026-11-23"
   },
@@ -4416,6 +5155,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "living",
+   "brand": "3COINS",
    "officialUrl": "https://www.palcloset.jp/display/item/2626-CSHAPPYBOX/",
    "verifiedAt": "2026-11-23"
   },
@@ -4434,6 +5176,9 @@
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "マクドナルド",
    "officialUrl": "https://www.mcdonalds.co.jp/campaign/lb-2027-fgvi2/",
    "verifiedAt": "2026-11-29"
   },
@@ -4452,6 +5197,9 @@
    "saleAt": "2026-12-26",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "丸源ラーメン",
    "officialUrl": "https://www.syodai-marugen.jp/lp/fukubukuro2027/",
    "verifiedAt": "2026-11-28"
   },
@@ -4470,6 +5218,9 @@
    "saleAt": "2026-12-01",
    "saleTime": "11:00",
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "八天堂",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000407.000061362.html",
    "verifiedAt": "2026-11-26"
   },
@@ -4488,6 +5239,9 @@
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "ovgo Baker",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000047.000069636.html",
    "verifiedAt": "2026-11-28"
   },
@@ -4506,6 +5260,9 @@
    "saleAt": "2026-12-19",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "ルピシア",
    "officialUrl": "https://www.lupicia.com/shop/e/efuku/",
    "verifiedAt": "2026-11-29"
   },
@@ -4524,6 +5281,9 @@
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "ヴィ・ド・フランス",
    "officialUrl": "https://www.viedefrance.co.jp/%E3%80%8E%E6%96%B0%E6%98%A5%E7%A6%8F%E8%A2%8B2027%E3%80%8F%EF%BD%9E2026%E5%B9%B412%E6%9C%881%E6%97%A5%E3%82%88%E3%82%8A%E4%BA%88%E7%B4%84%E9%96%8B%E5%A7%8B%EF%BC%81%EF%BD%9E/",
    "verifiedAt": "2026-11-29"
   },
@@ -4542,6 +5302,9 @@
    "saleAt": "2026-12-01",
    "saleTime": "10:00",
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "銚子丸",
    "officialUrl": "https://appli.choushimaru.co.jp/ec/2027winterfukubukuro",
    "verifiedAt": "2026-11-29"
   },
@@ -4560,6 +5323,9 @@
    "saleAt": "2026-12-14",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "ラーメン魁力屋",
    "officialUrl": "https://www.kairikiya.co.jp/news/7081",
    "verifiedAt": "2026-11-28"
   },
@@ -4578,6 +5344,9 @@
    "saleAt": "2026-12-24",
    "saleTime": "08:00",
    "payBy": null,
+   "kind": "product",
+   "category": "other",
+   "brand": "セブン-イレブン",
    "officialUrl": "https://7net.omni7.jp/general/027017/261119luckybag.html",
    "verifiedAt": "2026-11-26"
   },
@@ -4596,6 +5365,9 @@
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "cosme",
+   "brand": "ジュリーク",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000123.000048065.html",
    "verifiedAt": "2026-11-26"
   },
@@ -4614,6 +5386,9 @@
    "saleAt": "2026-12-04",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ビックカメラ",
    "officialUrl": "https://www.biccamera.com/bc/c/sale/special/fukubako/index.html",
    "verifiedAt": "2026-11-26"
   },
@@ -4632,6 +5407,9 @@
    "saleAt": "2026-12-04",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ビックカメラ",
    "officialUrl": "https://www.biccamera.com/bc/c/sale/special/fukubako/index.html",
    "verifiedAt": "2026-11-26"
   },
@@ -4650,6 +5428,9 @@
    "saleAt": "2026-12-04",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ビックカメラ",
    "officialUrl": "https://www.biccamera.com/bc/c/sale/special/fukubako/index.html",
    "verifiedAt": "2026-11-26"
   },
@@ -4668,6 +5449,9 @@
    "saleAt": "2026-12-04",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ビックカメラ",
    "officialUrl": "https://www.biccamera.com/bc/c/sale/special/fukubako/index.html",
    "verifiedAt": "2026-11-26"
   },
@@ -4686,6 +5470,9 @@
    "saleAt": "2026-12-04",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ビックカメラ",
    "officialUrl": "https://www.biccamera.com/bc/c/sale/special/fukubako/index.html",
    "verifiedAt": "2026-11-26"
   },
@@ -4704,6 +5491,9 @@
    "saleAt": "2026-12-04",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ビックカメラ",
    "officialUrl": "https://www.biccamera.com/bc/c/sale/special/fukubako/index.html",
    "verifiedAt": "2026-11-26"
   },
@@ -4722,6 +5512,9 @@
    "saleAt": "2026-12-04",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ビックカメラ",
    "officialUrl": "https://www.biccamera.com/bc/c/sale/special/fukubako/index.html",
    "verifiedAt": "2026-11-26"
   },
@@ -4740,6 +5533,9 @@
    "saleAt": "2026-12-04",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ビックカメラ",
    "officialUrl": "https://www.biccamera.com/bc/c/sale/special/fukubako/index.html",
    "verifiedAt": "2026-11-26"
   },
@@ -4758,6 +5554,9 @@
    "saleAt": "2026-12-19",
    "saleTime": "12:00",
    "payBy": null,
+   "kind": "product",
+   "category": "other",
+   "brand": "サンシャイン水族館",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000001190.000020364.html",
    "verifiedAt": "2026-11-26"
   },
@@ -4776,6 +5575,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "other",
+   "brand": "浦和レッドダイヤモンズ",
    "officialUrl": "https://www.urawa-reds.co.jp/clubinfo/9030229.html",
    "verifiedAt": "2026-11-26"
   },
@@ -4794,6 +5596,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "books",
+   "brand": "コクヨ",
    "officialUrl": "https://www.kokuyo-shop.jp/sc/u_page/article.aspx?ucpid=UC000087",
    "verifiedAt": "2026-11-29"
   },
@@ -4812,6 +5617,9 @@
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "other",
+   "brand": "ファイテン",
    "officialUrl": "https://www.phiten.com/news/item/happy-recovery-set-2027/",
    "verifiedAt": "2026-11-26"
   },
@@ -4830,6 +5638,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "帝国ホテル",
    "officialUrl": "https://another.imperialhotel.co.jp/special-happybag.html",
    "verifiedAt": "2026-11-29"
   },
@@ -4848,6 +5659,9 @@
    "saleAt": "2026-10-26",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "cosme",
+   "brand": "BOTANIST",
    "officialUrl": "https://botanistofficial.com/shop/default.aspx",
    "verifiedAt": "2026-11-26"
   },
@@ -4866,6 +5680,9 @@
    "saleAt": "2026-10-26",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "cosme",
+   "brand": "YOLU",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000001042.000012002.html",
    "verifiedAt": "2026-11-28"
   },
@@ -4884,6 +5701,9 @@
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "cosme",
+   "brand": "Laline",
    "officialUrl": "https://www.laline.jp/pages/lp-happybag-2027",
    "verifiedAt": "2026-11-26"
   },
@@ -4902,6 +5722,9 @@
    "saleAt": "2026-12-26",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "aimerfeel",
    "officialUrl": "https://shop.aimerfeel.jp/shop/g/g9245/",
    "verifiedAt": "2026-11-28"
   },
@@ -4920,6 +5743,9 @@
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "フジオフード",
    "officialUrl": "https://fujiogroup.com/company/news/2026/10/2027.html",
    "verifiedAt": "2026-11-26"
   },
@@ -4938,6 +5764,9 @@
    "saleAt": "2026-12-28",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "あみやき亭",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000401.000130952.html",
    "verifiedAt": "2026-11-26"
   },
@@ -4956,6 +5785,9 @@
    "saleAt": "2026-12-26",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "きゃべとん",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000001607.000044964.html",
    "verifiedAt": "2026-11-26"
   },
@@ -4974,6 +5806,9 @@
    "saleAt": "2026-12-01",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "焼肉冷麺やまなか家",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000045.000124459.html",
    "verifiedAt": "2026-11-26"
   },
@@ -4992,6 +5827,9 @@
    "saleAt": "2026-12-26",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "フレッシュネスバーガー",
    "officialUrl": "https://digitalpr.jp/r/148747",
    "verifiedAt": "2026-11-26"
   },
@@ -5010,6 +5848,9 @@
    "saleAt": "2026-12-23",
    "saleTime": "09:00",
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "ゼッテリア",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000001210.000097263.html",
    "verifiedAt": "2026-11-26"
   },
@@ -5028,6 +5869,9 @@
    "saleAt": "2026-12-28",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "サブウェイ",
    "officialUrl": "https://subway.co.jp/news/9p61j8ilw/",
    "verifiedAt": "2026-11-26"
   },
@@ -5046,6 +5890,9 @@
    "saleAt": "2026-12-25",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "カレーハウスCoCo壱番屋",
    "officialUrl": "https://www.ichibanya.co.jp/cp/fukubukuro2027/",
    "verifiedAt": "2026-11-26"
   },
@@ -5064,6 +5911,9 @@
    "saleAt": "2026-12-11",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "米乃家",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000042.000078366.html",
    "verifiedAt": "2026-11-26"
   },
@@ -5082,6 +5932,9 @@
    "saleAt": "2027-01-14",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "不二家",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000514.000097396.html",
    "verifiedAt": "2026-11-26"
   },
@@ -5100,6 +5953,9 @@
    "saleAt": "2026-12-02",
    "saleTime": "11:00",
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "一蘭",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000106.000009803.html",
    "verifiedAt": "2026-11-26"
   },
@@ -5118,6 +5974,9 @@
    "saleAt": "2026-12-26",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "有楽製菓(ブラックサンダー)",
    "officialUrl": "https://shop.yurakuseika.co.jp/pages/campaign202612",
    "verifiedAt": "2026-11-26"
   },
@@ -5136,6 +5995,9 @@
    "saleAt": "2027-01-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "石井食品",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000244.000034294.html",
    "verifiedAt": "2026-11-26"
   },
@@ -5154,6 +6016,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "柿安本店",
    "officialUrl": "https://www.kakiyasuhonten.co.jp/cate/brand/detail.php?id=1398",
    "verifiedAt": "2026-11-28"
   },
@@ -5172,6 +6037,9 @@
    "saleAt": "2026-12-24",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "ロクメイコーヒー",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000033.000041634.html",
    "verifiedAt": "2026-11-26"
   },
@@ -5190,6 +6058,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "koe donuts",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000001370.000036659.html",
    "verifiedAt": "2026-11-26"
   },
@@ -5208,6 +6079,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "portal",
+   "category": null,
+   "brand": null,
    "officialUrl": "https://www.daimaru-matsuzakaya.jp/special/fukubukuro/",
    "verifiedAt": "2026-11-26"
   },
@@ -5226,6 +6100,9 @@
    "saleAt": "2027-01-02",
    "saleTime": null,
    "payBy": null,
+   "kind": "portal",
+   "category": null,
+   "brand": null,
    "officialUrl": "https://online.tokyu-dept.co.jp/fukubukuro/",
    "verifiedAt": "2026-11-26"
   },
@@ -5244,6 +6121,9 @@
    "saleAt": "2027-01-02",
    "saleTime": null,
    "payBy": null,
+   "kind": "portal",
+   "category": null,
+   "brand": null,
    "officialUrl": "https://shop.odakyu-dept.co.jp/ec/fukubukuro",
    "verifiedAt": "2026-11-26"
   },
@@ -5262,6 +6142,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "portal",
+   "category": null,
+   "brand": null,
    "officialUrl": "https://www.tobu-dept.jp/ikebukuro/event/detail/9253",
    "verifiedAt": "2026-11-26"
   },
@@ -5280,6 +6163,9 @@
    "saleAt": null,
    "saleTime": "10:00",
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "よなよなエール",
    "officialUrl": "https://yohobrewing.com/press_room/products/fukubukuro2027",
    "verifiedAt": "2026-11-29"
   },
@@ -5298,6 +6184,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "KURAND",
    "officialUrl": "https://kurand.jp/pages/sakegacha-winter",
    "verifiedAt": "2026-11-26"
   },
@@ -5316,6 +6205,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-26"
   },
@@ -5334,6 +6226,9 @@
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "サーティワン",
    "officialUrl": "https://www.br31.jp/contents/company/pressrelease/pdf/r251201.pdf",
    "verifiedAt": "2026-11-26"
   },
@@ -5352,6 +6247,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "sports",
+   "brand": "ゴルフ5(アルペン)",
    "officialUrl": "https://item.rakuten.co.jp/alpen/3500640017/",
    "verifiedAt": "2026-11-26"
   },
@@ -5370,6 +6268,9 @@
    "saleAt": "2026-12-03",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "sports",
+   "brand": "ロゴス",
    "officialUrl": "https://www.logos.ne.jp/news/1735",
    "verifiedAt": "2026-11-29"
   },
@@ -5388,6 +6289,9 @@
    "saleAt": "2026-12-10",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "リンガーハット",
    "officialUrl": "https://www.ringerhut.jp/news/2026/1125_1/",
    "verifiedAt": "2026-11-28"
   },
@@ -5406,6 +6310,9 @@
    "saleAt": "2026-12-24",
    "saleTime": "10:00",
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "ビッグボーイ",
    "officialUrl": "https://www.bigboyjapan.co.jp/special/bb-winter-fukubukuro2027/",
    "verifiedAt": "2026-11-28"
   },
@@ -5424,6 +6331,9 @@
    "saleAt": "2026-12-26",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "デニーズ",
    "officialUrl": "https://www.dennys.jp/campaign/fukubukuro/",
    "verifiedAt": "2026-11-28"
   },
@@ -5442,6 +6352,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "鎌倉パスタ",
    "officialUrl": "https://www.saint-marc-hd.com/kamakura/contents/2027fk/",
    "verifiedAt": "2026-11-28"
   },
@@ -5460,6 +6373,9 @@
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "倉式珈琲店",
    "officialUrl": "https://www.saint-marc-hd.com/kurashiki/news/1636/",
    "verifiedAt": "2026-11-28"
   },
@@ -5478,6 +6394,9 @@
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "ゴディバ",
    "officialUrl": "https://www.godiva.co.jp/news/news20261120_2.html",
    "verifiedAt": "2026-11-28"
   },
@@ -5496,6 +6415,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "cosme",
+   "brand": "DHC",
    "officialUrl": "https://www.dhc.co.jp/contents/limited/page_lp_fuku_202612.html",
    "verifiedAt": "2026-11-28"
   },
@@ -5514,6 +6436,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "cosme",
+   "brand": "アテニア",
    "officialUrl": "https://www.attenir.co.jp/campaign/01/2611_99_a/index.html",
    "verifiedAt": "2026-11-28"
   },
@@ -5532,6 +6457,9 @@
    "saleAt": "2026-12-09",
    "saleTime": "15:00",
    "payBy": null,
+   "kind": "product",
+   "category": "hobby",
+   "brand": "ポケモンセンター",
    "officialUrl": "https://www.pokemoncenter-online.com/4521329453866.html",
    "verifiedAt": "2026-11-28"
   },
@@ -5550,6 +6478,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "hobby",
+   "brand": "ムーミン(MOOMIN SHOP)",
    "officialUrl": "https://www.moomin.co.jp/news/products/6abcb3640e550",
    "verifiedAt": "2026-11-29"
   },
@@ -5568,6 +6499,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -5586,6 +6520,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -5604,6 +6541,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -5622,6 +6562,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -5640,6 +6583,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -5658,6 +6604,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -5676,6 +6625,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -5694,6 +6646,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -5712,6 +6667,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -5730,6 +6688,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -5748,6 +6709,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -5766,6 +6730,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -5784,6 +6751,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -5802,6 +6772,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -5820,6 +6793,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -5838,6 +6814,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -5856,6 +6835,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -5874,6 +6856,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -5892,6 +6877,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -5910,6 +6898,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -5928,6 +6919,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -5946,6 +6940,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -5964,6 +6961,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -5982,6 +6982,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -6000,6 +7003,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -6018,6 +7024,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -6036,6 +7045,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -6054,6 +7066,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -6072,6 +7087,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -6090,6 +7108,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -6108,6 +7129,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -6126,6 +7150,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -6144,6 +7171,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -6162,6 +7192,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -6180,6 +7213,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -6198,6 +7234,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -6216,6 +7255,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -6234,6 +7276,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -6252,6 +7297,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -6270,6 +7318,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -6288,6 +7339,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -6306,6 +7360,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -6324,6 +7381,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -6342,6 +7402,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -6360,6 +7423,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -6378,6 +7444,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "hobby",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -6396,6 +7465,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "hobby",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -6414,6 +7486,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "hobby",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -6432,6 +7507,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -6450,6 +7528,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -6468,6 +7549,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -6486,6 +7570,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -6504,6 +7591,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -6522,6 +7612,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -6540,6 +7633,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -6558,6 +7654,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "hobby",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -6576,6 +7675,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -6594,6 +7696,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -6612,6 +7717,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "hobby",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -6630,6 +7738,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -6648,6 +7759,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -6666,6 +7780,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -6684,6 +7801,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -6702,6 +7822,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -6720,6 +7843,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -6738,6 +7864,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -6756,6 +7885,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -6774,6 +7906,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -6792,6 +7927,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -6810,6 +7948,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -6828,6 +7969,9 @@
    "saleAt": "2026-12-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
    "verifiedAt": "2026-11-29"
   },
@@ -6846,6 +7990,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "魚久",
    "officialUrl": "https://www.takashimaya.co.jp/shopping/special/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -6864,6 +8011,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "大寅",
    "officialUrl": "https://www.takashimaya.co.jp/shopping/special/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -6882,6 +8032,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "文明堂東京",
    "officialUrl": "https://www.takashimaya.co.jp/shopping/special/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -6900,6 +8053,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "白雪奈良漬",
    "officialUrl": "https://www.takashimaya.co.jp/shopping/special/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -6918,6 +8074,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "大山ハム",
    "officialUrl": "https://www.takashimaya.co.jp/shopping/special/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -6936,6 +8095,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "柿安本店",
    "officialUrl": "https://www.takashimaya.co.jp/shopping/special/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -6954,6 +8116,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "京都嵯峨嵐山 かみ食楽",
    "officialUrl": "https://www.takashimaya.co.jp/shopping/special/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -6972,6 +8137,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "divan",
    "officialUrl": "https://www.takashimaya.co.jp/shopping/special/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -6990,6 +8158,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "タカシマヤミート",
    "officialUrl": "https://www.takashimaya.co.jp/shopping/special/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -7008,6 +8179,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "ローマイヤ",
    "officialUrl": "https://www.takashimaya.co.jp/shopping/special/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -7026,6 +8200,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "カネコメ田中水産",
    "officialUrl": "https://www.takashimaya.co.jp/shopping/special/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -7044,6 +8221,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "ACCA",
    "officialUrl": "https://www.takashimaya.co.jp/shopping/special/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -7062,6 +8242,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "福袋",
    "officialUrl": "https://www.takashimaya.co.jp/shopping/special/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -7080,6 +8263,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "GODIVA(ゴディバ)",
    "officialUrl": "https://www.takashimaya.co.jp/shopping/special/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -7098,6 +8284,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "KAISER",
    "officialUrl": "https://www.takashimaya.co.jp/shopping/special/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -7116,6 +8305,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "鎌倉紅谷",
    "officialUrl": "https://www.takashimaya.co.jp/shopping/special/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -7134,6 +8326,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "人形町今半",
    "officialUrl": "https://www.takashimaya.co.jp/shopping/special/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -7152,6 +8347,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "KONIGS KRONE",
    "officialUrl": "https://www.takashimaya.co.jp/shopping/special/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -7170,6 +8368,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "kids",
+   "brand": "BeBe",
    "officialUrl": "https://www.takashimaya.co.jp/shopping/special/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -7188,6 +8389,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "豊後",
    "officialUrl": "https://www.takashimaya.co.jp/shopping/special/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -7206,6 +8410,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "meta",
+   "category": null,
+   "brand": null,
    "officialUrl": "https://www.takashimaya.co.jp/shopping/special/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -7224,6 +8431,9 @@
    "saleAt": "2027-01-03",
    "saleTime": "10:00",
    "payBy": null,
+   "kind": "meta",
+   "category": null,
+   "brand": null,
    "officialUrl": "https://www.takashimaya.co.jp/shopping/special/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -7242,6 +8452,9 @@
    "saleAt": "2026-12-18",
    "saleTime": null,
    "payBy": null,
+   "kind": "meta",
+   "category": null,
+   "brand": null,
    "officialUrl": "https://www.mistore.jp/shopping/feature/shops_f3/fukubukuro_sp",
    "verifiedAt": "2026-11-29"
   },
@@ -7260,6 +8473,9 @@
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "cosme",
+   "brand": "ISETAN",
    "officialUrl": "https://www.mistore.jp/shopping/feature/shops_f3/fukubukuro_sp",
    "verifiedAt": "2026-11-29"
   },
@@ -7278,6 +8494,9 @@
    "saleAt": "2027-01-14",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "鎌倉紅谷",
    "officialUrl": "https://www.mistore.jp/shopping/feature/shops_f3/fukubukuro_sp",
    "verifiedAt": "2026-11-29"
   },
@@ -7296,6 +8515,9 @@
    "saleAt": "2026-12-18",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "銀座三越テイスティングカウンター",
    "officialUrl": "https://www.mistore.jp/shopping/feature/shops_f3/fukubukuro_sp",
    "verifiedAt": "2026-11-29"
   },
@@ -7314,6 +8536,9 @@
    "saleAt": "2026-12-18",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "VENEX",
    "officialUrl": "https://www.mistore.jp/shopping/feature/shops_f3/fukubukuro_sp",
    "verifiedAt": "2026-11-29"
   },
@@ -7332,6 +8557,9 @@
    "saleAt": "2027-01-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "living",
+   "brand": "ビタクラフト",
    "officialUrl": "https://www.mistore.jp/shopping/feature/shops_f3/fukubukuro_sp",
    "verifiedAt": "2026-11-29"
   },
@@ -7350,6 +8578,9 @@
    "saleAt": "2026-12-18",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "living",
+   "brand": "タオル美術館",
    "officialUrl": "https://www.mistore.jp/shopping/feature/shops_f3/fukubukuro_sp",
    "verifiedAt": "2026-11-29"
   },
@@ -7368,6 +8599,9 @@
    "saleAt": "2027-01-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "SNOOPY",
    "officialUrl": "https://www.mistore.jp/shopping/feature/shops_f3/fukubukuro_sp",
    "verifiedAt": "2026-11-29"
   },
@@ -7386,6 +8620,9 @@
    "saleAt": "2026-12-18",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "BARCOS",
    "officialUrl": "https://www.mistore.jp/shopping/feature/shops_f3/fukubukuro_sp",
    "verifiedAt": "2026-11-29"
   },
@@ -7404,6 +8641,9 @@
    "saleAt": "2026-12-18",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "FRANCE",
    "officialUrl": "https://www.mistore.jp/shopping/feature/shops_f3/fukubukuro_sp",
    "verifiedAt": "2026-11-29"
   },
@@ -7422,6 +8662,9 @@
    "saleAt": "2026-12-18",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "IMZ",
    "officialUrl": "https://www.mistore.jp/shopping/feature/shops_f3/fukubukuro_sp",
    "verifiedAt": "2026-11-29"
   },
@@ -7440,6 +8683,9 @@
    "saleAt": "2027-01-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "DAKS",
    "officialUrl": "https://www.mistore.jp/shopping/feature/shops_f3/fukubukuro_sp",
    "verifiedAt": "2026-11-29"
   },
@@ -7458,6 +8704,9 @@
    "saleAt": "2027-01-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "cosme",
+   "brand": "竹宝堂",
    "officialUrl": "https://www.mistore.jp/shopping/feature/shops_f3/fukubukuro_sp",
    "verifiedAt": "2026-11-29"
   },
@@ -7476,6 +8725,9 @@
    "saleAt": "2027-01-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "神田胡蝶",
    "officialUrl": "https://www.mistore.jp/shopping/feature/shops_f3/fukubukuro_sp",
    "verifiedAt": "2026-11-29"
   },
@@ -7494,6 +8746,9 @@
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "コメダ珈琲店",
    "officialUrl": "https://www.komeda.co.jp/pdf/2027komeda_fuku.pdf",
    "verifiedAt": "2026-11-29"
   },
@@ -7512,6 +8767,9 @@
    "saleAt": "2026-12-26",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "コメダ珈琲店",
    "officialUrl": "https://ec.komeda.co.jp/collections/happy-bag-2027",
    "verifiedAt": "2026-11-29"
   },
@@ -7530,6 +8788,9 @@
    "saleAt": "2026-12-26",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "コメダ珈琲店",
    "officialUrl": "https://ec.komeda.co.jp/collections/happy-bag-2027",
    "verifiedAt": "2026-11-29"
   },
@@ -7548,6 +8809,9 @@
    "saleAt": "2026-12-26",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "コメダ珈琲店",
    "officialUrl": "https://ec.komeda.co.jp/collections/happy-bag-2027",
    "verifiedAt": "2026-11-29"
   },
@@ -7566,6 +8830,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "portal",
+   "category": null,
+   "brand": null,
    "officialUrl": "https://edepart.sogo-seibu.jp/brand/002622",
    "verifiedAt": "2026-11-29"
   },
@@ -7584,6 +8851,9 @@
    "saleAt": "2027-01-03",
    "saleTime": "10:30",
    "payBy": null,
+   "kind": "portal",
+   "category": null,
+   "brand": null,
    "officialUrl": "https://store.matsuya.com/cp.html?fkey=luckybag",
    "verifiedAt": "2026-11-29"
   },
@@ -7602,6 +8872,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "京王百貨店",
    "officialUrl": "https://www.keionet.com/info/shinjuku/topics/007269.html",
    "verifiedAt": "2026-11-29"
   },
@@ -7620,6 +8893,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "portal",
+   "category": null,
+   "brand": null,
    "officialUrl": "https://www.d-kintetsu.co.jp/pages/2027fukubukuro/index.html",
    "verifiedAt": "2026-11-29"
   },
@@ -7638,6 +8914,9 @@
    "saleAt": "2026-12-18",
    "saleTime": null,
    "payBy": null,
+   "kind": "portal",
+   "category": null,
+   "brand": null,
    "officialUrl": "https://zozo.jp/event/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -7656,6 +8935,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "portal",
+   "category": null,
+   "brand": null,
    "officialUrl": "https://aeonretail.com/Page/f-fukubukuro.aspx",
    "verifiedAt": "2026-11-29"
   },
@@ -7674,6 +8956,9 @@
    "saleAt": "2026-12-16",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "しまむら",
    "officialUrl": "https://www.shimamura.gr.jp/shimamura/2026_27year/happybag/",
    "verifiedAt": "2026-11-29"
   },
@@ -7692,6 +8977,9 @@
    "saleAt": "2027-01-15",
    "saleTime": "12:00",
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "A BATHING APE(BAPE)",
    "officialUrl": "https://jp.bape.com/blogs/news/happybag2027-pre-order",
    "verifiedAt": "2026-11-29"
   },
@@ -7710,6 +8998,9 @@
    "saleAt": "2026-12-20",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "Maison de FLEUR",
    "officialUrl": "https://stripe-club.com/brand/maisondefleur/item/1008A26J0001",
    "verifiedAt": "2026-11-29"
   },
@@ -7728,6 +9019,9 @@
    "saleAt": null,
    "saleTime": "11:00",
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "Zoff",
    "officialUrl": "https://www.zoff.co.jp/shop/contents/fukubukuro.aspx",
    "verifiedAt": "2026-11-29"
   },
@@ -7746,6 +9040,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "Ange Charme Tout le monde",
    "officialUrl": "https://www.shimamura.gr.jp/shimamura/2026_27year/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -7764,6 +9061,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "mysa closet",
    "officialUrl": "https://www.shimamura.gr.jp/shimamura/2026_27year/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -7782,6 +9082,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "しまむら",
    "officialUrl": "https://www.shimamura.gr.jp/shimamura/2026_27year/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -7800,6 +9103,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "Linoluce",
    "officialUrl": "https://www.shimamura.gr.jp/shimamura/2026_27year/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -7818,6 +9124,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "Helm",
    "officialUrl": "https://www.shimamura.gr.jp/shimamura/2026_27year/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -7836,6 +9145,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "しまむら",
    "officialUrl": "https://www.shimamura.gr.jp/shimamura/2026_27year/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -7854,6 +9166,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "Hina Style",
    "officialUrl": "https://www.shimamura.gr.jp/shimamura/2026_27year/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -7872,6 +9187,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "LOGOS DAYS",
    "officialUrl": "https://www.shimamura.gr.jp/shimamura/2026_27year/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -7890,6 +9208,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "SEASON REASON",
    "officialUrl": "https://www.shimamura.gr.jp/shimamura/2026_27year/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -7908,6 +9229,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "しまむら",
    "officialUrl": "https://www.shimamura.gr.jp/shimamura/2026_27year/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -7926,6 +9250,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "しまむら",
    "officialUrl": "https://www.shimamura.gr.jp/shimamura/2026_27year/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -7944,6 +9271,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "LOGOS DAYS",
    "officialUrl": "https://www.shimamura.gr.jp/shimamura/2026_27year/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -7962,6 +9292,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "Kaepa",
    "officialUrl": "https://www.shimamura.gr.jp/shimamura/2026_27year/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -7980,6 +9313,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "kids",
+   "brand": "しまむら",
    "officialUrl": "https://www.shimamura.gr.jp/shimamura/2026_27year/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -7998,6 +9334,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "kids",
+   "brand": "しまむら",
    "officialUrl": "https://www.shimamura.gr.jp/shimamura/2026_27year/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -8016,6 +9355,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "kids",
+   "brand": "RELA.",
    "officialUrl": "https://www.shimamura.gr.jp/shimamura/2026_27year/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -8034,6 +9376,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "kids",
+   "brand": "LOGOS DAYS",
    "officialUrl": "https://www.shimamura.gr.jp/shimamura/2026_27year/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -8052,6 +9397,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "kids",
+   "brand": "しまむら",
    "officialUrl": "https://www.shimamura.gr.jp/shimamura/2026_27year/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -8070,6 +9418,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "kids",
+   "brand": "S.JENNI",
    "officialUrl": "https://www.shimamura.gr.jp/shimamura/2026_27year/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -8088,6 +9439,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "kids",
+   "brand": "RELA.",
    "officialUrl": "https://www.shimamura.gr.jp/shimamura/2026_27year/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -8106,6 +9460,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "kids",
+   "brand": "Lily Chuu",
    "officialUrl": "https://www.shimamura.gr.jp/shimamura/2026_27year/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -8124,6 +9481,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "しまむら",
    "officialUrl": "https://www.shimamura.gr.jp/shimamura/2026_27year/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -8142,6 +9502,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "しまむら",
    "officialUrl": "https://www.shimamura.gr.jp/shimamura/2026_27year/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -8160,6 +9523,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "しまむら",
    "officialUrl": "https://www.shimamura.gr.jp/shimamura/2026_27year/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -8178,6 +9544,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "しまむら",
    "officialUrl": "https://www.shimamura.gr.jp/shimamura/2026_27year/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -8196,6 +9565,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "しまむら",
    "officialUrl": "https://www.shimamura.gr.jp/shimamura/2026_27year/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -8214,6 +9586,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "しまむら",
    "officialUrl": "https://www.shimamura.gr.jp/shimamura/2026_27year/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -8232,6 +9607,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "しまむら",
    "officialUrl": "https://www.shimamura.gr.jp/shimamura/2026_27year/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -8250,6 +9628,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "しまむら",
    "officialUrl": "https://www.shimamura.gr.jp/shimamura/2026_27year/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -8268,6 +9649,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "しまむら",
    "officialUrl": "https://www.shimamura.gr.jp/shimamura/2026_27year/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -8286,6 +9670,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "しまむら",
    "officialUrl": "https://www.shimamura.gr.jp/shimamura/2026_27year/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -8304,6 +9691,9 @@
    "saleAt": "2026-12-07",
    "saleTime": "20:00",
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "紀ノ國屋",
    "officialUrl": "https://www.super-kinokuniya.jp/c/feature/happy-box",
    "verifiedAt": "2026-11-29"
   },
@@ -8322,6 +9712,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "ラ・メゾン アンソレイユターブル",
    "officialUrl": "https://www.la-maison-online.jp/view/page/fukubukuro",
    "verifiedAt": "2026-11-29"
   },
@@ -8340,6 +9733,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "シュクレイ",
    "officialUrl": "https://sucreyshopping.jp/shop/r/rProductType1-2-1/",
    "verifiedAt": "2026-11-29"
   },
@@ -8358,6 +9754,9 @@
    "saleAt": "2027-01-05",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "井村屋",
    "officialUrl": "https://www.imuraya-webshop.jp/shop/r/r3005",
    "verifiedAt": "2026-11-29"
   },
@@ -8376,6 +9775,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "オリオンビール",
    "officialUrl": "https://shop.orionbeer.co.jp/pages/fukubukuro",
    "verifiedAt": "2026-11-29"
   },
@@ -8394,6 +9796,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "sports",
+   "brand": "TRAVIS MATHEW",
    "officialUrl": "https://store.alpen-group.jp/Form/Product/ProductList.aspx?pgi=00004462",
    "verifiedAt": "2026-11-29"
   },
@@ -8412,6 +9817,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "sports",
+   "brand": "UNDER ARMOUR(ゴルフ商品)",
    "officialUrl": "https://store.alpen-group.jp/Form/Product/ProductList.aspx?pgi=00004462",
    "verifiedAt": "2026-11-29"
   },
@@ -8430,6 +9838,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "sports",
+   "brand": "BRIDGESTONE GOLF",
    "officialUrl": "https://store.alpen-group.jp/Form/Product/ProductList.aspx?pgi=00004462",
    "verifiedAt": "2026-11-29"
   },
@@ -8448,6 +9859,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "sports",
+   "brand": "marie claire sport",
    "officialUrl": "https://store.alpen-group.jp/Form/Product/ProductList.aspx?pgi=00004462",
    "verifiedAt": "2026-11-29"
   },
@@ -8466,6 +9880,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "sports",
+   "brand": "FILA GOLF",
    "officialUrl": "https://store.alpen-group.jp/Form/Product/ProductList.aspx?pgi=00004462",
    "verifiedAt": "2026-11-29"
   },
@@ -8484,6 +9901,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "sports",
+   "brand": "FILA GOLF",
    "officialUrl": "https://store.alpen-group.jp/Form/Product/ProductList.aspx?pgi=00004462",
    "verifiedAt": "2026-11-29"
   },
@@ -8502,6 +9922,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "sports",
+   "brand": "Callaway",
    "officialUrl": "https://store.alpen-group.jp/Form/Product/ProductList.aspx?pgi=00004462",
    "verifiedAt": "2026-11-29"
   },
@@ -8520,6 +9943,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "sports",
+   "brand": "Callaway",
    "officialUrl": "https://store.alpen-group.jp/Form/Product/ProductList.aspx?pgi=00004462",
    "verifiedAt": "2026-11-29"
   },
@@ -8538,6 +9964,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "sports",
+   "brand": "Callaway",
    "officialUrl": "https://store.alpen-group.jp/Form/Product/ProductList.aspx?pgi=00004462",
    "verifiedAt": "2026-11-29"
   },
@@ -8556,6 +9985,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "sports",
+   "brand": "PING",
    "officialUrl": "https://store.alpen-group.jp/Form/Product/ProductList.aspx?pgi=00004462",
    "verifiedAt": "2026-11-29"
   },
@@ -8574,6 +10006,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "sports",
+   "brand": "le coq sportif golf",
    "officialUrl": "https://store.alpen-group.jp/Form/Product/ProductList.aspx?pgi=00004462",
    "verifiedAt": "2026-11-29"
   },
@@ -8592,6 +10027,9 @@
    "saleAt": "2026-12-26",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "コメダ珈琲店",
    "officialUrl": "https://ec.komeda.co.jp/collections/happy-bag-2027",
    "verifiedAt": "2026-11-29"
   },
@@ -8610,6 +10048,9 @@
    "saleAt": "2026-12-02",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "other",
+   "brand": "鴨川シーワールド",
    "officialUrl": "https://www.kamogawa-seaworld.jp/event/event_info/16416/",
    "verifiedAt": "2026-11-29"
   },
@@ -8628,6 +10069,9 @@
    "saleAt": "2026-12-10",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "other",
+   "brand": "鴨川シーワールド",
    "officialUrl": "https://www.kamogawa-seaworld.jp/event/event_info/16416/",
    "verifiedAt": "2026-11-29"
   },
@@ -8646,6 +10090,9 @@
    "saleAt": "2026-12-18",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "other",
+   "brand": "鴨川シーワールド",
    "officialUrl": "https://www.kamogawa-seaworld.jp/event/event_info/16416/",
    "verifiedAt": "2026-11-29"
   },
@@ -8664,6 +10111,9 @@
    "saleAt": "2027-01-15",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "other",
+   "brand": "鴨川シーワールド",
    "officialUrl": "https://www.kamogawa-seaworld.jp/event/event_info/16416/",
    "verifiedAt": "2026-11-29"
   },
@@ -8682,6 +10132,9 @@
    "saleAt": null,
    "saleTime": "10:00",
    "payBy": null,
+   "kind": "meta",
+   "category": null,
+   "brand": null,
    "officialUrl": "https://www.mistore.jp/shopping/feature/shops_f3/fukubukuro_list_sp",
    "verifiedAt": "2026-11-29"
   },
@@ -8700,6 +10153,9 @@
    "saleAt": null,
    "saleTime": "10:00",
    "payBy": null,
+   "kind": "meta",
+   "category": null,
+   "brand": null,
    "officialUrl": "https://www.mistore.jp/shopping/feature/shops_f3/fukubukuro_list_sp",
    "verifiedAt": "2026-11-29"
   },
@@ -8718,6 +10174,9 @@
    "saleAt": null,
    "saleTime": "10:00",
    "payBy": null,
+   "kind": "meta",
+   "category": null,
+   "brand": null,
    "officialUrl": "https://www.mistore.jp/shopping/feature/shops_f3/fukubukuro_list_sp",
    "verifiedAt": "2026-11-29"
   },
@@ -8736,6 +10195,9 @@
    "saleAt": "2026-12-29",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "弁才天",
    "officialUrl": "https://ec.benzaiten-daifuku.jp/products/benzaiten-fukubukuro-matsu-2027",
    "verifiedAt": "2026-11-29"
   },
@@ -8754,6 +10216,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "弁才天",
    "officialUrl": "https://ec.benzaiten-daifuku.jp/products/benzaiten-fukubukuro-take-2027",
    "verifiedAt": "2026-11-29"
   },
@@ -8772,6 +10237,9 @@
    "saleAt": "2026-12-29",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "弁才天",
    "officialUrl": "https://ec.benzaiten-daifuku.jp/products/benzaiten-fukubukuro-ume-2027",
    "verifiedAt": "2026-11-29"
   },
@@ -8790,6 +10258,9 @@
    "saleAt": "2026-12-03",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "パクとモグ",
    "officialUrl": "https://www.paqtomog.com/shop/c/chappybag/",
    "verifiedAt": "2026-11-29"
   },
@@ -8808,6 +10279,9 @@
    "saleAt": "2026-12-03",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "パクとモグ",
    "officialUrl": "https://www.paqtomog.com/shop/c/chappybag/",
    "verifiedAt": "2026-11-29"
   },
@@ -8826,6 +10300,9 @@
    "saleAt": "2026-12-03",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "パクとモグ",
    "officialUrl": "https://www.paqtomog.com/shop/c/chappybag/",
    "verifiedAt": "2026-11-29"
   },
@@ -8844,6 +10321,9 @@
    "saleAt": "2026-12-03",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "パクとモグ",
    "officialUrl": "https://www.paqtomog.com/shop/c/chappybag/",
    "verifiedAt": "2026-11-29"
   },
@@ -8862,6 +10342,9 @@
    "saleAt": "2026-12-03",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "パクとモグ",
    "officialUrl": "https://www.paqtomog.com/shop/c/chappybag/",
    "verifiedAt": "2026-11-29"
   },
@@ -8880,6 +10363,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "スガキヤ",
    "officialUrl": "https://www.sugakiyagoods.com/",
    "verifiedAt": "2026-11-29"
   },
@@ -8898,6 +10384,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "スガキヤ",
    "officialUrl": "https://www.sugakiyagoods.com/",
    "verifiedAt": "2026-11-29"
   },
@@ -8916,6 +10405,9 @@
    "saleAt": "2026-12-29",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "上海湯包小館",
    "officialUrl": "https://www.fiverecipe.co.jp/shanghaitangbao/news/entry-654.html",
    "verifiedAt": "2026-11-29"
   },
@@ -8934,6 +10426,9 @@
    "saleAt": "2026-12-29",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "上海湯包小館",
    "officialUrl": "https://www.fiverecipe.co.jp/shanghaitangbao/news/entry-654.html",
    "verifiedAt": "2026-11-29"
   },
@@ -8952,6 +10447,9 @@
    "saleAt": "2026-12-23",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "伊藤園(JAPANESE TEA STORE)",
    "officialUrl": "https://shop.itoen.jp/japanese-tea-store/feature/fuku2027/",
    "verifiedAt": "2026-11-29"
   },
@@ -8970,6 +10468,9 @@
    "saleAt": "2026-12-23",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "伊藤園(JAPANESE TEA STORE)",
    "officialUrl": "https://shop.itoen.jp/japanese-tea-store/feature/fuku2027/",
    "verifiedAt": "2026-11-29"
   },
@@ -8988,6 +10489,9 @@
    "saleAt": "2026-12-23",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "伊藤園(JAPANESE TEA STORE)",
    "officialUrl": "https://shop.itoen.jp/japanese-tea-store/feature/fuku2027/",
    "verifiedAt": "2026-11-29"
   },
@@ -9006,6 +10510,9 @@
    "saleAt": "2026-12-23",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "伊藤園(JAPANESE TEA STORE)",
    "officialUrl": "https://shop.itoen.jp/japanese-tea-store/feature/fuku2027/",
    "verifiedAt": "2026-11-29"
   },
@@ -9024,6 +10531,9 @@
    "saleAt": "2026-12-23",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "伊藤園(JAPANESE TEA STORE)",
    "officialUrl": "https://shop.itoen.jp/japanese-tea-store/feature/fuku2027/",
    "verifiedAt": "2026-11-29"
   },
@@ -9042,6 +10552,9 @@
    "saleAt": "2026-12-23",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "伊藤園(JAPANESE TEA STORE)",
    "officialUrl": "https://shop.itoen.jp/japanese-tea-store/feature/fuku2027/",
    "verifiedAt": "2026-11-29"
   },
@@ -9060,6 +10573,9 @@
    "saleAt": "2026-12-23",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "伊藤園(JAPANESE TEA STORE)",
    "officialUrl": "https://shop.itoen.jp/japanese-tea-store/feature/fuku2027/",
    "verifiedAt": "2026-11-29"
   },
@@ -9078,6 +10594,9 @@
    "saleAt": "2026-12-23",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "伊藤園(JAPANESE TEA STORE)",
    "officialUrl": "https://shop.itoen.jp/japanese-tea-store/feature/fuku2027/",
    "verifiedAt": "2026-11-29"
   },
@@ -9096,6 +10615,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "サッポロビール(シュパーク)",
    "officialUrl": "https://shupark.sapporobeer.jp/item/detail/lb-x018ng-20",
    "verifiedAt": "2026-11-29"
   },
@@ -9114,6 +10636,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "サッポロビール(シュパーク)",
    "officialUrl": "https://shupark.sapporobeer.jp/item/detail/lb-p024ng-17",
    "verifiedAt": "2026-11-29"
   },
@@ -9132,6 +10657,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "サッポロビール(シュパーク)",
    "officialUrl": "https://shupark.sapporobeer.jp/item/detail/lb-w041ng-10",
    "verifiedAt": "2026-11-29"
   },
@@ -9150,6 +10678,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "エディオン",
    "officialUrl": "https://www.edion.com/category002.html?c_cd=001025145",
    "verifiedAt": "2026-11-29"
   },
@@ -9168,6 +10699,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "kids",
+   "brand": "ミキハウス",
    "officialUrl": "https://www.mikihouse.co.jp/pages/pickup-fukubukuro-limited-faq2027",
    "verifiedAt": "2026-11-29"
   },
@@ -9186,6 +10720,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "kids",
+   "brand": "ミキハウス",
    "officialUrl": "https://www.mikihouse.co.jp/pages/pickup-fukubukuro-limited-faq2027",
    "verifiedAt": "2026-11-29"
   },
@@ -9204,6 +10741,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "kids",
+   "brand": "ミキハウス",
    "officialUrl": "https://www.mikihouse.co.jp/pages/pickup-fukubukuro-limited-faq2027",
    "verifiedAt": "2026-11-29"
   },
@@ -9222,6 +10762,9 @@
    "saleAt": "2026-12-03",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "sports",
+   "brand": "ロゴス",
    "officialUrl": "https://www.logos.ne.jp/products/info/12193",
    "verifiedAt": "2026-11-29"
   },
@@ -9240,6 +10783,9 @@
    "saleAt": "2026-12-03",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "sports",
+   "brand": "ロゴス",
    "officialUrl": "https://www.logos.ne.jp/products/info/12192",
    "verifiedAt": "2026-11-29"
   },
@@ -9258,6 +10804,9 @@
    "saleAt": "2026-12-31",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "sports",
+   "brand": "DOD",
    "officialUrl": "https://store.alpen-group.jp/Form/Product/ProductDetail.aspx?bid=1570&pid=9286840137-0001&shop=0",
    "verifiedAt": "2026-11-29"
   },
@@ -9276,6 +10825,9 @@
    "saleAt": "2026-12-31",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "sports",
+   "brand": "PUMA",
    "officialUrl": "https://store.alpen-group.jp/Form/Product/ProductDetail.aspx?bid=0507&pid=9524580017-0001&shop=0&swrd=PUMA",
    "verifiedAt": "2026-11-29"
   },
@@ -9294,6 +10846,9 @@
    "saleAt": "2026-12-31",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "sports",
+   "brand": "PUMA",
    "officialUrl": "https://store.alpen-group.jp/Form/Product/ProductDetail.aspx?bid=0507&pid=9994580047-0001&shop=0",
    "verifiedAt": "2026-11-29"
   },
@@ -9312,6 +10867,9 @@
    "saleAt": "2026-12-31",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "sports",
+   "brand": "DOD",
    "officialUrl": "https://store.alpen-group.jp/Form/Product/ProductDetail.aspx?bid=1570&cat=120&pid=7005990110-0001&shop=0",
    "verifiedAt": "2026-11-29"
   },
@@ -9330,6 +10888,9 @@
    "saleAt": "2026-12-24",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "kids",
+   "brand": "アカチャンホンポ",
    "officialUrl": "https://shop.akachan.jp/shop/g/g264785002/",
    "verifiedAt": "2026-11-29"
   },
@@ -9348,6 +10909,9 @@
    "saleAt": "2027-01-01",
    "saleTime": "09:00",
    "payBy": null,
+   "kind": "product",
+   "category": "other",
+   "brand": "鎌倉プリンスホテル",
    "officialUrl": "https://www.princehotels.co.jp/kamakura/newyear/",
    "verifiedAt": "2026-11-29"
   },
@@ -9366,6 +10930,9 @@
    "saleAt": "2026-12-24",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "sports",
+   "brand": "ゼビオ・ヴィクトリアゴルフ",
    "officialUrl": "https://item.rakuten.co.jp/supersportsxebio/109358932011/",
    "verifiedAt": "2026-11-29"
   },
@@ -9384,6 +10951,9 @@
    "saleAt": "2026-12-24",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "sports",
+   "brand": "ゼビオ・ヴィクトリアゴルフ",
    "officialUrl": "https://item.rakuten.co.jp/supersportsxebio/109360142011/",
    "verifiedAt": "2026-11-29"
   },
@@ -9402,6 +10972,9 @@
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "ケンタッキー",
    "officialUrl": "https://www.kfc-fukubukuro2027.com/",
    "verifiedAt": "2026-11-29"
   },
@@ -9420,6 +10993,9 @@
    "saleAt": "2027-01-02",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "ブロンコビリー",
    "officialUrl": "https://www.bronco.co.jp/2027_fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -9438,6 +11014,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "living",
+   "brand": "隠れ工房GreenOcean",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000012.000178264.html",
    "verifiedAt": "2026-11-29"
   },
@@ -9456,6 +11035,9 @@
    "saleAt": "2027-01-02",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "cosme",
+   "brand": "ロアリブ",
    "officialUrl": "https://abenoharukas.d-kintetsu.co.jp/pages/202611fukubukuro_reserve1/index.html",
    "verifiedAt": "2026-11-29"
   },
@@ -9474,6 +11056,9 @@
    "saleAt": "2026-12-23",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "レイクアルスター",
    "officialUrl": "https://abenoharukas.d-kintetsu.co.jp/pages/202611fukubukuro_reserve1/index.html",
    "verifiedAt": "2026-11-29"
   },
@@ -9492,6 +11077,9 @@
    "saleAt": "2027-01-04",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "エース",
    "officialUrl": "https://www.tobu-dept.jp/ikebukuro/event/detail/9253",
    "verifiedAt": "2026-11-29"
   },
@@ -9510,6 +11098,9 @@
    "saleAt": "2026-12-26",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "living",
+   "brand": "ニッケ",
    "officialUrl": "https://www.tobu-dept.jp/ikebukuro/event/detail/9253",
    "verifiedAt": "2026-11-29"
   },
@@ -9528,6 +11119,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "サマンサタバサ",
    "officialUrl": "https://www.daimaru-matsuzakaya.jp/special/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -9546,6 +11140,9 @@
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "DreaMer.",
    "officialUrl": "https://www.daimaru-matsuzakaya.jp/special/fukubukuro/",
    "verifiedAt": "2026-11-29"
   },
@@ -9564,7 +11161,283 @@
    "saleAt": "2026-12-16",
    "saleTime": null,
    "payBy": null,
+   "kind": "product",
+   "category": "kids",
+   "brand": "バースデイ",
    "officialUrl": "https://www.s-birthday.com/special/fukubukuro2027/",
+   "verifiedAt": "2026-11-29"
+  },
+  {
+   "id": "villagev-2027-ヴィレヴァン2027(全11種)",
+   "companyId": "villagev",
+   "name": "ヴィレヴァン福袋2027(全11種)",
+   "price": 3850,
+   "contents": "全11種(VV福袋2027のブラック・ゴールド・パープル・ピンク・レッド・ブルー・イエロー・レインボー、ごみ袋2027、VVPOP福袋、七転八徳袋)。3,850円/5,500円/11,000円(価格帯は Codex が公式本文で確認、私の画面では価格は画像のため未確認)。予約期間 11/20(金)18:00〜12/31(木)、受取期間 2027/1/1(金)〜1/3(日)、発売日 2027/1/1",
+   "channel": "先着",
+   "startAt": "2026-11-20",
+   "startTime": null,
+   "endAt": "2026-12-31",
+   "endTime": null,
+   "resultAt": null,
+   "saleAt": "2027-01-01",
+   "saleTime": null,
+   "payBy": null,
+   "kind": "product",
+   "category": "hobby",
+   "brand": "ヴィレッジヴァンガード",
+   "officialUrl": "https://www.village-v.co.jp/fukubukuro2027/",
+   "verifiedAt": "2026-11-29"
+  },
+  {
+   "id": "towelmuseum-2027-タオル美術館新春2027(先行予約特典付き)",
+   "companyId": "towelmuseum",
+   "name": "タオル美術館 新春福袋2027(先行予約特典付き)",
+   "price": 5500,
+   "contents": "5,500円(税込・5,500円以上で送料無料、約1.8万円相当)。バスタオル3枚、フェイスタオルとスポーツタオル6枚、ウォッシュタオルとミニタオル6枚、合計15枚。先行予約分は特典として、抽選でさらにタオルがもらえる。限定1,500個。2026/12/1(火)0:00 発売開始(予約)、お届けは 2027/1/1 着。店頭受取不可。(公式オンラインショップのページで確認)",
+   "channel": "ネット",
+   "startAt": "2026-12-01",
+   "startTime": null,
+   "endAt": null,
+   "endTime": null,
+   "resultAt": null,
+   "saleAt": "2027-01-01",
+   "saleTime": null,
+   "payBy": null,
+   "kind": "product",
+   "category": "living",
+   "brand": "タオル美術館",
+   "officialUrl": "https://towelmuseum-shop.jp/pages/2027fukubukuro",
+   "verifiedAt": "2026-11-29"
+  },
+  {
+   "id": "towelmuseum-2027-タオル美術館新春2027(通常販売)",
+   "companyId": "towelmuseum",
+   "name": "タオル美術館 新春福袋2027(通常販売)",
+   "price": 5500,
+   "contents": "5,500円(税込、約1.8万円相当)。バスタオル3枚、フェイスタオルとスポーツタオル6枚、ウォッシュタオルとミニタオル6枚、合計15枚。限定1,000個。2027/1/1(元日)0:00 発売開始、2027/1/5 以降に順次出荷。店頭受取不可。(公式オンラインショップのページで確認)",
+   "channel": "ネット",
+   "startAt": "2027-01-01",
+   "startTime": null,
+   "endAt": null,
+   "endTime": null,
+   "resultAt": null,
+   "saleAt": "2027-01-05",
+   "saleTime": null,
+   "payBy": null,
+   "kind": "product",
+   "category": "living",
+   "brand": "タオル美術館",
+   "officialUrl": "https://towelmuseum-shop.jp/pages/2027fukubukuro",
+   "verifiedAt": "2026-11-29"
+  },
+  {
+   "id": "nishikawa-2027-西川2027定番まるごとセット松(羽毛掛けふとん+合繊3層敷きふとん)",
+   "companyId": "nishikawa",
+   "name": "西川 福袋2027 定番まるごとセット 松(羽毛掛けふとん+合繊3層敷きふとん)",
+   "price": 42800,
+   "contents": "42,800円(税込)。羽毛掛けふとん[ダック](ダックダウン85% 1.0kg・日本製)と合繊3層敷きふとんの2点。単品より15,280円お得。 西川公式オンラインショップの福袋特集2027。数量限定、なくなり次第終了。福袋価格は、同じ福袋の対象商品が2点カートにそろった場合に適用(色・サイズは自由。単品で買うと割引対象外)。販売開始日・期間は公式ページに記載なし。(公式の福袋特集ページで確認)",
+   "channel": "ネット",
+   "startAt": null,
+   "startTime": null,
+   "endAt": null,
+   "endTime": null,
+   "resultAt": null,
+   "saleAt": null,
+   "saleTime": null,
+   "payBy": null,
+   "kind": "product",
+   "category": "living",
+   "brand": "西川",
+   "officialUrl": "https://www.nishikawa1566.com/shop/e/eluckyny/",
+   "verifiedAt": "2026-11-29"
+  },
+  {
+   "id": "nishikawa-2027-西川2027定番まるごとセット竹(あったか毛布+あったか敷きパッド)",
+   "companyId": "nishikawa",
+   "name": "西川 福袋2027 定番まるごとセット 竹(あったか毛布+あったか敷きパッド)",
+   "price": 10905,
+   "contents": "10,905円(税込)〜。吸湿発熱あったか毛布と、あったか敷きパッドの2点(サイズ・色は選べる)。 西川公式オンラインショップの福袋特集2027。数量限定、なくなり次第終了。福袋価格は、同じ福袋の対象商品が2点カートにそろった場合に適用(色・サイズは自由。単品で買うと割引対象外)。販売開始日・期間は公式ページに記載なし。(公式の福袋特集ページで確認)",
+   "channel": "ネット",
+   "startAt": null,
+   "startTime": null,
+   "endAt": null,
+   "endTime": null,
+   "resultAt": null,
+   "saleAt": null,
+   "saleTime": null,
+   "payBy": null,
+   "kind": "product",
+   "category": "living",
+   "brand": "西川",
+   "officialUrl": "https://www.nishikawa1566.com/shop/e/eluckyny/",
+   "verifiedAt": "2026-11-29"
+  },
+  {
+   "id": "nishikawa-2027-西川2027定番まるごとセット梅(バスタオル+フェイスタオル)",
+   "companyId": "nishikawa",
+   "name": "西川 福袋2027 定番まるごとセット 梅(バスタオル+フェイスタオル)",
+   "price": 1408,
+   "contents": "1,408円(税込)〜。バスタオルとフェイスタオルから好きな組み合わせで2点(単品より最大792円お得)。 西川公式オンラインショップの福袋特集2027。数量限定、なくなり次第終了。福袋価格は、同じ福袋の対象商品が2点カートにそろった場合に適用(色・サイズは自由。単品で買うと割引対象外)。販売開始日・期間は公式ページに記載なし。(公式の福袋特集ページで確認)",
+   "channel": "ネット",
+   "startAt": null,
+   "startTime": null,
+   "endAt": null,
+   "endTime": null,
+   "resultAt": null,
+   "saleAt": null,
+   "saleTime": null,
+   "payBy": null,
+   "kind": "product",
+   "category": "living",
+   "brand": "西川",
+   "officialUrl": "https://www.nishikawa1566.com/shop/e/eluckyny/",
+   "verifiedAt": "2026-11-29"
+  },
+  {
+   "id": "nishikawa-2027-西川2027お悩み解決セット松(寒さが気になる人向け)",
+   "companyId": "nishikawa",
+   "name": "西川 福袋2027 お悩み解決セット 松(寒さが気になる人向け)",
+   "price": 69990,
+   "contents": "69,990円(税込)。羽毛掛けふとん[グース](グースダウン90% 1.1kg・日本製)とあったか掛けふとんカバーの2点。単品より45,290円お得。 西川公式オンラインショップの福袋特集2027。数量限定、なくなり次第終了。福袋価格は、同じ福袋の対象商品が2点カートにそろった場合に適用(色・サイズは自由。単品で買うと割引対象外)。販売開始日・期間は公式ページに記載なし。(公式の福袋特集ページで",
+   "channel": "ネット",
+   "startAt": null,
+   "startTime": null,
+   "endAt": null,
+   "endTime": null,
+   "resultAt": null,
+   "saleAt": null,
+   "saleTime": null,
+   "payBy": null,
+   "kind": "product",
+   "category": "living",
+   "brand": "西川",
+   "officialUrl": "https://www.nishikawa1566.com/shop/e/eluckyny/",
+   "verifiedAt": "2026-11-29"
+  },
+  {
+   "id": "nishikawa-2027-西川2027お悩み解決セット竹(暑がりさん向け)",
+   "companyId": "nishikawa",
+   "name": "西川 福袋2027 お悩み解決セット 竹(暑がりさん向け)",
+   "price": 25800,
+   "contents": "25,800円(税込)。羽毛肌掛けふとんと、カバーにもなる毛布[ホッとねる]の2点。単品より5,490円お得。 西川公式オンラインショップの福袋特集2027。数量限定、なくなり次第終了。福袋価格は、同じ福袋の対象商品が2点カートにそろった場合に適用(色・サイズは自由。単品で買うと割引対象外)。販売開始日・期間は公式ページに記載なし。(公式の福袋特集ページで確認)",
+   "channel": "ネット",
+   "startAt": null,
+   "startTime": null,
+   "endAt": null,
+   "endTime": null,
+   "resultAt": null,
+   "saleAt": null,
+   "saleTime": null,
+   "payBy": null,
+   "kind": "product",
+   "category": "living",
+   "brand": "西川",
+   "officialUrl": "https://www.nishikawa1566.com/shop/e/eluckyny/",
+   "verifiedAt": "2026-11-29"
+  },
+  {
+   "id": "nishikawa-2027-西川2027お悩み解決セット梅(首が気になる人向け)",
+   "companyId": "nishikawa",
+   "name": "西川 福袋2027 お悩み解決セット 梅(首が気になる人向け)",
+   "price": 8990,
+   "contents": "8,990円(税込)。快適フィット枕(パイプ)と、のびのびタオル枕カバーの2点。単品より2,980円お得。 西川公式オンラインショップの福袋特集2027。数量限定、なくなり次第終了。福袋価格は、同じ福袋の対象商品が2点カートにそろった場合に適用(色・サイズは自由。単品で買うと割引対象外)。販売開始日・期間は公式ページに記載なし。(公式の福袋特集ページで確認)",
+   "channel": "ネット",
+   "startAt": null,
+   "startTime": null,
+   "endAt": null,
+   "endTime": null,
+   "resultAt": null,
+   "saleAt": null,
+   "saleTime": null,
+   "payBy": null,
+   "kind": "product",
+   "category": "living",
+   "brand": "西川",
+   "officialUrl": "https://www.nishikawa1566.com/shop/e/eluckyny/",
+   "verifiedAt": "2026-11-29"
+  },
+  {
+   "id": "moonbat-2027-moonbat2027年happybag豪華3点セット",
+   "companyId": "moonbat",
+   "name": "MOONBAT 2027年HAPPY BAG 豪華3点セット",
+   "price": 5500,
+   "contents": "5,500円(税込)。日本製ストール、スヌードファーマフラー、帽子またはイヤーマフ(いずれか1点)の合計3点。MOONBAT のEC限定の福袋(各店舗のオリジナルHAPPY BAGとは別)。予約商品、2027/1/1から順次発送、お届け予定は2027年1月上旬(配送日指定不可)。ポイント付与対象外、返品・交換不可。株式会社オンワード樫山が販売。(公式のオンワード・クローゼットの商品ページで確認)",
+   "channel": "ネット",
+   "startAt": null,
+   "startTime": null,
+   "endAt": null,
+   "endTime": null,
+   "resultAt": null,
+   "saleAt": "2027-01-01",
+   "saleTime": null,
+   "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "MOONBAT(オンワード・クローゼット)",
+   "officialUrl": "https://crosset.onward.co.jp/items/528_24-499-18050",
+   "verifiedAt": "2026-11-29"
+  },
+  {
+   "id": "moonbat-2027-moonbat2027年happybag豪華5点セット",
+   "companyId": "moonbat",
+   "name": "MOONBAT 2027年HAPPY BAG 豪華5点セット",
+   "price": 11000,
+   "contents": "11,000円(税込)。カシミヤ100%マフラー、フェイクファーマフラー、シルク100%スカーフ、日傘または雨傘、帽子またはイヤーマフの合計5点(Codex が公式の商品ページで確認した内容、価格は私が関連商品の欄で確認)。MOONBAT のEC限定、2027/1/1から順次発送。(公式のオンワード・クローゼットの商品ページ)",
+   "channel": "ネット",
+   "startAt": null,
+   "startTime": null,
+   "endAt": null,
+   "endTime": null,
+   "resultAt": null,
+   "saleAt": "2027-01-01",
+   "saleTime": null,
+   "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "MOONBAT(オンワード・クローゼット)",
+   "officialUrl": "https://crosset.onward.co.jp/items/528_24-499-54596",
+   "verifiedAt": "2026-11-29"
+  },
+  {
+   "id": "newbalance-2027-ニューバランスluckybag2027women(5点セット)",
+   "companyId": "newbalance",
+   "name": "ニューバランス Lucky Bag 2027 WOMEN(5点セット)",
+   "price": null,
+   "contents": "必ずパンツが入り、ジャケット・ベスト、ロングスリーブ、ショートスリーブなどを組み合わせた計5点(サイズによって構成が異なる)。カラー・デザイン・内容は選べない。ニューバランス公式楽天市場店(Rakuten Fashion)の特集ページ。価格・販売日は特集ページに記載なし。キャンセル・返品・交換不可。(公式の楽天市場店の特集ページで確認)",
+   "channel": "ネット",
+   "startAt": null,
+   "startTime": null,
+   "endAt": null,
+   "endTime": null,
+   "resultAt": null,
+   "saleAt": null,
+   "saleTime": null,
+   "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "ニューバランス",
+   "officialUrl": "https://www.rakuten.co.jp/newbalance-store/contents/luckybag/",
+   "verifiedAt": "2026-11-29"
+  },
+  {
+   "id": "newbalance-2027-ニューバランスluckybag2027men(7点セット)",
+   "companyId": "newbalance",
+   "name": "ニューバランス Lucky Bag 2027 MEN(7点セット)",
+   "price": null,
+   "contents": "ジャケット2点、パンツ2点(ジャケットとパンツはセットアップ)、ロングスリーブ1点、ショートスリーブ2点の計7点。2セットのうち1セットはブラック。カラー・デザイン・内容は選べない。ニューバランス公式楽天市場店(Rakuten Fashion)の特集ページ。価格・販売日は特集ページに記載なし。(公式の楽天市場店の特集ページで確認)",
+   "channel": "ネット",
+   "startAt": null,
+   "startTime": null,
+   "endAt": null,
+   "endTime": null,
+   "resultAt": null,
+   "saleAt": null,
+   "saleTime": null,
+   "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "ニューバランス",
+   "officialUrl": "https://www.rakuten.co.jp/newbalance-store/contents/luckybag/",
    "verifiedAt": "2026-11-29"
   }
  ]
