@@ -1,7 +1,7 @@
 {
  "version": 1,
  "season": 2027,
- "generatedAt": "2026-11-29T21:00:19+09:00",
+ "generatedAt": "2026-11-30T09:00:25+09:00",
  "nextUrl": null,
  "companies": [
   {
@@ -14731,7 +14731,7 @@
    "category": "restaurant",
    "brand": null,
    "officialUrl": "https://www.mos.jp/",
-   "verifiedAt": "2026-11-29"
+   "verifiedAt": "2026-11-30"
   }
  ]
 }
