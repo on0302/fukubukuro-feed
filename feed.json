@@ -1,7 +1,7 @@
 {
  "version": 1,
  "season": 2027,
- "generatedAt": "2026-11-30T09:00:25+09:00",
+ "generatedAt": "2026-12-01T12:01:27+09:00",
  "nextUrl": null,
  "companies": [
   {
@@ -14732,6 +14732,69 @@
    "brand": null,
    "officialUrl": "https://www.mos.jp/",
    "verifiedAt": "2026-11-30"
+  },
+  {
+   "id": "mos-2027-【】鰻重バーガー入ライスバーガーエビチリ・チーズ焼肉",
+   "companyId": "mos",
+   "name": "【福袋】鰻重バーガー入 ライスバーガー エビチリ・チーズ焼肉",
+   "price": 6980,
+   "contents": "鰻重バーガー入、ライスバーガー(エビチリ・チーズ焼肉)",
+   "channel": "ネット",
+   "startAt": null,
+   "startTime": null,
+   "endAt": null,
+   "endTime": null,
+   "resultAt": null,
+   "saleAt": null,
+   "saleTime": null,
+   "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": null,
+   "officialUrl": "https://www.mos.jp/",
+   "verifiedAt": "2026-12-01"
+  },
+  {
+   "id": "mos-2027-【】鰻重バーガー入ライスバーガー焼肉・きんぴら・豚生姜",
+   "companyId": "mos",
+   "name": "【福袋】鰻重バーガー入 ライスバーガー焼肉・きんぴら・豚生姜",
+   "price": 6980,
+   "contents": "鰻重バーガー入、ライスバーガー(焼肉・きんぴら・豚生姜)",
+   "channel": "ネット",
+   "startAt": null,
+   "startTime": null,
+   "endAt": null,
+   "endTime": null,
+   "resultAt": null,
+   "saleAt": null,
+   "saleTime": null,
+   "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": null,
+   "officialUrl": "https://www.mos.jp/",
+   "verifiedAt": "2026-12-01"
+  },
+  {
+   "id": "mos-2027-【】ライスバーガー9個、ポテト2袋、トートバッグ付",
+   "companyId": "mos",
+   "name": "【福袋】ライスバーガー9個、ポテト2袋、トートバッグ付",
+   "price": 7040,
+   "contents": "ライスバーガー9個、ポテト2袋、トートバッグ",
+   "channel": "ネット",
+   "startAt": null,
+   "startTime": null,
+   "endAt": null,
+   "endTime": null,
+   "resultAt": null,
+   "saleAt": null,
+   "saleTime": null,
+   "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": null,
+   "officialUrl": "https://www.mos.jp/",
+   "verifiedAt": "2026-12-01"
   }
  ]
 }
