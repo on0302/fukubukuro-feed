@@ -1,7 +1,7 @@
 {
  "version": 1,
  "season": 2027,
- "generatedAt": "2026-12-01T20:38:02+09:00",
+ "generatedAt": "2026-12-02T20:07:15+09:00",
  "nextUrl": null,
  "companies": [
   {
@@ -6268,27 +6268,6 @@
    "category": "digital",
    "brand": "ヨドバシカメラ",
    "officialUrl": "https://limited.yodobashi.com/entry/shared/",
-   "verifiedAt": "2026-11-26"
-  },
-  {
-   "id": "baskin-2027-サーティワン2027(予想・未発表)",
-   "companyId": "baskin",
-   "name": "サーティワン 福袋2027(予想・未発表)",
-   "price": 3500,
-   "contents": "【予想。2027年版の公式発表はまだない】去年(福袋2026)の実績からの見立て。去年は 2025/12/1 にリリース、モバイルオーダー予約 12/9(火)10:00〜12/29(月)20:00(なくなり次第終了)、店頭お渡し 2026/1/1〜1/7、店頭販売 1/1〜(期間限定・なくなり次第終了)。価格 3,500円(500円券×7枚+オリジナルグッズ2点)/2,500円(500円券×5枚+",
-   "channel": "店頭",
-   "startAt": null,
-   "startTime": null,
-   "endAt": null,
-   "endTime": null,
-   "resultAt": null,
-   "saleAt": "2027-01-01",
-   "saleTime": null,
-   "payBy": null,
-   "kind": "product",
-   "category": "food",
-   "brand": "サーティワン",
-   "officialUrl": "https://www.br31.jp/contents/company/pressrelease/pdf/r251201.pdf",
    "verifiedAt": "2026-11-26"
   },
   {
@@ -14984,6 +14963,48 @@
    "brand": "ノジマ",
    "officialUrl": "https://online.nojima.co.jp/contents/fukubukuro/",
    "verifiedAt": "2026-12-01"
+  },
+  {
+   "id": "baskin-2027-サーティワン20274,000円セット",
+   "companyId": "baskin",
+   "name": "サーティワン 福袋2027 4,000円セット",
+   "price": 4000,
+   "contents": "内容は、スマホ限定電子チケット500円券×8枚(計4,000円分)、LEDライト(ポッピングシャワーデザイン、直径約8.8cm×高さ約8.9cm、電池なし)、サーティワン×UCHINO ハーフハンカチタオル(ランダムで2種のうち1種、約10×20cm)。モバイルオーダー予約は2026/12/9(水)10:00〜12/30(水)20:00(公式ページは12/2時点で「coming soon」)。店頭",
+   "channel": "店頭",
+   "startAt": "2026-12-09",
+   "startTime": null,
+   "endAt": "2026-12-30",
+   "endTime": "20:00",
+   "resultAt": null,
+   "saleAt": "2027-01-01",
+   "saleTime": null,
+   "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "サーティワン",
+   "officialUrl": "https://www.br31.jp/contents/topics/261209_01.html",
+   "verifiedAt": "2026-12-02"
+  },
+  {
+   "id": "baskin-2027-サーティワン20273,000円セット",
+   "companyId": "baskin",
+   "name": "サーティワン 福袋2027 3,000円セット",
+   "price": 3000,
+   "contents": "内容は、スマホ限定電子チケット500円券×6枚(計3,000円分)、フォンタブ(2種)&スマホロングストラップ(4種)がランダムで各1種、フラットポーチ(A5サイズ、約21×14.8cm)。モバイルオーダー予約は2026/12/9(水)10:00〜12/30(水)20:00(公式ページは12/2時点で「coming soon」)。店頭お渡し期間は2027/1/1〜1/7。店頭販売は2027/1/1",
+   "channel": "店頭",
+   "startAt": "2026-12-09",
+   "startTime": null,
+   "endAt": "2026-12-30",
+   "endTime": "20:00",
+   "resultAt": null,
+   "saleAt": "2027-01-01",
+   "saleTime": null,
+   "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "サーティワン",
+   "officialUrl": "https://www.br31.jp/contents/topics/261209_01.html",
+   "verifiedAt": "2026-12-02"
   }
  ]
 }
