@@ -1,7 +1,7 @@
 {
  "version": 1,
  "season": 2027,
- "generatedAt": "2026-12-03T12:01:47+09:00",
+ "generatedAt": "2026-12-03T15:00:25+09:00",
  "nextUrl": null,
  "companies": [
   {
@@ -15005,6 +15005,27 @@
    "brand": "サーティワン",
    "officialUrl": "https://www.br31.jp/contents/topics/261209_01.html",
    "verifiedAt": "2026-12-02"
+  },
+  {
+   "id": "tullys-2027-2027happybag",
+   "companyId": "tullys",
+   "name": "2027 HAPPY BAG",
+   "price": null,
+   "contents": "年末年始のコーヒータイム向け。個性が際立つ世界のコーヒー",
+   "channel": "ネット",
+   "startAt": "2026-11-11",
+   "startTime": null,
+   "endAt": null,
+   "endTime": null,
+   "resultAt": null,
+   "saleAt": "2026-12-11",
+   "saleTime": "11:00",
+   "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": null,
+   "officialUrl": "https://www.tullys.co.jp/company/pressrelease/",
+   "verifiedAt": "2026-12-03"
   }
  ]
 }
