@@ -1,7 +1,7 @@
 {
  "version": 1,
  "season": 2027,
- "generatedAt": "2026-12-04T09:00:36+09:00",
+ "generatedAt": "2026-12-05T14:00:02+09:00",
  "nextUrl": null,
  "companies": [
   {
@@ -1731,6 +1731,38 @@
    "color": "#222222",
    "officialUrl": "https://final-inc.com/pages/happy-bag2027",
    "category": "digital"
+  },
+  {
+   "id": "ninben",
+   "name": "にんべん",
+   "genre": "飲食",
+   "color": "#7a3b12",
+   "officialUrl": "https://www.ninben.co.jp/news/20261203_5941/",
+   "category": "food"
+  },
+  {
+   "id": "osakaohsho",
+   "name": "大阪王将",
+   "genre": "飲食",
+   "color": "#b3261e",
+   "officialUrl": "https://www.osaka-ohsho.com/news/colabo-gyoza-gyozao-fukubukuro/",
+   "category": "restaurant"
+  },
+  {
+   "id": "shirokujichu",
+   "name": "おひつごはん四六時中",
+   "genre": "飲食",
+   "color": "#5b4a1e",
+   "officialUrl": "https://www.aeoneaheart.co.jp/special/2027luckybag/",
+   "category": "restaurant"
+  },
+  {
+   "id": "zionote",
+   "name": "zionote",
+   "genre": "家電",
+   "color": "#1f3a5f",
+   "officialUrl": "https://zionote.com/what-earphone-happybag2026/",
+   "category": "digital"
   }
  ],
  "bags": [
@@ -2061,35 +2093,35 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "saleAt": "2026-12-28",
+   "saleAt": "2026-12-26",
    "saleTime": null,
    "payBy": null,
    "kind": "product",
    "category": "restaurant",
    "brand": "ミスタードーナツ",
    "officialUrl": "https://www.misterdonut.jp/m_menu/goods/fukubukuro2027_lp/",
-   "verifiedAt": "2026-11-13"
+   "verifiedAt": "2026-12-05"
   },
   {
    "id": "misterdonut-2027-ミスド6,800円",
    "companyId": "misterdonut",
    "name": "ミスド福袋 6,800円",
    "price": 6800,
-   "contents": "フレンチウーラーのぬいぐるみチャーム、ヘアバンド、トート、立体シール、ドリップコーヒー、ドーナツ引換カード35個分。予約の日程は3,900円と同じ(地域別の先行予約→12/21以降は通常予約、抽選なし)",
+   "contents": "フレンチウーラーのぬいぐるみチャーム、ヘアバンド、トート、立体シール、ドリップコーヒー、ドーナツ引換カード35個分。予約の日程は3,900円と同じ(地域別の先行予約→12/21以降は通常予約、抽選なし) (2026-12-05 公式で再確認: 店頭販売は 12/26 から順次、予約券は 12/18 から店頭配布、予約券の受取は 12/26〜12/30。店舗ごとの開始日は 12/8 から公式の店舗ペ",
    "channel": "先着",
    "startAt": "2026-12-11",
    "startTime": null,
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "saleAt": "2026-12-28",
+   "saleAt": "2026-12-26",
    "saleTime": null,
    "payBy": null,
    "kind": "product",
    "category": "restaurant",
    "brand": "ミスタードーナツ",
    "officialUrl": "https://www.misterdonut.jp/m_menu/goods/fukubukuro2027_lp/",
-   "verifiedAt": "2026-11-13"
+   "verifiedAt": "2026-12-05"
   },
   {
    "id": "doutor-2027-ドトール×シナモロールオリジナルバッグセット12,000円",
@@ -4807,7 +4839,7 @@
    "price": 22000,
    "contents": "包丁・まな板・ナイフ等5点。店頭予約は店頭受取のみ。 東武池袋。受付・受取区分は一覧の記号から判断。",
    "channel": "先着",
-   "startAt": null,
+   "startAt": "2026-11-12",
    "startTime": null,
    "endAt": "2026-12-10",
    "endTime": "08:00",
@@ -4819,7 +4851,7 @@
    "category": "living",
    "brand": "日本橋木屋",
    "officialUrl": "https://www.tobu-dept.jp/ikebukuro/event/detail/9253",
-   "verifiedAt": "2026-11-13"
+   "verifiedAt": "2026-12-05"
   },
   {
    "id": "vita-2027-ビタクラフトフライパン・片手鍋(東武池袋)",
@@ -5251,8 +5283,8 @@
    "startAt": "2026-11-24",
    "startTime": null,
    "endAt": "2026-12-09",
-   "endTime": null,
-   "resultAt": null,
+   "endTime": "23:59",
+   "resultAt": "2026-12-16",
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
@@ -5260,7 +5292,7 @@
    "category": "restaurant",
    "brand": "マクドナルド",
    "officialUrl": "https://www.mcdonalds.co.jp/campaign/lb-2027-fgvi2/",
-   "verifiedAt": "2026-11-29"
+   "verifiedAt": "2026-12-05"
   },
   {
    "id": "marugen-2027-丸源ラーメン2027(アプリ会員限定)",
@@ -11128,7 +11160,7 @@
    "price": 26400,
    "contents": "毛布・毛布カバー。 東武池袋。受付・受取区分は一覧の記号から判断。",
    "channel": "先着",
-   "startAt": null,
+   "startAt": "2026-11-12",
    "startTime": null,
    "endAt": "2026-12-10",
    "endTime": "08:00",
@@ -11140,7 +11172,7 @@
    "category": "living",
    "brand": "ニッケ",
    "officialUrl": "https://www.tobu-dept.jp/ikebukuro/event/detail/9253",
-   "verifiedAt": "2026-11-29"
+   "verifiedAt": "2026-12-05"
   },
   {
    "id": "samantha-2027-サマンサタバサハッピーバッグ",
@@ -15026,6 +15058,132 @@
    "brand": null,
    "officialUrl": "https://www.tullys.co.jp/company/pressrelease/",
    "verifiedAt": "2026-12-03"
+  },
+  {
+   "id": "ninben-2027-にんべん2027年10,800円",
+   "companyId": "ninben",
+   "name": "にんべん 2027年福袋 10,800円",
+   "price": 10800,
+   "contents": "手提げ紙袋入り。限定50個、なくなり次第終了。日本橋本店で事前予約限定(受付 12/1〜12/31)。店頭受取 2027/1/2〜1/4、配送は 1/4 以降順次。(公式ニュースで確認)",
+   "channel": "店頭",
+   "startAt": "2026-12-01",
+   "startTime": null,
+   "endAt": "2026-12-31",
+   "endTime": null,
+   "resultAt": null,
+   "saleAt": "2027-01-02",
+   "saleTime": null,
+   "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "にんべん",
+   "officialUrl": "https://www.ninben.co.jp/news/20261203_5941/",
+   "verifiedAt": "2026-12-05"
+  },
+  {
+   "id": "ninben-2027-にんべん2027年3,240円",
+   "companyId": "ninben",
+   "name": "にんべん 2027年福袋 3,240円",
+   "price": 3240,
+   "contents": "手提げ紙袋入り。限定60個、なくなり次第終了。日本橋本店で事前予約限定(受付 12/1〜12/31)。店頭受取 2027/1/2〜1/4、配送は 1/4 以降順次。(公式ニュースで確認)",
+   "channel": "店頭",
+   "startAt": "2026-12-01",
+   "startTime": null,
+   "endAt": "2026-12-31",
+   "endTime": null,
+   "resultAt": null,
+   "saleAt": "2027-01-02",
+   "saleTime": null,
+   "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "にんべん",
+   "officialUrl": "https://www.ninben.co.jp/news/20261203_5941/",
+   "verifiedAt": "2026-12-05"
+  },
+  {
+   "id": "ninben-2027-にんべん2027年1,080円",
+   "companyId": "ninben",
+   "name": "にんべん 2027年福袋 1,080円",
+   "price": 1080,
+   "contents": "手提げ紙袋入り。限定70個、なくなり次第終了。日本橋本店で事前予約限定(受付 12/1〜12/31)。店頭受取 2027/1/2〜1/4、配送は 1/4 以降順次。一部百貨店でも販売。(公式ニュースで確認)",
+   "channel": "店頭",
+   "startAt": "2026-12-01",
+   "startTime": null,
+   "endAt": "2026-12-31",
+   "endTime": null,
+   "resultAt": null,
+   "saleAt": "2027-01-02",
+   "saleTime": null,
+   "payBy": null,
+   "kind": "product",
+   "category": "food",
+   "brand": "にんべん",
+   "officialUrl": "https://www.ninben.co.jp/news/20261203_5941/",
+   "verifiedAt": "2026-12-05"
+  },
+  {
+   "id": "osakaohsho-2027-大阪王将×ぎょざ・ぎょざお2027",
+   "companyId": "osakaohsho",
+   "name": "大阪王将×ぎょざ・ぎょざお 2027福袋",
+   "price": 3000,
+   "contents": "大阪王将の一部店舗で限定販売。予約・受取とも店頭のみ。受取は 2027年各店の営業開始日〜1/17。数量限定・なくなり次第終了、1人2個まで。(公式ニュースで確認)",
+   "channel": "店頭",
+   "startAt": "2026-12-12",
+   "startTime": null,
+   "endAt": "2026-12-26",
+   "endTime": null,
+   "resultAt": null,
+   "saleAt": null,
+   "saleTime": null,
+   "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "大阪王将",
+   "officialUrl": "https://www.osaka-ohsho.com/news/colabo-gyoza-gyozao-fukubukuro/",
+   "verifiedAt": "2026-12-05"
+  },
+  {
+   "id": "shirokujichu-2027-四六時中2027四六の",
+   "companyId": "shirokujichu",
+   "name": "四六時中 2027 四六の福袋",
+   "price": 2200,
+   "contents": "全国の四六時中119店舗(一部店舗を除く)。全国計12,000個、数量限定・なくなり次第終了。店舗により販売開始日・数量は異なる。(公式ページで確認)",
+   "channel": "店頭",
+   "startAt": null,
+   "startTime": null,
+   "endAt": null,
+   "endTime": null,
+   "resultAt": null,
+   "saleAt": "2026-12-04",
+   "saleTime": null,
+   "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": "四六時中",
+   "officialUrl": "https://www.aeoneaheart.co.jp/special/2027luckybag/",
+   "verifiedAt": "2026-12-05"
+  },
+  {
+   "id": "zionote-2027-zionoteイヤホン2027",
+   "companyId": "zionote",
+   "name": "zionote イヤホン福袋2027",
+   "price": 5000,
+   "contents": "5,000円/10,000円/20,000円(特上袋は各コース限定3袋・早い者勝ち)。12/1 発売、発送は 12/21 以降順次。(公式ブログで確認)",
+   "channel": "ネット",
+   "startAt": null,
+   "startTime": null,
+   "endAt": null,
+   "endTime": null,
+   "resultAt": null,
+   "saleAt": "2026-12-01",
+   "saleTime": null,
+   "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "zionote",
+   "officialUrl": "https://zionote.com/what-earphone-happybag2026/",
+   "verifiedAt": "2026-12-05"
   }
  ]
 }
