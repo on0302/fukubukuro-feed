@@ -1,7 +1,7 @@
 {
  "version": 1,
  "season": 2027,
- "generatedAt": "2026-12-06T19:17:59+09:00",
+ "generatedAt": "2026-12-06T19:20:02+09:00",
  "nextUrl": null,
  "companies": [
   {
@@ -9051,7 +9051,7 @@
    "category": "fashion",
    "brand": "A BATHING APE(BAPE)",
    "officialUrl": "https://jp.bape.com/blogs/news/happybag2027-pre-order",
-   "verifiedAt": "2026-11-29"
+   "verifiedAt": "2026-12-06"
   },
   {
    "id": "maisondefleur-2027-maisondefleurwithhappinessset2027",
@@ -15204,7 +15204,7 @@
    "category": "fashion",
    "brand": "A BATHING APE(BAPE)",
    "officialUrl": "https://jp.bape.com/blogs/news/happybag2027-pre-order",
-   "verifiedAt": "2026-11-29"
+   "verifiedAt": "2026-12-06"
   }
  ]
 }
