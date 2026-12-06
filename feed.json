@@ -1,7 +1,7 @@
 {
  "version": 1,
  "season": 2027,
- "generatedAt": "2026-12-06T19:20:02+09:00",
+ "generatedAt": "2026-12-06T19:27:39+09:00",
  "nextUrl": null,
  "companies": [
   {
@@ -8126,7 +8126,7 @@
    "kind": "product",
    "category": "food",
    "brand": "白雪奈良漬",
-   "officialUrl": "https://www.takashimaya.co.jp/shopping/special/fukubukuro/",
+   "officialUrl": "https://www.takashimaya.co.jp/shopping/product.html?p_cd=0002399510&sub_cd=001",
    "verifiedAt": "2026-11-29"
   },
   {
@@ -8147,7 +8147,7 @@
    "kind": "product",
    "category": "food",
    "brand": "大山ハム",
-   "officialUrl": "https://www.takashimaya.co.jp/shopping/special/fukubukuro/",
+   "officialUrl": "https://www.takashimaya.co.jp/shopping/product.html?p_cd=0002515304&sub_cd=001",
    "verifiedAt": "2026-11-29"
   },
   {
@@ -8168,7 +8168,7 @@
    "kind": "product",
    "category": "food",
    "brand": "柿安本店",
-   "officialUrl": "https://www.takashimaya.co.jp/shopping/special/fukubukuro/",
+   "officialUrl": "https://www.takashimaya.co.jp/shopping/product.html?p_cd=0002507715&sub_cd=001",
    "verifiedAt": "2026-11-29"
   },
   {
@@ -8210,7 +8210,7 @@
    "kind": "product",
    "category": "food",
    "brand": "divan",
-   "officialUrl": "https://www.takashimaya.co.jp/shopping/special/fukubukuro/",
+   "officialUrl": "https://www.takashimaya.co.jp/shopping/product.html?p_cd=0002531009&sub_cd=001",
    "verifiedAt": "2026-11-29"
   },
   {
@@ -8231,7 +8231,7 @@
    "kind": "product",
    "category": "food",
    "brand": "タカシマヤミート",
-   "officialUrl": "https://www.takashimaya.co.jp/shopping/special/fukubukuro/",
+   "officialUrl": "https://www.takashimaya.co.jp/shopping/product.html?p_cd=0002531010&sub_cd=001",
    "verifiedAt": "2026-11-29"
   },
   {
@@ -8357,7 +8357,7 @@
    "kind": "product",
    "category": "food",
    "brand": "KAISER",
-   "officialUrl": "https://www.takashimaya.co.jp/shopping/special/fukubukuro/",
+   "officialUrl": "https://www.takashimaya.co.jp/shopping/product.html?p_cd=0002531739&sub_cd=001",
    "verifiedAt": "2026-11-29"
   },
   {
@@ -8378,7 +8378,7 @@
    "kind": "product",
    "category": "food",
    "brand": "鎌倉紅谷",
-   "officialUrl": "https://www.takashimaya.co.jp/shopping/special/fukubukuro/",
+   "officialUrl": "https://www.takashimaya.co.jp/shopping/product.html?p_cd=0002531981&sub_cd=001",
    "verifiedAt": "2026-11-29"
   },
   {
@@ -8399,7 +8399,7 @@
    "kind": "product",
    "category": "food",
    "brand": "人形町今半",
-   "officialUrl": "https://www.takashimaya.co.jp/shopping/special/fukubukuro/",
+   "officialUrl": "https://www.takashimaya.co.jp/shopping/product.html?p_cd=0002343500&sub_cd=001",
    "verifiedAt": "2026-11-29"
   },
   {
@@ -8420,7 +8420,7 @@
    "kind": "product",
    "category": "food",
    "brand": "KONIGS KRONE",
-   "officialUrl": "https://www.takashimaya.co.jp/shopping/special/fukubukuro/",
+   "officialUrl": "https://www.takashimaya.co.jp/shopping/product.html?p_cd=0002524746&sub_cd=001",
    "verifiedAt": "2026-11-29"
   },
   {
@@ -8462,7 +8462,7 @@
    "kind": "product",
    "category": "food",
    "brand": "豊後",
-   "officialUrl": "https://www.takashimaya.co.jp/shopping/special/fukubukuro/",
+   "officialUrl": "https://www.takashimaya.co.jp/shopping/product.html?p_cd=0002432562&sub_cd=001",
    "verifiedAt": "2026-11-29"
   },
   {
@@ -11696,7 +11696,7 @@
    "kind": "product",
    "category": "cosme",
    "brand": "HOUSE OF ROSE",
-   "officialUrl": "https://www.takashimaya.co.jp/beauty/special/beautyluckybag/item_list.html",
+   "officialUrl": "https://www.takashimaya.co.jp/beauty/product.html?p_cd=0002533480&sub_cd=001",
    "verifiedAt": "2026-11-29"
   },
   {
@@ -11717,7 +11717,7 @@
    "kind": "product",
    "category": "cosme",
    "brand": "HOUSE OF ROSE",
-   "officialUrl": "https://www.takashimaya.co.jp/beauty/special/beautyluckybag/item_list.html",
+   "officialUrl": "https://www.takashimaya.co.jp/beauty/product.html?p_cd=0002533481&sub_cd=001",
    "verifiedAt": "2026-11-29"
   },
   {
@@ -11738,7 +11738,7 @@
    "kind": "product",
    "category": "cosme",
    "brand": "ベルナチュレール",
-   "officialUrl": "https://www.takashimaya.co.jp/beauty/special/beautyluckybag/item_list.html",
+   "officialUrl": "https://www.takashimaya.co.jp/beauty/product.html?p_cd=0002532069&sub_cd=001",
    "verifiedAt": "2026-11-29"
   },
   {
@@ -11759,7 +11759,7 @@
    "kind": "product",
    "category": "cosme",
    "brand": "Optimistic",
-   "officialUrl": "https://www.takashimaya.co.jp/beauty/special/beautyluckybag/item_list.html",
+   "officialUrl": "https://www.takashimaya.co.jp/beauty/product.html?p_cd=0002533478&sub_cd=001",
    "verifiedAt": "2026-11-29"
   },
   {
@@ -11780,7 +11780,7 @@
    "kind": "product",
    "category": "cosme",
    "brand": "Nails Unique",
-   "officialUrl": "https://www.takashimaya.co.jp/beauty/special/beautyluckybag/item_list.html",
+   "officialUrl": "https://www.takashimaya.co.jp/beauty/product.html?p_cd=0002533476&sub_cd=001",
    "verifiedAt": "2026-11-29"
   },
   {
@@ -11801,7 +11801,7 @@
    "kind": "product",
    "category": "cosme",
    "brand": "Nails Unique",
-   "officialUrl": "https://www.takashimaya.co.jp/beauty/special/beautyluckybag/item_list.html",
+   "officialUrl": "https://www.takashimaya.co.jp/beauty/product.html?p_cd=0002533477&sub_cd=001",
    "verifiedAt": "2026-11-29"
   },
   {
@@ -11822,7 +11822,7 @@
    "kind": "product",
    "category": "cosme",
    "brand": "AYURA",
-   "officialUrl": "https://www.takashimaya.co.jp/beauty/special/beautyluckybag/item_list.html",
+   "officialUrl": "https://www.takashimaya.co.jp/beauty/product.html?p_cd=0002533494&sub_cd=001",
    "verifiedAt": "2026-11-29"
   },
   {
@@ -11843,7 +11843,7 @@
    "kind": "product",
    "category": "cosme",
    "brand": "SUQQU",
-   "officialUrl": "https://www.takashimaya.co.jp/beauty/special/beautyluckybag/item_list.html",
+   "officialUrl": "https://www.takashimaya.co.jp/beauty/product.html?p_cd=0002536339&sub_cd=001",
    "verifiedAt": "2026-11-29"
   },
   {
@@ -11864,7 +11864,7 @@
    "kind": "product",
    "category": "cosme",
    "brand": "GUCCI beauty",
-   "officialUrl": "https://www.takashimaya.co.jp/beauty/special/beautyluckybag/item_list.html",
+   "officialUrl": "https://www.takashimaya.co.jp/beauty/product.html?p_cd=0002533470&sub_cd=001",
    "verifiedAt": "2026-11-29"
   },
   {
@@ -11885,7 +11885,7 @@
    "kind": "product",
    "category": "cosme",
    "brand": "PERFECT POTION",
-   "officialUrl": "https://www.takashimaya.co.jp/beauty/special/beautyluckybag/item_list.html",
+   "officialUrl": "https://www.takashimaya.co.jp/beauty/product.html?p_cd=0002535581&sub_cd=001",
    "verifiedAt": "2026-11-29"
   },
   {
@@ -11906,7 +11906,7 @@
    "kind": "product",
    "category": "cosme",
    "brand": "PERFECT POTION",
-   "officialUrl": "https://www.takashimaya.co.jp/beauty/special/beautyluckybag/item_list.html",
+   "officialUrl": "https://www.takashimaya.co.jp/beauty/product.html?p_cd=0002535582&sub_cd=001",
    "verifiedAt": "2026-11-29"
   },
   {
@@ -11969,7 +11969,7 @@
    "kind": "product",
    "category": "cosme",
    "brand": "shu uemura",
-   "officialUrl": "https://www.takashimaya.co.jp/beauty/special/beautyluckybag/item_list.html",
+   "officialUrl": "https://www.takashimaya.co.jp/beauty/product.html?p_cd=0002533495&sub_cd=001",
    "verifiedAt": "2026-11-29"
   },
   {
@@ -11990,7 +11990,7 @@
    "kind": "product",
    "category": "cosme",
    "brand": "NEAL'S YARD REMEDIES",
-   "officialUrl": "https://www.takashimaya.co.jp/beauty/special/beautyluckybag/item_list.html",
+   "officialUrl": "https://www.takashimaya.co.jp/beauty/product.html?p_cd=0002533471&sub_cd=001",
    "verifiedAt": "2026-11-29"
   },
   {
@@ -12011,7 +12011,7 @@
    "kind": "product",
    "category": "cosme",
    "brand": "NEAL'S YARD REMEDIES",
-   "officialUrl": "https://www.takashimaya.co.jp/beauty/special/beautyluckybag/item_list.html",
+   "officialUrl": "https://www.takashimaya.co.jp/beauty/product.html?p_cd=0002533472&sub_cd=001",
    "verifiedAt": "2026-11-29"
   },
   {
@@ -12032,7 +12032,7 @@
    "kind": "product",
    "category": "cosme",
    "brand": "NEAL'S YARD REMEDIES",
-   "officialUrl": "https://www.takashimaya.co.jp/beauty/special/beautyluckybag/item_list.html",
+   "officialUrl": "https://www.takashimaya.co.jp/beauty/product.html?p_cd=0002533473&sub_cd=001",
    "verifiedAt": "2026-11-29"
   },
   {
@@ -12053,7 +12053,7 @@
    "kind": "product",
    "category": "cosme",
    "brand": "NEAL'S YARD REMEDIES",
-   "officialUrl": "https://www.takashimaya.co.jp/beauty/special/beautyluckybag/item_list.html",
+   "officialUrl": "https://www.takashimaya.co.jp/beauty/product.html?p_cd=0002533474&sub_cd=001",
    "verifiedAt": "2026-11-29"
   },
   {
@@ -12074,7 +12074,7 @@
    "kind": "product",
    "category": "cosme",
    "brand": "GIVENCHY",
-   "officialUrl": "https://www.takashimaya.co.jp/beauty/special/beautyluckybag/item_list.html",
+   "officialUrl": "https://www.takashimaya.co.jp/beauty/product.html?p_cd=0002533486&sub_cd=001",
    "verifiedAt": "2026-11-29"
   },
   {
@@ -12095,7 +12095,7 @@
    "kind": "product",
    "category": "cosme",
    "brand": "GIVENCHY",
-   "officialUrl": "https://www.takashimaya.co.jp/beauty/special/beautyluckybag/item_list.html",
+   "officialUrl": "https://www.takashimaya.co.jp/beauty/product.html?p_cd=0002533487&sub_cd=001",
    "verifiedAt": "2026-11-29"
   },
   {
@@ -12103,21 +12103,21 @@
    "companyId": "takashimaya",
    "name": "AYAKA ブライトニング アミュレット ルミナスセット2027",
    "price": 7260,
-   "contents": "高島屋の公式コスメ通販 TBEAUT「コスメ福袋2027」特集の一覧で確認。税込7,260円。「近日発売 12/06 午前10時」と表示。「予約」表示あり。(数量限定。個別商品ページは販売開始前のため特集一覧を登録)",
+   "contents": "高島屋の公式コスメ通販 TBEAUT の商品ページで確認。税込7,260円。12/6(日)午前10時から予約販売期間、販売開始は2027/1/1(金)午前10時〜。お一人様1点まで。数量限定。販売開始日以降、順次配送。",
    "channel": "ネット",
    "startAt": "2026-12-06",
-   "startTime": null,
+   "startTime": "10:00",
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "saleAt": null,
-   "saleTime": null,
+   "saleAt": "2027-01-01",
+   "saleTime": "10:00",
    "payBy": null,
    "kind": "product",
    "category": "cosme",
    "brand": "AYAKA",
-   "officialUrl": "https://www.takashimaya.co.jp/beauty/special/beautyluckybag/item_list.html",
-   "verifiedAt": "2026-11-29"
+   "officialUrl": "https://www.takashimaya.co.jp/beauty/product.html?p_cd=0002533496&sub_cd=001",
+   "verifiedAt": "2026-12-06"
   },
   {
    "id": "stripeclub-2027-americanholic2027年",
@@ -12935,7 +12935,7 @@
    "kind": "product",
    "category": "food",
    "brand": "SAISON FACTORY",
-   "officialUrl": "https://www.takashimaya.co.jp/shopping/special/fukubukuro/item_list.html",
+   "officialUrl": "https://www.takashimaya.co.jp/shopping/product.html?p_cd=0002531024&sub_cd=001",
    "verifiedAt": "2026-11-29"
   },
   {
@@ -12956,7 +12956,7 @@
    "kind": "product",
    "category": "food",
    "brand": "味の兵四郎",
-   "officialUrl": "https://www.takashimaya.co.jp/shopping/special/fukubukuro/item_list.html",
+   "officialUrl": "https://www.takashimaya.co.jp/shopping/product.html?p_cd=0002531015&sub_cd=001",
    "verifiedAt": "2026-11-29"
   },
   {
@@ -12977,7 +12977,7 @@
    "kind": "product",
    "category": "food",
    "brand": "角煮家こじま",
-   "officialUrl": "https://www.takashimaya.co.jp/shopping/special/fukubukuro/item_list.html",
+   "officialUrl": "https://www.takashimaya.co.jp/shopping/product.html?p_cd=0002531023&sub_cd=001",
    "verifiedAt": "2026-11-29"
   },
   {
@@ -12998,7 +12998,7 @@
    "kind": "product",
    "category": "restaurant",
    "brand": "鎌倉かつ亭 あら珠",
-   "officialUrl": "https://www.takashimaya.co.jp/shopping/special/fukubukuro/item_list.html",
+   "officialUrl": "https://www.takashimaya.co.jp/shopping/product.html?p_cd=0002531032&sub_cd=001",
    "verifiedAt": "2026-11-29"
   },
   {
@@ -13040,7 +13040,7 @@
    "kind": "product",
    "category": "living",
    "brand": "大津コーポレーション",
-   "officialUrl": "https://www.takashimaya.co.jp/shopping/special/fukubukuro/item_list.html",
+   "officialUrl": "https://www.takashimaya.co.jp/shopping/product.html?p_cd=0002531040&sub_cd=001",
    "verifiedAt": "2026-11-29"
   },
   {
@@ -13061,7 +13061,7 @@
    "kind": "product",
    "category": "living",
    "brand": "大津コーポレーション",
-   "officialUrl": "https://www.takashimaya.co.jp/shopping/special/fukubukuro/item_list.html",
+   "officialUrl": "https://www.takashimaya.co.jp/shopping/product.html?p_cd=0002531041&sub_cd=001",
    "verifiedAt": "2026-11-29"
   },
   {
@@ -13082,7 +13082,7 @@
    "kind": "product",
    "category": "food",
    "brand": "京つけもの西利",
-   "officialUrl": "https://www.takashimaya.co.jp/shopping/special/fukubukuro/item_list.html",
+   "officialUrl": "https://www.takashimaya.co.jp/shopping/product.html?p_cd=0002531268&sub_cd=001",
    "verifiedAt": "2026-11-29"
   },
   {
