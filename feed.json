@@ -1,7 +1,7 @@
 {
  "version": 1,
  "season": 2027,
- "generatedAt": "2026-12-06T20:39:44+09:00",
+ "generatedAt": "2026-12-06T20:54:04+09:00",
  "nextUrl": null,
  "companies": [
   {
@@ -3766,42 +3766,42 @@
    "companyId": "kamakurabeniya",
    "name": "新春福袋2027 ゆったり",
    "price": 6490,
-   "contents": "クルミッ子切り落とし270g、あじさい、CHOCCO、リスくんカップ&ソーサー、ケーキスタンド、砂時計。公式オンライン抽選(3,000セット)12/7〜14応募、12/15当選、配送2027-01-06〜11。他に店頭1/1〜、百貨店通販",
+   "contents": "【抽選】鎌倉紅谷の公式オンラインショップで抽選販売(3000セット)。応募 12/7(月)15:00〜12/14(月)23:59、当選連絡 12/15(火)12:00頃、購入は当選連絡後〜12/21(月)23:59(期間内に購入しないと当選は無効)。当選辞退があった場合のみ、12/22(火)12:00〜二次販売(先着・なくなり次第終了)。お届け 2027/1/6(水)〜1/11(月・祝)。別途送料",
    "channel": "抽選",
    "startAt": "2026-12-07",
-   "startTime": null,
+   "startTime": "15:00",
    "endAt": "2026-12-14",
    "endTime": "23:59",
    "resultAt": "2026-12-15",
    "saleAt": "2027-01-06",
    "saleTime": null,
-   "payBy": null,
+   "payBy": "2026-12-21",
    "kind": "product",
    "category": "food",
    "brand": "鎌倉紅谷",
    "officialUrl": "https://www.kamakurabeniya.com/blogs/news/happybag2027",
-   "verifiedAt": "2026-11-13"
+   "verifiedAt": "2026-12-06"
   },
   {
    "id": "kamakurabeniya-2027-新春2027ぱくぱく",
    "companyId": "kamakurabeniya",
    "name": "新春福袋2027 ぱくぱく",
    "price": 5000,
-   "contents": "詰合せ01、クルミッ子切り落とし270g、ポケットブラウニー、スタンプクッキー型2種、ジッパーバッグ、ランチトート。公式オンライン抽選(2,600セット)12/7〜14応募、配送2027-01-06〜11",
+   "contents": "【抽選】鎌倉紅谷の公式オンラインショップで抽選販売(2600セット)。応募 12/7(月)15:00〜12/14(月)23:59、当選連絡 12/15(火)12:00頃、購入は当選連絡後〜12/21(月)23:59(期間内に購入しないと当選は無効)。当選辞退があった場合のみ、12/22(火)12:00〜二次販売(先着・なくなり次第終了)。お届け 2027/1/6(水)〜1/11(月・祝)。別途送料",
    "channel": "抽選",
    "startAt": "2026-12-07",
-   "startTime": null,
+   "startTime": "15:00",
    "endAt": "2026-12-14",
    "endTime": "23:59",
    "resultAt": "2026-12-15",
    "saleAt": "2027-01-06",
    "saleTime": null,
-   "payBy": null,
+   "payBy": "2026-12-21",
    "kind": "product",
    "category": "food",
    "brand": "鎌倉紅谷",
    "officialUrl": "https://www.kamakurabeniya.com/blogs/news/happybag2027",
-   "verifiedAt": "2026-11-13"
+   "verifiedAt": "2026-12-06"
   },
   {
    "id": "kamakurabeniya-2027-新春2027福笑27",
@@ -11004,7 +11004,7 @@
    "category": "restaurant",
    "brand": "ケンタッキー",
    "officialUrl": "https://www.kfc-fukubukuro2027.com/",
-   "verifiedAt": "2026-12-06"
+   "verifiedAt": "2026-11-29"
   },
   {
    "id": "bronco-2027-ブロンコビリー2027",
