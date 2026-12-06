@@ -1,7 +1,7 @@
 {
  "version": 1,
  "season": 2027,
- "generatedAt": "2026-12-06T22:02:36+09:00",
+ "generatedAt": "2026-12-06T22:07:42+09:00",
  "nextUrl": null,
  "companies": [
   {
@@ -2499,7 +2499,7 @@
    "category": "restaurant",
    "brand": "ウェンディーズ・ファーストキッチン",
    "officialUrl": "https://wendys-firstkitchen.co.jp/news/?nwid=1369",
-   "verifiedAt": "2026-11-13"
+   "verifiedAt": "2026-12-06"
   },
   {
    "id": "cocos-2027-ココス冬の2027",
@@ -2961,7 +2961,7 @@
    "category": "cosme",
    "brand": "Biople",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000004581.000018505.html",
-   "verifiedAt": "2026-11-13"
+   "verifiedAt": "2026-12-06"
   },
   {
    "id": "biople-2027-2027biopleインナーケア",
@@ -2982,7 +2982,7 @@
    "category": "cosme",
    "brand": "Biople",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000004581.000018505.html",
-   "verifiedAt": "2026-11-13"
+   "verifiedAt": "2026-12-06"
   },
   {
    "id": "haba-2027-happybag2027(12,000〜13,500円)",
@@ -4305,7 +4305,7 @@
    "category": "living",
    "brand": "ecostore",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000004552.000018505.html",
-   "verifiedAt": "2026-11-13"
+   "verifiedAt": "2026-12-06"
   },
   {
    "id": "ecostore-2027-アトレ恵比寿店限定セット",
