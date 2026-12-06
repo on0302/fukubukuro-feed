@@ -1,7 +1,7 @@
 {
  "version": 1,
  "season": 2027,
- "generatedAt": "2026-12-06T20:54:04+09:00",
+ "generatedAt": "2026-12-06T21:00:21+09:00",
  "nextUrl": null,
  "companies": [
   {
@@ -4039,31 +4039,31 @@
    "companyId": "buttersand",
    "name": "福袋2027 松",
    "price": 10800,
-   "contents": "バターサンド栗・キャラメル・チョコアーモンド・苺レモン・バニラ等、フローランチョコサンド、せんべいサンド。オンライン12/7 12:00(会員先行12/4)、お届け12/17〜21",
+   "contents": "【先着】公式オンラインショップ「BAKE the ONLINE」で販売。BAKE Membership Program 会員限定の先行販売は12/4(金)12:00〜、一般販売は12/7(月)12:00〜(どちらもなくなり次第終了)。着日指定は12/17(木)〜12/21(月)。 10,800円(税込)、約17,649円相当・11種類。内容: バターサンド〈栗〉5個入、バターサブレ〈キャラメル〉5",
    "channel": "先着",
    "startAt": "2026-12-07",
-   "startTime": null,
+   "startTime": "12:00",
    "endAt": null,
    "endTime": null,
    "resultAt": null,
    "saleAt": "2026-12-17",
-   "saleTime": "12:00",
+   "saleTime": null,
    "payBy": null,
    "kind": "product",
    "category": "food",
    "brand": "PRESS BUTTER SAND",
    "officialUrl": "https://buttersand.com/news/happybox_2027/",
-   "verifiedAt": "2026-11-13"
+   "verifiedAt": "2026-12-06"
   },
   {
    "id": "buttersand-2027-2027竹",
    "companyId": "buttersand",
    "name": "福袋2027 竹",
    "price": 8640,
-   "contents": "バターサンド各種、サブレキャラメル、フローランチョコサンド。オンライン12/7 12:00",
+   "contents": "【先着】公式オンラインショップ「BAKE the ONLINE」で販売。BAKE Membership Program 会員限定の先行販売は12/4(金)12:00〜、一般販売は12/7(月)12:00〜(どちらもなくなり次第終了)。着日指定は12/17(木)〜12/21(月)。 8,640円(税込)、約13,113円相当・8種類。内容: バターサンド〈栗〉5個入、バターサブレ〈キャラメル〉5個入",
    "channel": "先着",
    "startAt": "2026-12-07",
-   "startTime": null,
+   "startTime": "12:00",
    "endAt": null,
    "endTime": null,
    "resultAt": null,
@@ -4074,17 +4074,17 @@
    "category": "food",
    "brand": "PRESS BUTTER SAND",
    "officialUrl": "https://buttersand.com/news/happybox_2027/",
-   "verifiedAt": "2026-11-13"
+   "verifiedAt": "2026-12-06"
   },
   {
    "id": "buttersand-2027-2027梅",
    "companyId": "buttersand",
    "name": "福袋2027 梅",
    "price": 5400,
-   "contents": "バターサンド栗・レモン・チョコアーモンド、苺レモンおすすめセット、バニラ。オンライン12/7 12:00、楽天も12/7〜",
+   "contents": "【先着】公式オンラインショップ「BAKE the ONLINE」で販売。BAKE Membership Program 会員限定の先行販売は12/4(金)12:00〜、一般販売は12/7(月)12:00〜(どちらもなくなり次第終了)。着日指定は12/17(木)〜12/21(月)。 5,400円(税込)、約7,713円相当・6種類。内容: バターサンド〈栗〉5個入、バターサンド〈檸檬〉5個入、バター",
    "channel": "先着",
    "startAt": "2026-12-07",
-   "startTime": null,
+   "startTime": "12:00",
    "endAt": null,
    "endTime": null,
    "resultAt": null,
@@ -4095,14 +4095,14 @@
    "category": "food",
    "brand": "PRESS BUTTER SAND",
    "officialUrl": "https://buttersand.com/news/happybox_2027/",
-   "verifiedAt": "2026-11-13"
+   "verifiedAt": "2026-12-06"
   },
   {
    "id": "buttersand-2027-店舗限定セット2027",
    "companyId": "buttersand",
    "name": "店舗限定セット2027",
    "price": 3240,
-   "contents": "バターサンド5個、レモン5個、サブレキャラメル5個、チョコアーモンド3個。常設店・催事で2027-01-01〜03、なくなり次第終了(伊勢丹京都は12/31から)",
+   "contents": "【店頭】「PRESS BUTTER SAND」全国の常設店舗・催事場、「BAKE the SHOP」全国の店舗で販売(一部の常設店・催事は取り扱いなし)。2027/1/1(金)〜1/3(日)、なくなり次第終了。伊勢丹京都店のPOP UPは12/31(木)から。3,240円(税込)、約4,716円相当・4種類。内容: バターサンド5個入、バターサンド〈檸檬〉5個入、バターサブレ〈キャラメル〉5個入、",
    "channel": "店頭",
    "startAt": null,
    "startTime": null,
@@ -4116,7 +4116,7 @@
    "category": "food",
    "brand": "PRESS BUTTER SAND",
    "officialUrl": "https://buttersand.com/news/happybox_2027/",
-   "verifiedAt": "2026-11-13"
+   "verifiedAt": "2026-12-06"
   },
   {
    "id": "ringo-2027-happybox2027グッズセット",
