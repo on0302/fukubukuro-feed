@@ -1,7 +1,7 @@
 {
  "version": 1,
  "season": 2027,
- "generatedAt": "2026-12-06T20:15:56+09:00",
+ "generatedAt": "2026-12-06T20:18:44+09:00",
  "nextUrl": null,
  "companies": [
   {
@@ -11014,13 +11014,13 @@
    "contents": "KFC全店共通引換券(オリジナルチキン2ピース×3、バーガー×2、ポテトS×2、ビスケット×2、クリスピー×2、チョコパイ×2)、バーレル型ココット、クーポンつきおみくじ、手提げ紙袋。KFCモバイルオーダー会員のみ応募可、当選者は12/16 23:59までに購入。受取1/1〜1/7",
    "channel": "抽選",
    "startAt": "2026-11-13",
-   "startTime": null,
+   "startTime": "09:00",
    "endAt": "2026-11-26",
    "endTime": "23:59",
    "resultAt": "2026-12-07",
    "saleAt": "2027-01-01",
    "saleTime": null,
-   "payBy": null,
+   "payBy": "2026-12-16",
    "kind": "product",
    "category": "restaurant",
    "brand": "ケンタッキー",
