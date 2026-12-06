@@ -1,7 +1,7 @@
 {
  "version": 1,
  "season": 2027,
- "generatedAt": "2026-12-05T14:00:02+09:00",
+ "generatedAt": "2026-12-06T19:17:59+09:00",
  "nextUrl": null,
  "companies": [
   {
@@ -9035,12 +9035,12 @@
   {
    "id": "bape-2027-abathingapehappynewyearbag2027(先行受注)",
    "companyId": "bape",
-   "name": "A BATHING APE HAPPY NEW YEAR BAG 2027(先行受注)",
+   "name": "A BATHING APE HAPPY NEW YEAR BAG 2027 KIDS(先行受注)",
    "price": 26400,
-   "contents": "MENS 35,200円(コーチジャケット、デイパックなど全4点)/KIDS 26,400円(アウター、BABY MILOのデイパックなど全4点)。BAPE.COM・ZOZOTOWN・Rakuten Fashion で先行受注 11/20 12:00〜12/6 23:59。発送は2027年1月頃から順次(日付指定不可)。他商品と同時購入不可、キャンセル・返品・交換不可、数量限定。報道には「11/2",
+   "contents": "KIDS 26,400円(アウター、BABY MILOのデイパックなど全4点)。BAPE.COM・ZOZOTOWN・Rakuten Fashion で先行受注 11/20 12:00〜12/6 23:59。発送は2027年1月頃から順次(日付指定不可)。他商品と同時購入不可、キャンセル・返品・交換不可、数量限定。発送日は1月頃(日付は仮)。(公式ニュースで確認)",
    "channel": "ネット",
    "startAt": "2026-11-20",
-   "startTime": null,
+   "startTime": "12:00",
    "endAt": "2026-12-06",
    "endTime": "23:59",
    "resultAt": null,
@@ -15184,6 +15184,27 @@
    "brand": "zionote",
    "officialUrl": "https://zionote.com/what-earphone-happybag2026/",
    "verifiedAt": "2026-12-05"
+  },
+  {
+   "id": "bape-2027-abathingapehappynewyearbag2027mens(先行受注)",
+   "companyId": "bape",
+   "name": "A BATHING APE HAPPY NEW YEAR BAG 2027 MENS(先行受注)",
+   "price": 35200,
+   "contents": "MENS 35,200円(コーチジャケット、デイパックなど全4点)。BAPE.COM・ZOZOTOWN・Rakuten Fashion で先行受注 11/20 12:00〜12/6 23:59。発送は2027年1月頃から順次(日付指定不可)。他商品と同時購入不可、キャンセル・返品・交換不可、数量限定。発送日は1月頃(日付は仮)。(公式ニュースで確認)",
+   "channel": "ネット",
+   "startAt": "2026-11-20",
+   "startTime": "12:00",
+   "endAt": "2026-12-06",
+   "endTime": "23:59",
+   "resultAt": null,
+   "saleAt": "2027-01-15",
+   "saleTime": "12:00",
+   "payBy": null,
+   "kind": "product",
+   "category": "fashion",
+   "brand": "A BATHING APE(BAPE)",
+   "officialUrl": "https://jp.bape.com/blogs/news/happybag2027-pre-order",
+   "verifiedAt": "2026-11-29"
   }
  ]
 }
