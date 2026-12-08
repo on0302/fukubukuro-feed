@@ -1,7 +1,7 @@
 {
  "version": 1,
  "season": 2027,
- "generatedAt": "2026-12-07T12:00:28+09:00",
+ "generatedAt": "2026-12-08T14:00:03+09:00",
  "nextUrl": null,
  "companies": [
   {
@@ -17494,6 +17494,27 @@
    "brand": "ヴィレッジヴァンガード",
    "officialUrl": "https://www.village-v.co.jp/fukubukuro2027/",
    "verifiedAt": "2026-12-07"
+  },
+  {
+   "id": "edion-2027-エディオンネットショップ(抽選販売)",
+   "companyId": "edion",
+   "name": "エディオン ネットショップ福袋(抽選販売)",
+   "price": null,
+   "contents": "【抽選】エディオンネットショップ限定。会員限定(クレジット機能付きエディオンカード・あんしん保証・ID・アプリ会員)。抽選条件は2026/1/1〜12/3に税込5,000円以上の購入履歴。各福袋ごとにお一人様1回・1台のみ。受付 12/4〜12/14 23:59、当選発表 12/22(SMSで連絡)、購入期間 12/22〜12/27、お届けは2027/1/4以降。11種: ノートパソコン、デジタル",
+   "channel": "抽選",
+   "startAt": "2026-12-04",
+   "startTime": null,
+   "endAt": "2026-12-14",
+   "endTime": "23:59",
+   "resultAt": "2026-12-22",
+   "saleAt": "2026-12-22",
+   "saleTime": null,
+   "payBy": null,
+   "kind": "product",
+   "category": "digital",
+   "brand": "エディオン",
+   "officialUrl": "https://www.edion.com/category001.html?c_cd=001025038267",
+   "verifiedAt": "2026-12-08"
   }
  ]
 }
