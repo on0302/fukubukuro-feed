@@ -1,7 +1,7 @@
 {
  "version": 1,
  "season": 2027,
- "generatedAt": "2026-12-08T14:00:03+09:00",
+ "generatedAt": "2026-12-08T15:00:29+09:00",
  "nextUrl": null,
  "companies": [
   {
@@ -14056,7 +14056,7 @@
    "companyId": "mos",
    "name": "【福袋】鰻重バーガー入 ライスバーガー エビチリ・チーズ焼肉",
    "price": 6980,
-   "contents": "鰻重バーガー入りライスバーガー(エビチリ・チーズ焼肉)",
+   "contents": "鰻重バーガー入、ライスバーガー エビチリ・チーズ焼肉",
    "channel": "ネット",
    "startAt": null,
    "startTime": null,
@@ -14070,14 +14070,14 @@
    "category": "restaurant",
    "brand": null,
    "officialUrl": "https://www.mos.jp/",
-   "verifiedAt": "2026-12-07"
+   "verifiedAt": "2026-12-08"
   },
   {
    "id": "mos-2027-【】鰻重バーガー入ライスバーガー焼肉・きんぴら・豚生姜",
    "companyId": "mos",
    "name": "【福袋】鰻重バーガー入 ライスバーガー焼肉・きんぴら・豚生姜",
    "price": 6980,
-   "contents": "鰻重バーガー入りライスバーガー(焼肉・きんぴら・豚生姜)",
+   "contents": "鰻重バーガー入、ライスバーガー 焼肉・きんぴら・豚生姜",
    "channel": "ネット",
    "startAt": null,
    "startTime": null,
@@ -14091,14 +14091,14 @@
    "category": "restaurant",
    "brand": null,
    "officialUrl": "https://www.mos.jp/",
-   "verifiedAt": "2026-12-07"
+   "verifiedAt": "2026-12-08"
   },
   {
    "id": "mos-2027-【】ライスバーガー9個、ポテト2袋、トートバッグ付",
    "companyId": "mos",
    "name": "【福袋】ライスバーガー9個、ポテト2袋、トートバッグ付",
    "price": 7040,
-   "contents": "ライスバーガー9個、ポテト2袋、トートバッグ",
+   "contents": "ライスバーガー9個、ポテト2袋、トートバッグ付",
    "channel": "ネット",
    "startAt": null,
    "startTime": null,
@@ -14112,7 +14112,7 @@
    "category": "restaurant",
    "brand": null,
    "officialUrl": "https://www.mos.jp/",
-   "verifiedAt": "2026-12-07"
+   "verifiedAt": "2026-12-08"
   },
   {
    "id": "nojima-2027-ノジマオンライン2027年新春no.1運だめし!ゲーム・おもちゃ特典",
