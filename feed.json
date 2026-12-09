@@ -1,7 +1,7 @@
 {
  "version": 1,
  "season": 2027,
- "generatedAt": "2026-12-09T18:00:29+09:00",
+ "generatedAt": "2026-12-09T21:00:29+09:00",
  "nextUrl": null,
  "companies": [
   {
@@ -14056,7 +14056,7 @@
    "companyId": "mos",
    "name": "【福袋】鰻重バーガー入 ライスバーガー エビチリ・チーズ焼肉",
    "price": 6980,
-   "contents": "鰻重バーガー入りライスバーガー(エビチリ・チーズ焼肉)",
+   "contents": "鰻重バーガー入ライスバーガー(エビチリ・チーズ焼肉)",
    "channel": "ネット",
    "startAt": null,
    "startTime": null,
@@ -14077,7 +14077,7 @@
    "companyId": "mos",
    "name": "【福袋】鰻重バーガー入 ライスバーガー焼肉・きんぴら・豚生姜",
    "price": 6980,
-   "contents": "鰻重バーガー入りライスバーガー(焼肉・きんぴら・豚生姜)",
+   "contents": "鰻重バーガー入ライスバーガー(焼肉・きんぴら・豚生姜)",
    "channel": "ネット",
    "startAt": null,
    "startTime": null,
