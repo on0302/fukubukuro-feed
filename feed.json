@@ -1,7 +1,7 @@
 {
  "version": 1,
  "season": 2027,
- "generatedAt": "2026-12-09T15:00:37+09:00",
+ "generatedAt": "2026-12-09T18:00:29+09:00",
  "nextUrl": null,
  "companies": [
   {
@@ -14077,7 +14077,7 @@
    "companyId": "mos",
    "name": "【福袋】鰻重バーガー入 ライスバーガー焼肉・きんぴら・豚生姜",
    "price": 6980,
-   "contents": "鰻重バーガー入りライスバーガー(焼肉・きんぴら・豚生姜焼き)",
+   "contents": "鰻重バーガー入りライスバーガー(焼肉・きんぴら・豚生姜)",
    "channel": "ネット",
    "startAt": null,
    "startTime": null,
@@ -17515,6 +17515,27 @@
    "brand": "エディオン",
    "officialUrl": "https://www.edion.com/category001.html?c_cd=001025038267",
    "verifiedAt": "2026-12-08"
+  },
+  {
+   "id": "mos-2027-【】ライスバーガー16個セット",
+   "companyId": "mos",
+   "name": "【福袋】ライスバーガー16個セット",
+   "price": 7770,
+   "contents": "ライスバーガー16個",
+   "channel": "ネット",
+   "startAt": null,
+   "startTime": null,
+   "endAt": null,
+   "endTime": null,
+   "resultAt": null,
+   "saleAt": null,
+   "saleTime": null,
+   "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": null,
+   "officialUrl": "https://www.mos.jp/",
+   "verifiedAt": "2026-12-09"
   }
  ]
 }
