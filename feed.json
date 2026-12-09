@@ -1,7 +1,7 @@
 {
  "version": 1,
  "season": 2027,
- "generatedAt": "2026-12-09T03:00:23+09:00",
+ "generatedAt": "2026-12-09T15:00:37+09:00",
  "nextUrl": null,
  "companies": [
   {
@@ -14056,7 +14056,7 @@
    "companyId": "mos",
    "name": "【福袋】鰻重バーガー入 ライスバーガー エビチリ・チーズ焼肉",
    "price": 6980,
-   "contents": "鰻重バーガー入、ライスバーガー(エビチリ・チーズ焼肉)",
+   "contents": "鰻重バーガー入りライスバーガー(エビチリ・チーズ焼肉)",
    "channel": "ネット",
    "startAt": null,
    "startTime": null,
@@ -14077,7 +14077,7 @@
    "companyId": "mos",
    "name": "【福袋】鰻重バーガー入 ライスバーガー焼肉・きんぴら・豚生姜",
    "price": 6980,
-   "contents": "鰻重バーガー入、ライスバーガー(焼肉・きんぴら・豚生姜)",
+   "contents": "鰻重バーガー入りライスバーガー(焼肉・きんぴら・豚生姜焼き)",
    "channel": "ネット",
    "startAt": null,
    "startTime": null,
@@ -14098,7 +14098,7 @@
    "companyId": "mos",
    "name": "【福袋】ライスバーガー9個、ポテト2袋、トートバッグ付",
    "price": 7040,
-   "contents": "ライスバーガー9個、ポテト2袋、トートバッグ付",
+   "contents": "ライスバーガー9個、ポテト2袋、トートバッグ",
    "channel": "ネット",
    "startAt": null,
    "startTime": null,
@@ -14350,7 +14350,7 @@
    "companyId": "tullys",
    "name": "2027 HAPPY BAG",
    "price": null,
-   "contents": "年末年始のコーヒータイム向け。個性が際立つ世界のコーヒー",
+   "contents": "年末年始のコーヒータイムに向けた、個性が際立つ世界のコーヒー",
    "channel": "ネット",
    "startAt": "2026-11-11",
    "startTime": null,
@@ -14364,7 +14364,7 @@
    "category": "restaurant",
    "brand": null,
    "officialUrl": "https://www.tullys.co.jp/company/pressrelease/",
-   "verifiedAt": "2026-12-03"
+   "verifiedAt": "2026-12-09"
   },
   {
    "id": "ninben-2027-にんべん2027年10,800円",
