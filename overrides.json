@@ -1,0 +1,361 @@
+{
+  "version": 1,
+  "bags": {
+    "bape-2027-abathingapehappynewyearbag2027(先行受注)": {
+      "set": {
+        "startTime": "12:00"
+      },
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "016e637328a3e25a"
+    },
+    "bape-2027-abathingapehappynewyearbag2027mens(先行受注)": {
+      "set": {
+        "startTime": "12:00"
+      },
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "5f09a3c1fc5fc2c4"
+    },
+    "takashimaya-2027-ayakaブライトニングアミュレットルミナスセット2027": {
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "881d4f39a8df3e23"
+    },
+    "takashimaya-2027-ジバンシイラッキーバッグa": {
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "b778ca7fb37b5921"
+    },
+    "takashimaya-2027-ジバンシイラッキーバッグb": {
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "dd1841718fabcde6"
+    },
+    "tomjerry-2027-トムジェリマーケット2027onlinea(11,000円)": {
+      "na": [
+        "resultTime",
+        "payBy"
+      ],
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "04d760a6c0da563a"
+    },
+    "tomjerry-2027-トムジェリマーケット2027onlineb(5,500円)": {
+      "na": [
+        "resultTime",
+        "payBy"
+      ],
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "af7cce0dc88a6fbf"
+    },
+    "tomjerry-2027-トムジェリマーケット2027zozotowna(11,000円)": {
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "1a93e1e066aa3855"
+    },
+    "tomjerry-2027-トムジェリマーケット2027zozotownb(5,500円)": {
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "fb86b27458f3fea9"
+    },
+    "takashimaya-2027-ニールズヤードレメディーズウィンターアロマセット2027": {
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "11bcad60278df516"
+    },
+    "takashimaya-2027-ニールズヤードレメディーズフランキンセンス&ワイルドローズスキンケアセット2027": {
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "5e3dfd461298ebaf"
+    },
+    "takashimaya-2027-ニールズヤードレメディーズベストセラーセット2027": {
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "4d1290231ea33a78"
+    },
+    "takashimaya-2027-ニールズヤードレメディーズリラックスボディケアセット2027": {
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "2962356db1000c77"
+    },
+    "kinokuniya-2027-お年玉袋(山崎)": {
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "b1bdf1cd80bc0940"
+    },
+    "kinokuniya-2027-お年玉袋(食品)": {
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "1046f7de8c04a594"
+    },
+    "kinokuniya-2027-お年玉袋(白州)": {
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "73af8f4466a7a442"
+    },
+    "kfc-2027-ケンタッキーケンタ": {
+      "na": [
+        "resultTime"
+      ],
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "f0264f88d93fead2"
+    },
+    "kinokuniya-2027-ニューイヤーハッピーボックス〈1〉(グレー/イエロー)": {
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "7dea067e4f29c671"
+    },
+    "kinokuniya-2027-ニューイヤーハッピーボックス〈2〉(ベージュ/オリーブ)": {
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "7f2ddbb103b371ca"
+    },
+    "kinokuniya-2027-ニューイヤーハッピーボックス〈3〉(ナチュラル/シルバー)": {
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "35d28e7e1fec1c65"
+    },
+    "kinokuniya-2027-ニューイヤーハッピーボックス〈4〉(パステル)": {
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "0ffd634989f290ac"
+    },
+    "kinokuniya-2027-ニューイヤーハッピーボックス〈5〉(イエロー/カーキ)": {
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "06a193360e201fb4"
+    },
+    "kinokuniya-2027-ニューイヤーハッピーボックス〈6〉(ブラウン/ピンク)": {
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "3d6af37807e1d53e"
+    },
+    "kinokuniya-2027-ニューイヤーハッピーボックス〈7〉京町家お手軽食事セット": {
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "a071cd06afe3c702"
+    },
+    "kinokuniya-2027-ニューイヤーハッピーボックス〈8〉京町家泉屋クッキィ&ホットドリンクセット": {
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "0308d5f02c868377"
+    },
+    "kamogawa-2027-鴨川シーワールド2027年(オンライン抽選1回目)": {
+      "na": [
+        "resultTime",
+        "payBy"
+      ],
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "5b336570529e82f3"
+    },
+    "kamogawa-2027-鴨川シーワールド2027年(オンライン抽選2回目)": {
+      "na": [
+        "resultTime",
+        "payBy"
+      ]
+    },
+    "freshness-2027-フレッシュネスバーガーhappybag2027(ムーミン)": {
+      "na": [
+        "startTime",
+        "endTime"
+      ],
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "8e1afc64370b049e"
+    },
+    "kamakurabeniya-2027-新春2027ぱくぱく": {
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "9f4546cb3e7824d3"
+    },
+    "kamakurabeniya-2027-新春2027ゆったり": {
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "35cf56826baf15d6"
+    },
+    "buttersand-2027-2027松": {
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "fcd1826993cf9c0b"
+    },
+    "mcdonalds-2027-マクドナルドの®2027": {
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "fb0af33a65baec06",
+      "na": [
+        "payBy"
+      ]
+    },
+    "takashimaya-2027-tbeaut限定グッチビューティバンブーラッキーバッグ": {
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "f9c3da53438a5105"
+    },
+    "takashimaya-2027-パーフェクトポーションボディケアハッピーバッグ": {
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "7951ec02ceeb5bdc"
+    },
+    "takashimaya-2027-パーフェクトポーションバズオフルームスプレーハッピーバッグ": {
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "c3ec2d56daa86d33"
+    },
+    "takashimaya-2027-パーフェクトポーションスキンケアハッピーバッグ": {
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "ac03ef0b98007478"
+    },
+    "takashimaya-2027-パーフェクトポーションクールミント&アウトドアボディスプレーハッピーバッグ": {
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "6e0f8b93078ee655"
+    },
+    "bigboy-2027-ビッグボーイ冬の2027": {
+      "na": [
+        "payBy"
+      ],
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "0ec6f1707a841a88"
+    },
+    "takashimaya-2027-shuuemuraアルティム8∞&コーラルリップデュオキット": {
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "8d263a01ae3c5e84"
+    },
+    "pokemoncenter-2027-ポケモンセンターオンラインピカピカボックス2027(再抽選)": {
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "c17f7459b5cfbe53"
+    },
+    "baskin-2027-サーティワン20274,000円セット": {
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "5e95a8f8d554b12d"
+    },
+    "baskin-2027-サーティワン20273,000円セット": {
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "056b42992166e4b7"
+    },
+    "deandeluca-2027-冬の2027スイーツタイムアソートメント(andst)": {
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "25d72b838402c451"
+    },
+    "fujio-2027-まいどおおきに食堂・串家物語2027年": {
+      "na": [
+        "payBy"
+      ],
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "582da28070b06202"
+    },
+    "feiler-2027-loverarybyfeilerhappypack2027ラブラリーレオパード": {
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "351de6acb5cd00aa"
+    },
+    "feiler-2027-loverarybyfeilerhappypack2027マリンジュエル": {
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "a483bdcfca7b0fce"
+    },
+    "feiler-2027-loverarybyfeilerhappypack2027プチマーケット": {
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "280e590a04a625f9"
+    },
+    "feiler-2027-loverarybyfeilerhappypack2027パピヨンガールズ": {
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "9fb3310ff5927681"
+    },
+    "buttersand-2027-2027梅": {
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "617bf1bae7ef7d2c"
+    },
+    "buttersand-2027-2027竹": {
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "2f7c081c8839a248"
+    },
+    "ringerhut-2027-リンガーハット(2027年正月向け)": {
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "e83b6f8621907e0d"
+    },
+    "kamogawa-2027-鴨川シーワールド2027年(館内ショップ販売)": {
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "c053145f4eefda78"
+    },
+    "tullys-2027-2027happybag10,000円": {
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "f1b84434f4d1b161"
+    },
+    "tullys-2027-2027happybag5,500円": {
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "6841354bce8be8aa"
+    },
+    "osakaohsho-2027-大阪王将×ぎょざ・ぎょざお2027": {
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "6b70bfb441c4c9ef"
+    },
+    "biople-2027-2027biopleインナーケア": {
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "29767ce138942394"
+    },
+    "biople-2027-2027biopleビューティー": {
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "0ee1fb1d1edbe8eb"
+    },
+    "ecostore-2027-happybag-favorites-": {
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "1b10c20b4c1fb654"
+    },
+    "wendys-2027-ハッピーバッグ2027": {
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "3e1fc61d3500ba68"
+    },
+    "ringo-2027-happybox2027グッズセット": {
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "10f0b0e9ef4debe4"
+    },
+    "ringo-2027-happybox2027パイセット": {
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "0e6cd4efffa5ef40"
+    },
+    "koedonuts-2027-koedonuts冬の福box": {
+      "verifiedAt": "2026-12-06",
+      "sourceFingerprint": "e84f2e8b1036213c"
+    },
+    "nojima-2027-ノジマオンライン2027年新春no.1運だめし!ゲーム・おもちゃ特典": {
+      "na": [
+        "payBy"
+      ]
+    },
+    "nojima-2027-ノジマオンライン2027年新春no.2ps5+ディスクドライブ": {
+      "na": [
+        "payBy"
+      ]
+    },
+    "nojima-2027-ノジマオンライン2027年新春no.3ps5pro本体(n)": {
+      "na": [
+        "payBy"
+      ]
+    },
+    "nojima-2027-ノジマオンライン2027年新春no.4switch2本体(日本語・国内専用)+アクセサリー2点セット": {
+      "na": [
+        "payBy"
+      ]
+    },
+    "nojima-2027-ノジマオンライン2027年新春no.5超軽量&光学30倍ズームビデオカメラ": {
+      "na": [
+        "payBy"
+      ]
+    },
+    "nojima-2027-ノジマオンライン2027年新春no.6スリム&高倍率コンデジ": {
+      "na": [
+        "payBy"
+      ]
+    },
+    "nojima-2027-ノジマオンライン2027年新春no.7vlog・動画も撮れるミラーレス一眼": {
+      "na": [
+        "payBy"
+      ]
+    },
+    "nojima-2027-ノジマオンライン2027年新春no.8美しい液晶&4k高画質プレミアムビデオカメラ": {
+      "na": [
+        "payBy"
+      ]
+    },
+    "nojima-2027-ノジマオンライン2027年新春no.9大口径レンズ&大型センサー本格コンデジ": {
+      "na": [
+        "payBy"
+      ]
+    },
+    "karubitaisho-2027-カルビ大将新春2027": {
+      "na": [
+        "payBy"
+      ]
+    },
+    "kourakuen-2027-幸楽苑2027年": {
+      "na": [
+        "payBy"
+      ]
+    },
+    "meganeichiba-2027-2027オンライン限定(ひつじのショーン)": {
+      "na": [
+        "payBy"
+      ]
+    },
+    "familymart-2027-氣志團×ファミリーマート新年4649": {
+      "na": [
+        "payBy"
+      ]
+    },
+    "maruyamacoffee-2027-福豆袋2027深煎り(6種600g)": {
+      "set": {
+        "endAt": "2026-12-10"
+      },
+      "verifiedAt": "2026-12-11",
+      "sourceFingerprint": "4f48f43f0ffd5212"
+    }
+  }
+}
