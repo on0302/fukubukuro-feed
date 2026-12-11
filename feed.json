@@ -1,7 +1,7 @@
 {
  "version": 1,
  "season": 2027,
- "generatedAt": "2026-12-11T15:00:24+09:00",
+ "generatedAt": "2026-12-11T21:17:18+09:00",
  "nextUrl": null,
  "companies": [
   {
@@ -15551,7 +15551,7 @@
    "channel": "ネット",
    "startAt": "2026-11-15",
    "startTime": null,
-   "endAt": "2026-12-15",
+   "endAt": "2026-12-10",
    "endTime": null,
    "resultAt": null,
    "saleAt": "2027-01-01",
@@ -15561,7 +15561,7 @@
    "category": "food",
    "brand": "丸山珈琲",
    "officialUrl": "https://shop.maruyamacoffee.com/blogs/feature/15409",
-   "verifiedAt": "2026-11-13"
+   "verifiedAt": "2026-12-11"
   },
   {
    "id": "maruyamacoffee-2027-福豆袋2027中煎り(5種480g)",
