@@ -450,7 +450,7 @@
         "endAt": "2026-12-14",
         "endTime": "10:00"
       },
-      "verifiedAt": "2026-12-11",
+      "verifiedAt": "2026-12-12",
       "sourceFingerprint": "b489a3252d68e48f"
     },
     "daimaru-2027-qualityほっこり冬の4点ティペットセットb": {
@@ -464,9 +464,11 @@
     "daimaru-2027-qualityほっこり冬の4点ストールセットa": {
       "set": {
         "endAt": "2026-12-14",
-        "endTime": "10:00"
+        "endTime": "10:00",
+        "startAt": "2026-11-10",
+        "startTime": "10:00"
       },
-      "verifiedAt": "2026-12-11",
+      "verifiedAt": "2026-12-12",
       "sourceFingerprint": "bb24f3cf2b33de1a"
     },
     "daimaru-2027-qualityほっこり冬の4点ストールセットb": {
@@ -474,7 +476,7 @@
         "endAt": "2026-12-14",
         "endTime": "10:00"
       },
-      "verifiedAt": "2026-12-11",
+      "verifiedAt": "2026-12-12",
       "sourceFingerprint": "a815d1b09d06a45c"
     },
     "daimaru-2027-beプラスダイヤモンドピアス": {
@@ -498,7 +500,7 @@
         "endAt": "2026-12-25",
         "endTime": "10:00"
       },
-      "verifiedAt": "2026-12-11",
+      "verifiedAt": "2026-12-12",
       "sourceFingerprint": "3eb0771326a30799"
     },
     "daimaru-2027-テイクアップa(ネックレス、ピアスセット)": {
@@ -533,9 +535,12 @@
     "daimaru-2027-レーマンレーマン(上野店店頭受取)": {
       "set": {
         "endAt": "2026-12-25",
-        "endTime": "10:00"
+        "endTime": "10:00",
+        "startAt": "2026-11-02",
+        "startTime": "10:00",
+        "channel": "ネット"
       },
-      "verifiedAt": "2026-12-11",
+      "verifiedAt": "2026-12-12",
       "sourceFingerprint": "5393680702aef4ca"
     },
     "daimaru-2027-長崎堂長崎堂福箱": {
@@ -557,9 +562,11 @@
     "daimaru-2027-ノリタケオーチャードガーデン2027年1万円": {
       "set": {
         "endAt": "2026-12-15",
-        "endTime": "10:00"
+        "endTime": "10:00",
+        "startAt": "2026-10-27",
+        "startTime": "10:00"
       },
-      "verifiedAt": "2026-12-11",
+      "verifiedAt": "2026-12-12",
       "sourceFingerprint": "54e2a4e6c4ed5f6a"
     },
     "daimaru-2027-ノリタケオーチャードガーデンa": {
@@ -567,7 +574,7 @@
         "endAt": "2026-12-20",
         "endTime": "23:59"
       },
-      "verifiedAt": "2026-12-11",
+      "verifiedAt": "2026-12-12",
       "sourceFingerprint": "8d8220c9437df99b"
     },
     "daimaru-2027-ノリタケシェールブランa": {
@@ -575,15 +582,18 @@
         "endAt": "2026-12-20",
         "endTime": "23:59"
       },
-      "verifiedAt": "2026-12-11",
+      "verifiedAt": "2026-12-12",
       "sourceFingerprint": "99522b3642811d55"
     },
     "daimaru-2027-リベルテ羽毛掛けふとん": {
       "set": {
         "endAt": "2026-12-14",
-        "endTime": "10:00"
+        "endTime": "10:00",
+        "startAt": "2026-10-07",
+        "startTime": "10:00",
+        "channel": "ネット"
       },
-      "verifiedAt": "2026-12-11",
+      "verifiedAt": "2026-12-12",
       "sourceFingerprint": "298e4a0cf7ba1e16"
     },
     "mitsukoshi-2027-三越伊勢丹2027fortnum&masonfmグッディバッグ5000(日本橋店頭受取)": {
@@ -629,7 +639,7 @@
         "endAt": "2026-12-24",
         "endTime": "09:59"
       },
-      "verifiedAt": "2026-12-11",
+      "verifiedAt": "2026-12-12",
       "sourceFingerprint": "c3c997a4aca18cd9"
     },
     "mitsukoshi-2027-三越伊勢丹2027zwilling2027(年明け届)": {
@@ -644,11 +654,12 @@
     },
     "mitsukoshi-2027-三越伊勢丹2027kidblueウェア3点セット(年明け届)": {
       "set": {
-        "startAt": "2026-12-27",
+        "startAt": "2026-12-02",
         "endAt": "2027-01-06",
-        "endTime": "09:59"
+        "endTime": "09:59",
+        "startTime": "10:00"
       },
-      "verifiedAt": "2026-12-11",
+      "verifiedAt": "2026-12-12",
       "sourceFingerprint": "c0c1e8db8ea65d26"
     },
     "odakyu-2027-小田急百貨店2027新宿店店頭お渡しパティスリーモンシェール堂島バニラロール2027": {
@@ -693,7 +704,7 @@
         "startTime": "10:00",
         "endAt": "2026-12-20"
       },
-      "verifiedAt": "2026-12-11",
+      "verifiedAt": "2026-12-12",
       "sourceFingerprint": "e57c5b1b808970be"
     },
     "orion-2027-沖縄じかんお楽しみ2026-27松": {
@@ -722,7 +733,7 @@
         "startAt": "2026-11-16",
         "endAt": "2026-12-25"
       },
-      "verifiedAt": "2026-12-11",
+      "verifiedAt": "2026-12-12",
       "sourceFingerprint": "32d22576dbc3f03d"
     },
     "stripeclub-2027-americanholic2027年": {
