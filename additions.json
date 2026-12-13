@@ -10780,6 +10780,32 @@
       "limitTotal": 100
     },
     {
+      "id": "xreal-2027-hatsuyume",
+      "companyId": "xreal",
+      "name": "XREAL福袋2027 初夢福袋(XREAL 1S福袋)",
+      "price": 56780,
+      "contents": "XREAL 1Sとアクセサリー・グッズを組み合わせた全4種のうち、いずれか1種(ランダム)。共通特典でオリジナルバッグ・チャーム。200セット限定。選択不可、返品・交換・キャンセル不可(初期不良除く)。",
+      "channel": "先着",
+      "startAt": "2026-12-14",
+      "startTime": "12:00",
+      "endAt": "2027-01-15",
+      "endTime": "23:59",
+      "resultAt": null,
+      "saleAt": null,
+      "saleTime": null,
+      "payBy": null,
+      "kind": "product",
+      "category": "digital",
+      "brand": "XREAL",
+      "officialUrl": "https://jp.shop.xreal.com/collections/lucky-bag",
+      "verifiedAt": "2026-12-13",
+      "details": {
+        "items": "XREAL 1Sとアクセサリー・グッズを組み合わせた全4種のうち、いずれか1種(ランダム)。共通特典でオリジナルバッグ・チャーム。",
+        "conditions": "200セット限定。選択不可、返品・交換・キャンセル不可(初期不良除く)。"
+      },
+      "limitTotal": 200
+    },
+    {
       "id": "ugreen-2027-a",
       "companyId": "ugreen",
       "name": "UGREEN【2027福袋A】充電アクセサリーセット",
