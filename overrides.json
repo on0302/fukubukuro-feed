@@ -271,7 +271,10 @@
     },
     "wendys-2027-ハッピーバッグ2027": {
       "verifiedAt": "2026-12-06",
-      "sourceFingerprint": "3e1fc61d3500ba68"
+      "sourceFingerprint": "3e1fc61d3500ba68",
+      "set": {
+        "endAt": "2027-01-11"
+      }
     },
     "ringo-2027-happybox2027グッズセット": {
       "verifiedAt": "2026-12-06",
@@ -851,22 +854,50 @@
     },
     "fauchonkyoto-2027-フォションニューイヤーバッグ10,000円": {
       "set": {
-        "endAt": "2027-01-08"
+        "endAt": "2027-01-08",
+        "startAt": "2027-01-01"
       }
     },
     "fauchonkyoto-2027-フォションニューイヤーバッグ50,000円": {
       "set": {
-        "endAt": "2027-01-08"
+        "endAt": "2027-01-08",
+        "startAt": "2027-01-01"
       }
     },
     "fauchonkyoto-2027-フォションニューイヤーバッグ100,000円": {
       "set": {
-        "endAt": "2027-01-08"
+        "endAt": "2027-01-08",
+        "startAt": "2027-01-01"
       }
     },
     "meganeichiba-2027-2027店頭限定(ひつじのショーン)": {
       "set": {
         "endAt": "2027-01-31"
+      }
+    },
+    "owndays-2027-owndays2027": {
+      "set": {
+        "endAt": "2027-01-05"
+      }
+    },
+    "pepperlunch-2027-2027年3,000円(デジタル)": {
+      "set": {
+        "startAt": "2026-12-25"
+      }
+    },
+    "pepperlunch-2027-2027年5,000円(デジタル)": {
+      "set": {
+        "startAt": "2026-12-25"
+      }
+    },
+    "pepperlunch-2027-2027年5,000円(紙)": {
+      "set": {
+        "startAt": "2026-12-25"
+      }
+    },
+    "buttersand-2027-店舗限定セット2027": {
+      "set": {
+        "startAt": "2027-01-01"
       }
     }
   }
