@@ -411,10 +411,12 @@
   },
   "ucc-2027-コーヒー2027cafe@home75個入り": {
    "method": "予約",
-   "place": "ネット"
+   "place": "ネット",
+   "status": "soldout"
   },
   "ucc-2027-コーヒー2027cafe@home300個入り": {
-   "method": "予約"
+   "method": "予約",
+   "status": "soldout"
   },
   "uccmercard-2027-珈琲2027計量豆2万5000円": {
    "method": "予約",
