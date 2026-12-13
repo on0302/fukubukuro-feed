@@ -1335,7 +1335,13 @@
       "brand": "はま寿司",
       "officialUrl": "https://www.hama-sushi.co.jp/special/sirotann_fukubako/",
       "verifiedAt": "2026-12-11",
-      "resultTime": "14:00"
+      "resultTime": "14:00",
+      "details": {
+        "howToBuy": "アプリで抽選に応募し、当選したら店舗で受け取り・支払い。",
+        "receive": "受け取りは2027年1/13〜1/19。"
+      },
+      "receiveEndAt": "2027-01-19",
+      "method": "抽選"
     },
     {
       "id": "sarutahiko-2027-matsu",
@@ -1356,7 +1362,14 @@
       "category": "food",
       "brand": "猿田彦珈琲",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000226.000027005.html",
-      "verifiedAt": "2026-12-11"
+      "verifiedAt": "2026-12-11",
+      "details": {
+        "howToBuy": "オンライン予約。",
+        "conditions": "予定数に達し次第終了。",
+        "receive": "12/25以降に順次配送。"
+      },
+      "method": "予約",
+      "place": "ネット"
     },
     {
       "id": "sarutahiko-2027-take",
@@ -1377,7 +1390,14 @@
       "category": "food",
       "brand": "猿田彦珈琲",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000226.000027005.html",
-      "verifiedAt": "2026-12-11"
+      "verifiedAt": "2026-12-11",
+      "details": {
+        "howToBuy": "オンライン予約。店頭では12/26から販売。",
+        "conditions": "予定数に達し次第終了。",
+        "receive": "12/25以降に順次配送。"
+      },
+      "method": "予約",
+      "place": "両方"
     },
     {
       "id": "coleman-2027-carve",
@@ -1398,7 +1418,13 @@
       "category": "sports",
       "brand": "コールマン",
       "officialUrl": "https://ec.coleman.co.jp/topics_detail.html?info_id=3262",
-      "verifiedAt": "2026-12-11"
+      "verifiedAt": "2026-12-11",
+      "details": {
+        "howToBuy": "公式オンラインストアで先着販売。",
+        "conditions": "数量限定、なくなり次第終了。"
+      },
+      "method": "先着",
+      "place": "ネット"
     },
     {
       "id": "coleman-2027-family",
@@ -1419,7 +1445,13 @@
       "category": "sports",
       "brand": "コールマン",
       "officialUrl": "https://ec.coleman.co.jp/topics_detail.html?info_id=3262",
-      "verifiedAt": "2026-12-11"
+      "verifiedAt": "2026-12-11",
+      "details": {
+        "howToBuy": "公式オンラインストアで先着販売。",
+        "conditions": "数量限定、なくなり次第終了。"
+      },
+      "method": "先着",
+      "place": "ネット"
     },
     {
       "id": "coleman-2027-solo",
@@ -1440,7 +1472,13 @@
       "category": "sports",
       "brand": "コールマン",
       "officialUrl": "https://ec.coleman.co.jp/topics_detail.html?info_id=3262",
-      "verifiedAt": "2026-12-11"
+      "verifiedAt": "2026-12-11",
+      "details": {
+        "howToBuy": "公式オンラインストアで先着販売。",
+        "conditions": "数量限定、なくなり次第終了。"
+      },
+      "method": "先着",
+      "place": "ネット"
     },
     {
       "id": "coleman-2027-cooker",
@@ -1461,7 +1499,13 @@
       "category": "sports",
       "brand": "コールマン",
       "officialUrl": "https://ec.coleman.co.jp/topics_detail.html?info_id=3262",
-      "verifiedAt": "2026-12-11"
+      "verifiedAt": "2026-12-11",
+      "details": {
+        "howToBuy": "公式オンラインストアで先着販売。",
+        "conditions": "数量限定、なくなり次第終了。"
+      },
+      "method": "先着",
+      "place": "ネット"
     },
     {
       "id": "coleman-2027-sleeping",
@@ -1482,7 +1526,13 @@
       "category": "sports",
       "brand": "コールマン",
       "officialUrl": "https://ec.coleman.co.jp/topics_detail.html?info_id=3262",
-      "verifiedAt": "2026-12-11"
+      "verifiedAt": "2026-12-11",
+      "details": {
+        "howToBuy": "公式オンラインストアで先着販売。",
+        "conditions": "数量限定、なくなり次第終了。"
+      },
+      "method": "先着",
+      "place": "ネット"
     },
     {
       "id": "coleman-2027-bbq",
@@ -1503,7 +1553,13 @@
       "category": "sports",
       "brand": "コールマン",
       "officialUrl": "https://ec.coleman.co.jp/topics_detail.html?info_id=3262",
-      "verifiedAt": "2026-12-11"
+      "verifiedAt": "2026-12-11",
+      "details": {
+        "howToBuy": "公式オンラインストアで先着販売。",
+        "conditions": "数量限定、なくなり次第終了。"
+      },
+      "method": "先着",
+      "place": "ネット"
     },
     {
       "id": "sukiya-2027-smilebox-net",
@@ -1524,7 +1580,14 @@
       "category": "restaurant",
       "brand": "すき家",
       "officialUrl": "https://www.sukiya.jp/smilebox2027/index.html",
-      "verifiedAt": "2026-12-11"
+      "verifiedAt": "2026-12-11",
+      "details": {
+        "howToBuy": "通販で予約。",
+        "receive": "2027年1/5から順次発送。送料別。"
+      },
+      "method": "予約",
+      "place": "ネット",
+      "shipping": "送料別"
     },
     {
       "id": "sukiya-2027-smilebox-store",
@@ -1545,14 +1608,19 @@
       "category": "restaurant",
       "brand": "すき家",
       "officialUrl": "https://www.sukiya.jp/smilebox2027/index.html",
-      "verifiedAt": "2026-12-11"
+      "verifiedAt": "2026-12-11",
+      "details": {
+        "howToBuy": "店頭で販売。",
+        "conditions": "予約不可、数量限定。"
+      },
+      "place": "店頭"
     },
     {
       "id": "mochikichi-2027-kin",
       "companyId": "mochikichi",
       "name": "壱万円 金の福袋",
       "price": 10800,
-      "contents": "ネット本店限定で5,000袋。あられ・おせんべい約4.73kg。送料無料。予約は12/28 21時から。(報道発表の情報)",
+      "contents": "ネット本店限定で5,000袋。あられ・おせんべい約4.73kg。送料無料。予約は12/28 21時から。",
       "channel": "先着",
       "startAt": "2026-12-28",
       "startTime": "21:00",
@@ -1566,14 +1634,24 @@
       "category": "food",
       "brand": "もち吉",
       "officialUrl": "https://www.mochikichi.co.jp/",
-      "verifiedAt": null
+      "verifiedAt": null,
+      "details": {
+        "items": "あられ・おせんべい約4.73kg。",
+        "howToBuy": "予約は12/28 21時から。",
+        "conditions": "ネット本店限定で5,000袋。",
+        "receive": "送料無料。"
+      },
+      "limitTotal": 5000,
+      "method": "予約",
+      "place": "ネット",
+      "shipping": "送料無料"
     },
     {
       "id": "mochikichi-2027-3500",
       "companyId": "mochikichi",
       "name": "三千五百円福袋",
       "price": 3500,
-      "contents": "ネット本店と直営店で合計3万袋。店頭は2027年1/3から(一部店舗を除く)。ネットの送料は別。(報道発表の情報)",
+      "contents": "ネット本店と直営店で合計3万袋。店頭は2027年1/3から(一部店舗を除く)。ネットの送料は別。",
       "channel": "店頭",
       "startAt": null,
       "startTime": null,
@@ -1587,7 +1665,15 @@
       "category": "food",
       "brand": "もち吉",
       "officialUrl": "https://www.mochikichi.co.jp/",
-      "verifiedAt": null
+      "verifiedAt": null,
+      "details": {
+        "howToBuy": "店頭は2027年1/3から(一部店舗を除く)。",
+        "conditions": "ネット本店と直営店で合計3万袋。",
+        "receive": "ネットの送料は別。"
+      },
+      "limitTotal": 30000,
+      "place": "両方",
+      "shipping": "ネットの送料は別"
     },
     {
       "id": "chateraise-2027-sweets",
@@ -1608,7 +1694,14 @@
       "category": "food",
       "brand": "シャトレーゼ",
       "officialUrl": "https://www.chateraise.co.jp/ec/g/g2266265/",
-      "verifiedAt": "2026-12-11"
+      "verifiedAt": "2026-12-11",
+      "details": {
+        "howToBuy": "公式通販で予約。",
+        "conditions": "数量限定。",
+        "receive": "お届けは12/26〜1/20。"
+      },
+      "method": "予約",
+      "place": "ネット"
     },
     {
       "id": "chateraise-2027-ice",
@@ -1629,7 +1722,14 @@
       "category": "food",
       "brand": "シャトレーゼ",
       "officialUrl": "https://www.chateraise.co.jp/ec/g/g2266265/",
-      "verifiedAt": "2026-12-11"
+      "verifiedAt": "2026-12-11",
+      "details": {
+        "howToBuy": "公式通販で予約。",
+        "conditions": "数量限定。",
+        "receive": "お届けは12/26〜1/20。"
+      },
+      "method": "予約",
+      "place": "ネット"
     },
     {
       "id": "chateraise-2027-wine",
@@ -1650,7 +1750,14 @@
       "category": "food",
       "brand": "シャトレーゼ",
       "officialUrl": "https://www.chateraise.co.jp/ec/g/g2266265/",
-      "verifiedAt": "2026-12-11"
+      "verifiedAt": "2026-12-11",
+      "details": {
+        "howToBuy": "公式通販で予約。",
+        "conditions": "数量限定。",
+        "receive": "お届けは12/26〜1/20。"
+      },
+      "method": "予約",
+      "place": "ネット"
     },
     {
       "id": "kurazushi-2027-a",
@@ -1671,7 +1778,13 @@
       "category": "restaurant",
       "brand": "くら寿司",
       "officialUrl": "https://www.610kura.com/SHOP/198932/185774/list.html",
-      "verifiedAt": "2026-12-11"
+      "verifiedAt": "2026-12-11",
+      "details": {
+        "howToBuy": "公式通販で販売。",
+        "conditions": "数量限定。",
+        "receive": "2027年1/3から順次発送。"
+      },
+      "place": "ネット"
     },
     {
       "id": "kurazushi-2027-b",
@@ -1692,7 +1805,13 @@
       "category": "restaurant",
       "brand": "くら寿司",
       "officialUrl": "https://www.610kura.com/SHOP/198932/185774/list.html",
-      "verifiedAt": "2026-12-11"
+      "verifiedAt": "2026-12-11",
+      "details": {
+        "howToBuy": "公式通販で販売。",
+        "conditions": "数量限定。",
+        "receive": "2027年1/3から順次発送。"
+      },
+      "place": "ネット"
     },
     {
       "id": "kurazushi-2027-c",
@@ -1713,7 +1832,13 @@
       "category": "restaurant",
       "brand": "くら寿司",
       "officialUrl": "https://www.610kura.com/SHOP/198932/185774/list.html",
-      "verifiedAt": "2026-12-11"
+      "verifiedAt": "2026-12-11",
+      "details": {
+        "howToBuy": "公式通販で販売。",
+        "conditions": "数量限定。",
+        "receive": "2027年1/3から順次発送。"
+      },
+      "place": "ネット"
     },
     {
       "id": "skylark-2027-daikichi",
@@ -1734,7 +1859,12 @@
       "category": "restaurant",
       "brand": "すかいらーく(ガスト)",
       "officialUrl": "https://online-shop.skylark.co.jp/default/sk/sk24fukubukuro",
-      "verifiedAt": "2026-12-11"
+      "verifiedAt": "2026-12-11",
+      "details": {
+        "prices": "複数のセットがあるので、価格は公式ページで確認してください。",
+        "howToBuy": "通販で販売。"
+      },
+      "place": "ネット"
     },
     {
       "id": "supersportsxebio-2027-adidas-m",
@@ -1755,7 +1885,15 @@
       "category": "sports",
       "brand": "スーパースポーツゼビオ",
       "officialUrl": "https://www.supersports.com/ja-jp/xebio/products/A-10937416701/",
-      "verifiedAt": "2026-12-11"
+      "verifiedAt": "2026-12-11",
+      "details": {
+        "items": "7点。",
+        "howToBuy": "オンラインストア限定の予約販売。",
+        "conditions": "なくなり次第終了。",
+        "receive": "2027年1/1以降のお届け(12月下旬から順次発送)。"
+      },
+      "method": "予約",
+      "place": "ネット"
     },
     {
       "id": "supersportsxebio-2027-adidas-w",
@@ -1776,7 +1914,15 @@
       "category": "sports",
       "brand": "スーパースポーツゼビオ",
       "officialUrl": "https://www.supersports.com/ja-jp/xebio/products/A-10937416801/",
-      "verifiedAt": "2026-12-11"
+      "verifiedAt": "2026-12-11",
+      "details": {
+        "items": "7点。",
+        "howToBuy": "オンラインストア限定の予約販売。",
+        "conditions": "なくなり次第終了。",
+        "receive": "2027年1/1以降のお届け(12月下旬から順次発送)。"
+      },
+      "method": "予約",
+      "place": "ネット"
     },
     {
       "id": "supersportsxebio-2027-athleta-m",
@@ -1797,7 +1943,15 @@
       "category": "sports",
       "brand": "スーパースポーツゼビオ",
       "officialUrl": "https://www.supersports.com/ja-jp/xebio/products/A-10934392701/",
-      "verifiedAt": "2026-12-11"
+      "verifiedAt": "2026-12-11",
+      "details": {
+        "items": "6点。",
+        "howToBuy": "オンラインストア限定の予約販売。",
+        "conditions": "なくなり次第終了。",
+        "receive": "12/24以降のお届け。"
+      },
+      "method": "予約",
+      "place": "ネット"
     },
     {
       "id": "murasaki-2027-ripcurl-m",
@@ -1818,7 +1972,12 @@
       "category": "sports",
       "brand": "ムラサキスポーツ",
       "officialUrl": "https://shop.murasaki.jp/detail/407/news/2043286/",
-      "verifiedAt": "2026-12-11"
+      "verifiedAt": "2026-12-11",
+      "details": {
+        "howToBuy": "オンラインは12/10から販売。店舗は2027年1/1から順次。",
+        "conditions": "数量限定、なくなり次第終了。"
+      },
+      "place": "両方"
     },
     {
       "id": "murasaki-2027-ripcurl-w",
@@ -1839,7 +1998,12 @@
       "category": "sports",
       "brand": "ムラサキスポーツ",
       "officialUrl": "https://shop.murasaki.jp/detail/407/news/2043286/",
-      "verifiedAt": "2026-12-11"
+      "verifiedAt": "2026-12-11",
+      "details": {
+        "howToBuy": "オンラインは12/10から販売。店舗は2027年1/1から順次。",
+        "conditions": "数量限定、なくなり次第終了。"
+      },
+      "place": "両方"
     },
     {
       "id": "donki-2027-5hanayome",
@@ -1860,7 +2024,13 @@
       "category": "hobby",
       "brand": "ドン・キホーテ",
       "officialUrl": "https://www.donki.com/products/5hanayome23/",
-      "verifiedAt": "2026-12-11"
+      "verifiedAt": "2026-12-11",
+      "details": {
+        "items": "全5種。",
+        "howToBuy": "対象店舗の店頭で販売。",
+        "conditions": "各種1人1個。なくなり次第終了。"
+      },
+      "place": "店頭"
     },
     {
       "id": "donki-2027-azurlane",
@@ -1881,7 +2051,13 @@
       "category": "hobby",
       "brand": "ドン・キホーテ",
       "officialUrl": "https://www.donki.com/products/azurlane4/",
-      "verifiedAt": "2026-12-11"
+      "verifiedAt": "2026-12-11",
+      "details": {
+        "items": "全4種。",
+        "howToBuy": "対象店舗の店頭で販売。1/17まで。",
+        "conditions": "各種1人1個。"
+      },
+      "place": "店頭"
     },
     {
       "id": "donki-2027-nijisanji",
@@ -1902,7 +2078,12 @@
       "category": "hobby",
       "brand": "ドン・キホーテ",
       "officialUrl": "https://www.donki.com/products/nijisanji_gamers_joshi/",
-      "verifiedAt": "2026-12-11"
+      "verifiedAt": "2026-12-11",
+      "details": {
+        "howToBuy": "対象店舗の店頭で販売。",
+        "conditions": "各種1人1個。なくなり次第終了。"
+      },
+      "place": "店頭"
     },
     {
       "id": "loft-2027-tanukitsune",
@@ -1923,7 +2104,12 @@
       "category": "living",
       "brand": "ロフト",
       "officialUrl": "https://www.loft.co.jp/news/detail.php?news_id=728125",
-      "verifiedAt": null
+      "verifiedAt": null,
+      "details": {
+        "howToBuy": "全国の店舗で販売。",
+        "conditions": "取り置き・取り寄せ不可。"
+      },
+      "place": "店頭"
     },
     {
       "id": "michaelkors-2027-womens-a",
@@ -1989,7 +2175,12 @@
       "brand": "なか卯",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000001236.000097263.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "保温冷巾着袋、陶磁器碗、赤さじ・箸、京風旨味だし、3,500円分クーポン。",
+        "conditions": "全店合計12,000個。1人1点。予約不可。"
+      },
+      "limitTotal": 12000
     },
     {
       "id": "saboten-2027-otanoshimi",
@@ -2011,7 +2202,11 @@
       "brand": "とんかつ新宿さぼてん",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000222.000064061.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "とんかつソース、ゆずドレッシングに、引換券と20%OFFクーポン付き。",
+        "conditions": "数量限定。"
+      }
     },
     {
       "id": "saboten-2027-curry",
@@ -2033,7 +2228,11 @@
       "brand": "とんかつ新宿さぼてん",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000222.000064061.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "レトルトカレー3袋に、引換券と20%OFFクーポン付き。",
+        "conditions": "数量限定。"
+      }
     },
     {
       "id": "saboten-2027-premium",
@@ -2055,7 +2254,11 @@
       "brand": "とんかつ新宿さぼてん",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000222.000064061.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "ソース・ドレッシングとレトルト惣菜に、引換券と20%OFFクーポン付き。",
+        "conditions": "数量限定。"
+      }
     },
     {
       "id": "saboten-2027-katsumon",
@@ -2077,7 +2280,11 @@
       "brand": "とんかつ新宿さぼてん",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000222.000064061.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "キャラクターのマスコット、卓上カレンダー、エコバッグに、引換券と20%OFFクーポン付き。",
+        "conditions": "数量限定。"
+      }
     },
     {
       "id": "beardpapa-2027-fukubukuro",
@@ -2099,7 +2306,12 @@
       "brand": "ビアードパパ",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000447.000007024.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "シュークリーム5個、2,500円分の割引券、トートバッグ。",
+        "howToBuy": "販売は1/1〜1/5。",
+        "conditions": "なくなり次第終了。"
+      }
     },
     {
       "id": "eggsnthings-2027-online",
@@ -2121,7 +2333,12 @@
       "brand": "Eggs 'n Things",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000336.000012385.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "トートバッグ、ステンレスボトル、お菓子、ドリップコーヒー、ミールチケット。",
+        "receive": "送料1,210円が別途。1/1以降に順次配送。"
+      },
+      "shipping": "送料1,210円が別途"
     },
     {
       "id": "eggsnthings-2027-store",
@@ -2143,7 +2360,11 @@
       "brand": "Eggs 'n Things",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000336.000012385.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "トートバッグ、ステンレスボトル、お菓子、ドリップコーヒー、ミールチケット。",
+        "conditions": "数量限定。"
+      }
     },
     {
       "id": "royalhostdeli-2027-youshoku",
@@ -2165,7 +2386,14 @@
       "brand": "ロイヤルホスト デリ",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000608.000071323.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "冷凍のドリア・グラタンなど5種10食と500円OFFクーポン。",
+        "conditions": "2,000セット限定。",
+        "receive": "送料無料。"
+      },
+      "limitTotal": 2000,
+      "shipping": "送料無料"
     },
     {
       "id": "royalhostdeli-2027-variety",
@@ -2187,7 +2415,14 @@
       "brand": "ロイヤルホスト デリ",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000608.000071323.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "冷凍の洋食10種10食と500円OFFクーポン。",
+        "conditions": "1,500セット限定。",
+        "receive": "送料無料。"
+      },
+      "limitTotal": 1500,
+      "shipping": "送料無料"
     },
     {
       "id": "kazokutei-2027-fukubukuro",
@@ -2209,7 +2444,14 @@
       "brand": "家族亭",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000001100.000122416.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "3,500円分の値引き券、トートバッグ、そば乾麺、七味、だし醤油。",
+        "howToBuy": "ネット注文し。",
+        "receive": "1/1〜1/11に店舗で受け取り。"
+      },
+      "receiveEndAt": "2027-01-11",
+      "place": "ネット"
     },
     {
       "id": "nittoh-2027-5000",
@@ -2231,7 +2473,13 @@
       "brand": "日東紅茶",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000305.000038764.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "18種類の詰め合わせ。",
+        "conditions": "一般予約は予定数に達し次第終了。",
+        "receive": "12/21以降順次発送。"
+      },
+      "method": "予約"
     },
     {
       "id": "nittoh-2027-10000",
@@ -2253,7 +2501,13 @@
       "brand": "日東紅茶",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000305.000038764.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "27種類40品の詰め合わせ。",
+        "conditions": "一般予約は予定数に達し次第終了。",
+        "receive": "12/21以降順次発送。"
+      },
+      "method": "予約"
     },
     {
       "id": "nittoh-2027-15000",
@@ -2275,7 +2529,13 @@
       "brand": "日東紅茶",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000305.000038764.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "リーフティー中心の29種類とティーポット。",
+        "conditions": "一般予約は予定数に達し次第終了。",
+        "receive": "12/21以降順次発送。"
+      },
+      "method": "予約"
     },
     {
       "id": "ebara-2027-fukubukuro",
@@ -2297,7 +2557,12 @@
       "brand": "エバラ食品",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000171.000019957.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "焼肉のたれ、鍋つゆ、ジャーキーなど8品。",
+        "howToBuy": "公式の楽天市場店・Yahoo!店で数量限定。"
+      },
+      "place": "ネット"
     },
     {
       "id": "tokubei-2027-fukubukuro",
@@ -2319,7 +2584,13 @@
       "brand": "にぎりの徳兵衛・海鮮アトム",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000809.000043111.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "ミツカン鍋セット、寿司醤油、お茶缶、5,800円分クーポン。",
+        "howToBuy": "12/1から予約受付。",
+        "receive": "店頭受け渡し(一部店舗は1/1から)。"
+      },
+      "method": "予約"
     },
     {
       "id": "kimuraya-2027-online",
@@ -2341,7 +2612,12 @@
       "brand": "木村屋總本店",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000398.000110949.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "あんぱん・菓子パン・食パン9種、トートバッグ、10%OFFクーポン。",
+        "receive": "送料込み、1/6〜1/11お届け。"
+      },
+      "shipping": "送料込み"
     },
     {
       "id": "picard-2027-online",
@@ -2363,7 +2639,11 @@
       "brand": "Picard(ピカール)",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000006253.000007505.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "冷凍食品6品、保冷バッグ、300円クーポン。",
+        "receive": "12/26から順次発送。"
+      }
     },
     {
       "id": "picard-2027-store",
@@ -2385,7 +2665,15 @@
       "brand": "Picard(ピカール)",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000006253.000007505.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "冷凍食品6品、保冷バッグ、300円クーポン。",
+        "howToBuy": "直営店で予約し。",
+        "receive": "12/26〜1/5に受け取り。"
+      },
+      "receiveEndAt": "2027-01-05",
+      "method": "予約",
+      "place": "店頭"
     },
     {
       "id": "soupstocktokyo-2027-3rd",
@@ -2407,7 +2695,14 @@
       "brand": "Soup Stock Tokyo",
       "officialUrl": "https://ec.soup-stock-tokyo.com/blogs/news/2027lb",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "12パック入りの福箱。",
+        "howToBuy": "全3回販売の第三回(第一回12/3、第二回12/10)。",
+        "conditions": "売り切れ次第終了。",
+        "receive": "送料込み。"
+      },
+      "shipping": "送料込み"
     },
     {
       "id": "antique-2027-a",
@@ -2429,7 +2724,14 @@
       "brand": "ハートブレッドアンティーク",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000001288.000035909.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "マジカルチョコリングとチーズフランス、1,800円分クーポン付きカレンダー。",
+        "howToBuy": "WEB予約し。",
+        "receive": "12/26以降に店舗で受け取り。"
+      },
+      "method": "予約",
+      "place": "ネット"
     },
     {
       "id": "harney-2027-classic",
@@ -2451,7 +2753,12 @@
       "brand": "HARNEY & SONS",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000013.000187794.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "紅茶3缶入り。",
+        "howToBuy": "公式オンラインストアと直営店で数量限定。"
+      },
+      "place": "両方"
     },
     {
       "id": "harney-2027-special",
@@ -2473,7 +2780,12 @@
       "brand": "HARNEY & SONS",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000013.000187794.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "紅茶5缶入り。",
+        "howToBuy": "公式オンラインストアと直営店で数量限定。"
+      },
+      "place": "両方"
     },
     {
       "id": "harney-2027-premium",
@@ -2495,7 +2807,12 @@
       "brand": "HARNEY & SONS",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000013.000187794.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "紅茶9缶入り。",
+        "howToBuy": "公式オンラインストアと直営店で数量限定。"
+      },
+      "place": "両方"
     },
     {
       "id": "harney-2027-luxe",
@@ -2517,7 +2834,12 @@
       "brand": "HARNEY & SONS",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000013.000187794.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "紅茶11缶入り。",
+        "howToBuy": "公式オンラインストアと直営店で数量限定。"
+      },
+      "place": "両方"
     },
     {
       "id": "peanutscafe-2027-online",
@@ -2539,7 +2861,11 @@
       "brand": "PEANUTS Cafe",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000002375.000024488.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "限定トートバッグ、ポーチ、グラス、ドリンクチケットなど9点。",
+        "receive": "12/21から順次発送。"
+      }
     },
     {
       "id": "peanutscafe-2027-store",
@@ -2561,7 +2887,12 @@
       "brand": "PEANUTS Cafe",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000002375.000024488.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "限定トートバッグ、ポーチ、グラス、ドリンクチケットなど9点。",
+        "howToBuy": "神戸・原宿・大阪は1/1、南町田・名古屋は1/2発売。"
+      },
+      "place": "店頭"
     },
     {
       "id": "azusacoffee-2027-fukubukuro",
@@ -2583,7 +2914,12 @@
       "brand": "上高地あずさ珈琲",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000191.000177867.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "珈琲チケット12枚、トートバッグ、ボトル、珈琲豆、りんごなど8点。",
+        "conditions": "全店1,500セット。予約なし。"
+      },
+      "limitTotal": 1500
     },
     {
       "id": "taiwanten-2027-kofuku",
@@ -2605,7 +2941,12 @@
       "brand": "台湾甜商店",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000144.000036360.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "500円チケット5枚、白桃烏龍茶、パイナップルケーキ2個。",
+        "howToBuy": "店頭予約あり、販売は12/26〜1/4。"
+      },
+      "place": "店頭"
     },
     {
       "id": "dipperdan-2027-a",
@@ -2627,7 +2968,12 @@
       "brand": "ディッパーダン",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000037.000086361.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "クレープ引換券5枚。",
+        "howToBuy": "一部店舗で12/21以降順次販売。"
+      },
+      "place": "店頭"
     },
     {
       "id": "dipperdan-2027-b",
@@ -2649,7 +2995,12 @@
       "brand": "ディッパーダン",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000037.000086361.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "クレープ引換券10枚とカレンダー。",
+        "howToBuy": "一部店舗で12/21以降順次販売。"
+      },
+      "place": "店頭"
     },
     {
       "id": "dipperdan-2027-c",
@@ -2671,7 +3022,12 @@
       "brand": "ディッパーダン",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000037.000086361.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "クレープ引換券15枚、カレンダー、エコバッグ。",
+        "howToBuy": "一部店舗で12/21以降順次販売。"
+      },
+      "place": "店頭"
     },
     {
       "id": "tiger-2027-teiban",
@@ -2693,7 +3049,10 @@
       "brand": "タイガー魔法瓶",
       "officialUrl": "https://www.tiger-corporation.com/ja/jpn/product/lucky-bag2027/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "土鍋圧力IH炊飯器、電気ケトル、オーブントースター、真空断熱ボトルのセット。"
+      }
     },
     {
       "id": "tiger-2027-ouchigohan",
@@ -2715,7 +3074,10 @@
       "brand": "タイガー魔法瓶",
       "officialUrl": "https://www.tiger-corporation.com/ja/jpn/product/lucky-bag2027/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "圧力IH炊飯器、電気ケトル、ホットプレート、真空断熱ボトルのセット。"
+      }
     },
     {
       "id": "tiger-2027-mybottle",
@@ -2737,7 +3099,10 @@
       "brand": "タイガー魔法瓶",
       "officialUrl": "https://www.tiger-corporation.com/ja/jpn/product/lucky-bag2027/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "真空断熱ボトル・炭酸ボトルの詰め合わせ。"
+      }
     },
     {
       "id": "elecom-2027-mnl-recor",
@@ -2759,7 +3124,12 @@
       "brand": "エレコム",
       "officialUrl": "https://shop.elecom.co.jp/category/HAPPYBOX/4549550482080.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "howToBuy": "数量限定の予約商品。",
+        "receive": "2026年12月末から順次お届け。"
+      },
+      "method": "予約"
     },
     {
       "id": "elecom-2027-mnl-ballistic",
@@ -2781,7 +3151,12 @@
       "brand": "エレコム",
       "officialUrl": "https://shop.elecom.co.jp/category/HAPPYBOX/4549550482097.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "howToBuy": "数量限定の予約商品。",
+        "receive": "2026年12月末から順次お届け。"
+      },
+      "method": "予約"
     },
     {
       "id": "elecom-2027-nestout",
@@ -2803,7 +3178,12 @@
       "brand": "エレコム",
       "officialUrl": "https://shop.elecom.co.jp/category/HAPPYBOX/4549550482103.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "howToBuy": "数量限定の予約商品。",
+        "receive": "2026年12月末から順次お届け。"
+      },
+      "method": "予約"
     },
     {
       "id": "shokz-2027-fukubukuro",
@@ -2825,7 +3205,11 @@
       "brand": "Shokz",
       "officialUrl": "https://jp.shokz.com/pages/2027fukubukuro-pre",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "OpenDots ONE 1台に、対象モデルからランダムでもう1台が入るイヤホン2台セット。",
+        "conditions": "数量限定。"
+      }
     },
     {
       "id": "bruno-2027-oval",
@@ -2847,7 +3231,10 @@
       "brand": "BRUNO",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000224.000090148.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "オーバルホットプレートにスチーマー(グレージュ)またはグリルプレート(ブラック)などを組み合わせたセット。"
+      }
     },
     {
       "id": "bruno-2027-compact",
@@ -2869,7 +3256,10 @@
       "brand": "BRUNO",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000224.000090148.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "コンパクトホットプレート、セラミックコート鍋、グリルプレート、スパイスミルのセット。"
+      }
     },
     {
       "id": "bruno-2027-cooker",
@@ -2891,7 +3281,10 @@
       "brand": "BRUNO",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000224.000090148.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "圧力クッカー、レンジ調理器、箸セット。"
+      }
     },
     {
       "id": "bruno-2027-autocook06",
@@ -2913,7 +3306,10 @@
       "brand": "BRUNO",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000224.000090148.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "自動調理ポット0.6Lとスープジャーのセット。"
+      }
     },
     {
       "id": "hario-2027-cooking",
@@ -2935,7 +3331,10 @@
       "brand": "HARIO",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000083.000068597.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "耐熱ガラス製品などの調理向けセット。中身公開型。"
+      }
     },
     {
       "id": "hario-2027-coffee",
@@ -2957,7 +3356,10 @@
       "brand": "HARIO",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000083.000068597.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "コーヒー器具のセット。中身公開型。"
+      }
     },
     {
       "id": "hario-2027-cat",
@@ -2979,7 +3381,10 @@
       "brand": "HARIO",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000083.000068597.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "猫向け用品のセット。中身公開型。"
+      }
     },
     {
       "id": "hario-2027-dog",
@@ -3001,7 +3406,10 @@
       "brand": "HARIO",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000083.000068597.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "犬向け用品のセット。中身公開型。"
+      }
     },
     {
       "id": "maruzenjunkudo-2027-ballpen-1man",
@@ -3023,7 +3431,10 @@
       "brand": "丸善ジュンク堂書店",
       "officialUrl": "https://www.maruzenjunkudo.co.jp/pages/st-fukubukuro2027",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "パーカーのボールペン、手作りノート、ブックカバー、レトルト食品など。"
+      }
     },
     {
       "id": "maruzenjunkudo-2027-fountain-3man",
@@ -3045,7 +3456,10 @@
       "brand": "丸善ジュンク堂書店",
       "officialUrl": "https://www.maruzenjunkudo.co.jp/pages/st-fukubukuro2027",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "パーカーの万年筆、手作りノート、読書グッズ、レトルト食品など5点。"
+      }
     },
     {
       "id": "maruzenjunkudo-2027-fountain-10man",
@@ -3089,7 +3503,10 @@
       "brand": "ユザワヤ",
       "officialUrl": "https://www.yuzawaya.co.jp/landingpage/fukubukuro/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "毛糸の福袋。"
+      }
     },
     {
       "id": "yuzawaya-2027-kiji",
@@ -3111,7 +3528,10 @@
       "brand": "ユザワヤ",
       "officialUrl": "https://www.yuzawaya.co.jp/landingpage/fukubukuro/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "生地の詰め合わせ。"
+      }
     },
     {
       "id": "yuzawaya-2027-beads",
@@ -3133,7 +3553,10 @@
       "brand": "ユザワヤ",
       "officialUrl": "https://www.yuzawaya.co.jp/landingpage/fukubukuro/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "ビーズの詰め合わせ。"
+      }
     },
     {
       "id": "tachikichi-2027-original",
@@ -3155,7 +3578,11 @@
       "brand": "たち吉",
       "officialUrl": "https://tachikichi.jp/c/i000000/i010000",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "和食器の詰め合わせ全4コース。",
+        "receive": "元日明けの1/2着は12/27までの注文が対象。"
+      }
     },
     {
       "id": "tachikichi-2027-kutani-2man",
@@ -3177,7 +3604,11 @@
       "brand": "たち吉",
       "officialUrl": "https://tachikichi.jp/c/i000000/i010000",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "九谷焼の器の福箱。",
+        "receive": "1/2着は12/20までの注文が対象。"
+      }
     },
     {
       "id": "cayhane-2027-kahiko-ladies",
@@ -3199,7 +3630,11 @@
       "brand": "チャイハネ",
       "officialUrl": "https://www.cayhane.jp/shop/e/eca201929/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "Kahikoブランドのレディース福袋。",
+        "receive": "12月下旬発送予定。"
+      }
     },
     {
       "id": "cayhane-2027-iwakura",
@@ -3221,7 +3656,12 @@
       "brand": "チャイハネ",
       "officialUrl": "https://www.cayhane.jp/shop/e/eca201929/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "天然石の原石の福箱。",
+        "conditions": "10点限定。"
+      },
+      "limitTotal": 10
     },
     {
       "id": "joker-2027-dog-special",
@@ -3243,7 +3683,12 @@
       "brand": "ペットショップジョーカー",
       "officialUrl": "https://www.joker.co.jp/product/fukubukuro/index.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "犬用の福袋。",
+        "conditions": "予定数に達し次第終了。"
+      },
+      "method": "予約"
     },
     {
       "id": "joker-2027-cat-treat",
@@ -3265,7 +3710,12 @@
       "brand": "ペットショップジョーカー",
       "officialUrl": "https://www.joker.co.jp/product/fukubukuro/index.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "猫用おやつの詰め合わせ。",
+        "conditions": "予定数に達し次第終了。"
+      },
+      "method": "予約"
     },
     {
       "id": "hobbycolle-2027-military35",
@@ -3287,7 +3737,11 @@
       "brand": "ホビコレ",
       "officialUrl": "https://www.hobby-shop.jp/index.php?dispatch=pages.view&page_id=85&sl=",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "プラモデルの詰め合わせ。",
+        "sizes": "ほかに車・飛行機などのジャンル別福袋あり。"
+      }
     },
     {
       "id": "ksc-2027-6man",
@@ -3309,7 +3763,13 @@
       "brand": "KSC",
       "officialUrl": "https://ksc-guns.co.jp/news/first-come-first-served-ksc-lucky-bag-2027-to-be-released/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "エアガン・モデルガン関連品とオンラインストア用クーポンのセット。",
+        "conditions": "会員限定。",
+        "receive": "1月上旬から順次発送。"
+      },
+      "requirement": "会員限定"
     },
     {
       "id": "ksc-2027-15man",
@@ -3331,7 +3791,13 @@
       "brand": "KSC",
       "officialUrl": "https://ksc-guns.co.jp/news/first-come-first-served-ksc-lucky-bag-2027-to-be-released/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "エアガン・モデルガン関連品とオンラインストア用クーポンのセット。",
+        "conditions": "会員限定。",
+        "receive": "1月上旬から順次発送。"
+      },
+      "requirement": "会員限定"
     },
     {
       "id": "akibahobby-2027-touhou-1man",
@@ -3353,7 +3819,11 @@
       "brand": "アキバホビー",
       "officialUrl": "https://shop.akbh.jp/blogs/news_pickup/2026-2027-luckybag",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "東方Projectグッズの福袋。タペストリーかラバーマットを必ず封入。",
+        "receive": "12/1以降の予約は1/11以降に出荷。"
+      }
     },
     {
       "id": "nailkoubou-2027-gel25",
@@ -3375,7 +3845,10 @@
       "brand": "ネイル工房",
       "officialUrl": "https://shop.nailkoubou.com/pages/2027happybag",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "ジェルネイル25本の福袋。内容はランダム。"
+      }
     },
     {
       "id": "nailkoubou-2027-gel12",
@@ -3397,7 +3870,10 @@
       "brand": "ネイル工房",
       "officialUrl": "https://shop.nailkoubou.com/pages/2027happybag",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "マグネットネイル中心のジェル12本。"
+      }
     },
     {
       "id": "peachjohn-2027-happybag",
@@ -3441,7 +3917,14 @@
       "brand": "TAKA-Q(タカキュー)",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000049.000167693.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "中綿アウター、カジュアルシャツ、インナーカットソー2点の計4点。",
+        "conditions": "公式オンラインショップ限定90個。なくなり次第終了。",
+        "sizes": "サイズM・L・XL。"
+      },
+      "limitTotal": 90,
+      "place": "ネット"
     },
     {
       "id": "nanouniverse-2027-happybag",
@@ -3463,7 +3946,11 @@
       "brand": "nano universe(ナノ・ユニバース)",
       "officialUrl": "https://store.nanouniverse.jp/blogs/news/nano-universe-2027-happy-bag",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "receive": "発送は2027年1月上旬頃の予定。",
+        "sizes": "中身の組み合わせが異なる2パターン。"
+      }
     },
     {
       "id": "ikka-2027-mens-a",
@@ -3485,7 +3972,11 @@
       "brand": "ikka(イッカ)",
       "officialUrl": "https://tokyodesignchannel.com/f/ikka-fukubukuro-2027-preorder",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "アウター、カーディガン、プルオーバーなど6点セット。",
+        "conditions": "在庫がなくなり次第終了。"
+      }
     },
     {
       "id": "ikka-2027-mens-b",
@@ -3507,7 +3998,11 @@
       "brand": "ikka(イッカ)",
       "officialUrl": "https://tokyodesignchannel.com/f/ikka-fukubukuro-2027-preorder",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "ステンカラーコートを含む5点セット。",
+        "conditions": "在庫がなくなり次第終了。"
+      }
     },
     {
       "id": "ikka-2027-mens-c",
@@ -3529,7 +4024,11 @@
       "brand": "ikka(イッカ)",
       "officialUrl": "https://tokyodesignchannel.com/f/ikka-fukubukuro-2027-preorder",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "チェスターコートを含む5点セット。",
+        "conditions": "在庫がなくなり次第終了。"
+      }
     },
     {
       "id": "majesticlegon-2027-marshmallow",
@@ -3551,7 +4050,14 @@
       "brand": "MAJESTIC LEGON(マジェスティックレゴン)",
       "officialUrl": "https://store.cityhill.co.jp/item/948874.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "アウター、ニットチュニック、ボトム、バッグ（35,750円相当）。",
+        "howToBuy": "予約商品。",
+        "conditions": "限定予約数に達し次第終了。",
+        "receive": "2026年12月下旬発送予定。"
+      },
+      "method": "予約"
     },
     {
       "id": "majesticlegon-2027-macaron",
@@ -3573,7 +4079,14 @@
       "brand": "MAJESTIC LEGON(マジェスティックレゴン)",
       "officialUrl": "https://store.cityhill.co.jp/item/948873.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "アウター、カーディガン、ワンピース、バッグ（35,750円相当）。",
+        "howToBuy": "予約商品。",
+        "conditions": "限定予約数に達し次第終了。",
+        "receive": "2026年12月下旬発送予定。"
+      },
+      "method": "予約"
     },
     {
       "id": "candystripper-2027-happybag",
@@ -3595,7 +4108,11 @@
       "brand": "Candy Stripper(キャンディストリッパー)",
       "officialUrl": "https://store.candystripper.jp/c/goods/1269971",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "中綿ジャケット、ニットトップス、シュシュ、ショルダーバッグの4点と新春宝くじ。",
+        "conditions": "数量限定。"
+      }
     },
     {
       "id": "chaihane-2027-accessory-ladies",
@@ -3617,7 +4134,12 @@
       "brand": "チャイハネ",
       "officialUrl": "https://www.cayhane.jp/shop/e/ecay12011/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "レディース向けアクセサリーの福袋。",
+        "conditions": "メンズは完売。",
+        "receive": "発送は12月下旬予定。"
+      }
     },
     {
       "id": "yamadaya-2027-mix",
@@ -3639,7 +4161,14 @@
       "brand": "YAMADAYA(ヤマダヤ)",
       "officialUrl": "https://www.ymdy.co.jp/2027_luckybag2/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "税抜2万円・3万円・5万円などの洋服福袋。",
+        "howToBuy": "予約は店頭のみ（会員登録が必要）。",
+        "receive": "商品は自宅へ配送され、着日は1/1〜1/7から指定。"
+      },
+      "method": "予約",
+      "place": "店頭"
     },
     {
       "id": "roxy-2027-happybag",
@@ -3661,7 +4190,13 @@
       "brand": "ROXY(ロキシー)",
       "officialUrl": "https://boardriders.co.jp/products/rz5359122",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "中身は届いてからのお楽しみ。",
+        "howToBuy": "オンラインストア・直営店限定。",
+        "receive": "発送は年内の予定。"
+      },
+      "place": "両方"
     },
     {
       "id": "kojitusanso-2027-marmot-wa",
@@ -3683,7 +4218,12 @@
       "brand": "好日山荘",
       "officialUrl": "https://mall.kojitusanso.co.jp/products/2027marmot_wa",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "ダウンジャケット、ハーフジップシャツ、小物（37,000円相当）。",
+        "conditions": "数量限定。",
+        "receive": "12月下旬より順次発送。"
+      }
     },
     {
       "id": "kojitusanso-2027-millet-mb",
@@ -3705,7 +4245,12 @@
       "brand": "好日山荘",
       "officialUrl": "https://mall.kojitusanso.co.jp/products/2027millet_mb",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "ジャケット、長袖シャツ、小物（60,000円相当）。",
+        "conditions": "数量限定。",
+        "receive": "12月下旬より順次発送。"
+      }
     },
     {
       "id": "megasports-2027-gregory",
@@ -3727,7 +4272,14 @@
       "brand": "メガスポーツ",
       "officialUrl": "https://store.megasports.jp/feature/fukubukuro/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "howToBuy": "オンラインショップ限定の先行予約。",
+        "conditions": "在庫がなくなり次第終了。",
+        "receive": "お届けは原則2027年1/1以降。"
+      },
+      "method": "予約",
+      "place": "ネット"
     },
     {
       "id": "megasports-2027-underarmour",
@@ -3749,7 +4301,14 @@
       "brand": "メガスポーツ",
       "officialUrl": "https://store.megasports.jp/feature/fukubukuro/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "howToBuy": "オンラインショップ限定の先行予約。",
+        "conditions": "在庫がなくなり次第終了。",
+        "receive": "お届けは原則2027年1/1以降。"
+      },
+      "method": "予約",
+      "place": "ネット"
     },
     {
       "id": "megasports-2027-puma-mens",
@@ -3771,7 +4330,14 @@
       "brand": "メガスポーツ",
       "officialUrl": "https://store.megasports.jp/feature/fukubukuro/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "howToBuy": "オンラインショップ限定の先行予約。",
+        "conditions": "在庫がなくなり次第終了。",
+        "receive": "お届けは原則2027年1/1以降。"
+      },
+      "method": "予約",
+      "place": "ネット"
     },
     {
       "id": "megasports-2027-puma-junior",
@@ -3793,7 +4359,14 @@
       "brand": "メガスポーツ",
       "officialUrl": "https://store.megasports.jp/feature/fukubukuro/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "howToBuy": "オンラインショップ限定の先行予約。",
+        "conditions": "在庫がなくなり次第終了。",
+        "receive": "お届けは原則2027年1/1以降。"
+      },
+      "method": "予約",
+      "place": "ネット"
     },
     {
       "id": "megasports-2027-athleta-mens",
@@ -3815,7 +4388,14 @@
       "brand": "メガスポーツ",
       "officialUrl": "https://store.megasports.jp/feature/fukubukuro/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "howToBuy": "オンラインショップ限定の先行予約。",
+        "conditions": "在庫がなくなり次第終了。",
+        "receive": "お届けは原則2027年1/1以降。"
+      },
+      "method": "予約",
+      "place": "ネット"
     },
     {
       "id": "dadway-2027-omni-metro",
@@ -3837,7 +4417,10 @@
       "brand": "DADWAY(ダッドウェイ)",
       "officialUrl": "https://www.dadway-onlineshop.com/shop/g/gSTEG2701/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "エルゴベビーの抱っこひもOMNI Classicとmetro3のセット。"
+      }
     },
     {
       "id": "dadway-2027-omni-bouncer",
@@ -3859,7 +4442,10 @@
       "brand": "DADWAY(ダッドウェイ)",
       "officialUrl": "https://www.dadway-onlineshop.com/shop/g/gSTEG2702/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "抱っこひもとバウンサーのセット。"
+      }
     },
     {
       "id": "dadway-2027-towel",
@@ -3881,7 +4467,10 @@
       "brand": "DADWAY(ダッドウェイ)",
       "officialUrl": "https://www.dadway-onlineshop.com/shop/g/gSTAD2612019/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "タオルセットとぬいぐるみのセット。"
+      }
     },
     {
       "id": "dadway-2027-sleeper",
@@ -3903,7 +4492,10 @@
       "brand": "DADWAY(ダッドウェイ)",
       "officialUrl": "https://www.dadway-onlineshop.com/shop/g/gSTAD2612014/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "エイデンアンドアネイの足つきスリーパーとブランケット。"
+      }
     },
     {
       "id": "dadway-2027-swaddle",
@@ -3925,7 +4517,10 @@
       "brand": "DADWAY(ダッドウェイ)",
       "officialUrl": "https://www.dadway-onlineshop.com/shop/g/gSTAD2612017/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "おくるみとラトルソックスのセット。"
+      }
     },
     {
       "id": "hotelnewgrand-2027-online",
@@ -3947,7 +4542,14 @@
       "brand": "ホテルニューグランド",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000002691.000030117.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "モカルーロ柄ブランケット、レトルト、焼菓子、レストラン優待券など全13品。",
+        "conditions": "限定300個。",
+        "receive": "送料別。1/1〜3にお届け。"
+      },
+      "limitTotal": 300,
+      "shipping": "送料別"
     },
     {
       "id": "hotelnewgrand-2027-frozen",
@@ -3969,7 +4571,14 @@
       "brand": "ホテルニューグランド",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000002691.000030117.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "ドリアやハンバーグなどの冷凍食品と保冷バッグの全9品。",
+        "conditions": "限定100個。",
+        "receive": "送料込。1/1にお届け。"
+      },
+      "limitTotal": 100,
+      "shipping": "送料込"
     },
     {
       "id": "hotelnewgrand-2027-honten",
@@ -3991,7 +4600,12 @@
       "brand": "ホテルニューグランド",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000002691.000030117.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "ブランケット、タンブラー、コーヒーチケット、レストラン優待券など全5品。",
+        "conditions": "限定100個。"
+      },
+      "limitTotal": 100
     },
     {
       "id": "hotelnewgrand-2027-takashimaya",
@@ -4013,7 +4627,12 @@
       "brand": "ホテルニューグランド",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000002691.000030117.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "ブランケット、保冷バッグ、冷凍食品、ソフトクリームチケットなど全6品。",
+        "conditions": "限定100個。"
+      },
+      "limitTotal": 100
     },
     {
       "id": "portopia-2027-suite",
@@ -4035,7 +4654,14 @@
       "brand": "神戸ポートピアホテル",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000432.000040183.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "スイートルーム1泊2名・朝食付の宿泊券。",
+        "conditions": "限定20枚。",
+        "receive": "送料900円別。"
+      },
+      "limitTotal": 20,
+      "shipping": "送料900円別"
     },
     {
       "id": "portopia-2027-lunch",
@@ -4057,7 +4683,14 @@
       "brand": "神戸ポートピアホテル",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000432.000040183.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "対象の3レストランから選べるペアのコースランチ券。",
+        "conditions": "限定45枚。",
+        "receive": "送料900円別。"
+      },
+      "limitTotal": 45,
+      "shipping": "送料900円別"
     },
     {
       "id": "portopia-2027-curry",
@@ -4079,7 +4712,12 @@
       "brand": "神戸ポートピアホテル",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000432.000040183.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "冷凍のカレー類3種とスープ3種。",
+        "receive": "1/9から順次発送、送料別。"
+      },
+      "shipping": "送料別"
     },
     {
       "id": "tokyostationhotel-2027-liberty",
@@ -4101,7 +4739,12 @@
       "brand": "東京ステーションホテル",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000002705.000030117.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "リバティ生地のクッション・トート・ポーチ、タオルなどのセット。",
+        "conditions": "限定10セット。"
+      },
+      "limitTotal": 10
     },
     {
       "id": "tokyostationhotel-2027-tea",
@@ -4123,7 +4766,10 @@
       "brand": "東京ステーションホテル",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000002705.000030117.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "ペアのカップ&ソーサー、ティーポット、フレーバーティー2缶。"
+      }
     },
     {
       "id": "tokyostationhotel-2027-coffee",
@@ -4145,7 +4791,10 @@
       "brand": "東京ステーションホテル",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000002705.000030117.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "カップ&ソーサー、ティーポット、コーヒー2種。"
+      }
     },
     {
       "id": "yokohamabaytokyu-2027-family",
@@ -4167,7 +4816,14 @@
       "brand": "横浜ベイホテル東急",
       "officialUrl": "https://www.tokyuhotels.co.jp/yokohamabay-h/feature/fukubukuro-2027/index.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "最大7名の1泊2食付と写真撮影。",
+        "howToBuy": "先着。",
+        "conditions": "限定1本。"
+      },
+      "limitTotal": 1,
+      "method": "先着"
     },
     {
       "id": "yokohamabaytokyu-2027-suite",
@@ -4189,7 +4845,12 @@
       "brand": "横浜ベイホテル東急",
       "officialUrl": "https://www.tokyuhotels.co.jp/yokohamabay-h/feature/fukubukuro-2027/index.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "スイートに最長24時間滞在、2名分の3食と特典付き。",
+        "conditions": "限定1本。"
+      },
+      "limitTotal": 1
     },
     {
       "id": "yokohamabaytokyu-2027-dinner",
@@ -4211,7 +4872,12 @@
       "brand": "横浜ベイホテル東急",
       "officialUrl": "https://www.tokyuhotels.co.jp/yokohamabay-h/feature/fukubukuro-2027/index.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "館内3レストランのディナーを各1回利用できるペア券。",
+        "conditions": "限定3本。"
+      },
+      "limitTotal": 3
     },
     {
       "id": "yokohamabaytokyu-2027-lunch",
@@ -4233,7 +4899,12 @@
       "brand": "横浜ベイホテル東急",
       "officialUrl": "https://www.tokyuhotels.co.jp/yokohamabay-h/feature/fukubukuro-2027/index.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "館内レストランの平日ランチのペア利用券。",
+        "conditions": "限定5本。"
+      },
+      "limitTotal": 5
     },
     {
       "id": "fda-2027-a",
@@ -4255,7 +4926,13 @@
       "brand": "フジドリームエアラインズ(FDA)",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000980.000046341.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "オリジナル・新商品を含むFDAグッズの詰め合わせ。",
+        "conditions": "限定150セット。",
+        "receive": "2027年1月上旬頃発送。"
+      },
+      "limitTotal": 150
     },
     {
       "id": "fda-2027-b",
@@ -4277,7 +4954,12 @@
       "brand": "フジドリームエアラインズ(FDA)",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000980.000046341.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "福袋限定パーカー、マグカップ、ステッカーなど。",
+        "howToBuy": "受注販売。",
+        "receive": "12/9 12時以降の注文は1月中旬以降発送。"
+      }
     },
     {
       "id": "fda-2027-c50000",
@@ -4299,7 +4981,12 @@
       "brand": "フジドリームエアラインズ(FDA)",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000980.000046341.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "脱出スライドを再利用したバッグなど。",
+        "conditions": "限定2セット。"
+      },
+      "limitTotal": 2
     },
     {
       "id": "fda-2027-c20000",
@@ -4321,7 +5008,12 @@
       "brand": "フジドリームエアラインズ(FDA)",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000980.000046341.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "脱出スライドを再利用したポーチなど。",
+        "conditions": "限定2セット。"
+      },
+      "limitTotal": 2
     },
     {
       "id": "noseden-2027-taiken",
@@ -4343,7 +5035,13 @@
       "brand": "能勢電鉄",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000002635.000005179.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "運転・車掌体験などから希望を組む車庫での90分体験。",
+        "conditions": "6組限定。",
+        "receive": "体験は2027年1/23・25・26。"
+      },
+      "limitTotal": 6
     },
     {
       "id": "shikokuaquarium-2027-online",
@@ -4365,7 +5063,16 @@
       "brand": "四国水族館",
       "officialUrl": "https://shikoku-aquarium.jp/news/archive/2007/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "ニホンカワウソ特大ぬいぐるみなど全16点。",
+        "howToBuy": "先着。",
+        "conditions": "110個。",
+        "receive": "送料2,570円、1/4以降発送。"
+      },
+      "limitTotal": 110,
+      "method": "先着",
+      "shipping": "送料2,570円"
     },
     {
       "id": "shikokuaquarium-2027-store",
@@ -4387,7 +5094,14 @@
       "brand": "四国水族館",
       "officialUrl": "https://shikoku-aquarium.jp/news/archive/2007/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "ニホンカワウソ特大ぬいぐるみなど全16点。",
+        "howToBuy": "先着。",
+        "conditions": "20個。"
+      },
+      "limitTotal": 20,
+      "method": "先着"
     },
     {
       "id": "shiori-2027-lottery",
@@ -4409,7 +5123,14 @@
       "brand": "湯風景しおり",
       "officialUrl": "http://yufukeishiorinews.blogspot.com/2026/12/2027125.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "入浴回数券(11回分)、1回券4枚、フェイスタオル。",
+        "howToBuy": "申込みは館内受付。",
+        "conditions": "450個。"
+      },
+      "limitTotal": 450,
+      "place": "店頭"
     },
     {
       "id": "hankyu-2027-umeda",
@@ -4431,7 +5152,12 @@
       "brand": "阪急百貨店",
       "officialUrl": "https://www.hankyu-dept.co.jp/honten/shopnews/detail/12719432_2067.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "食品・美容・リビングなどの福袋。",
+        "howToBuy": "1/3・4に店頭販売、一部ブランドは店頭で予約受付中。"
+      },
+      "place": "店頭"
     },
     {
       "id": "hankyu-2027-umeda-food",
@@ -4453,7 +5179,12 @@
       "brand": "阪急百貨店",
       "officialUrl": "https://www.hankyu-dept.co.jp/honten/shopnews/detail/12721017_2067.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "洋菓子や紅茶などの食品ブランド福袋。",
+        "howToBuy": "1/3のみ。",
+        "conditions": "午後1時までは事前抽選の入場整理券が必要。"
+      }
     },
     {
       "id": "hanshin-2027-pottery",
@@ -4475,7 +5206,12 @@
       "brand": "阪神百貨店",
       "officialUrl": "https://www.hanshin-dept.jp/hshonten/shopnews/detail/12718774_3429.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "親子の陶芸・絵付け体験と資料館見学。",
+        "howToBuy": "1/10開催、LINEで受付し店頭で入金。"
+      },
+      "place": "店頭"
     },
     {
       "id": "itoyokado-2027-senbikiya",
@@ -4497,7 +5233,12 @@
       "brand": "イトーヨーカドー",
       "officialUrl": "https://iyec.itoyokado.co.jp/shop/g/g4562247244433/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "フルーツサンド、羊羹、ジュレの詰め合わせ。",
+        "receive": "12/24以降発送、送料別。"
+      },
+      "shipping": "送料別"
     },
     {
       "id": "itoyokado-2027-lindt",
@@ -4541,7 +5282,10 @@
       "brand": "イトーヨーカドー",
       "officialUrl": "https://iyec.itoyokado.co.jp/shop/r/rW5/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "電気ケトルとフライパンのセット。"
+      }
     },
     {
       "id": "dinos-2027-unagi",
@@ -4563,7 +5307,10 @@
       "brand": "ディノス",
       "officialUrl": "https://www.dinos.co.jp/fukubukuro_s/gourmet/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "特大うなぎ蒲焼3尾とまぶし丼4食分。"
+      }
     },
     {
       "id": "dinos-2027-yoshinoya",
@@ -4585,7 +5332,12 @@
       "brand": "ディノス",
       "officialUrl": "https://www.dinos.co.jp/fukubukuro_s/gourmet/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "冷凍牛丼の具12袋とオリジナル丼。",
+        "conditions": "限定100個。"
+      },
+      "limitTotal": 100
     },
     {
       "id": "letao-2027-a",
@@ -4607,7 +5359,11 @@
       "brand": "ルタオ",
       "officialUrl": "https://www.letao.jp/category/HAPPYBAG/J1055.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "チーズケーキなど洋菓子中心の詰め合わせ。",
+        "receive": "最短お届けは2026年12/26。"
+      }
     },
     {
       "id": "letao-2027-b",
@@ -4629,7 +5385,11 @@
       "brand": "ルタオ",
       "officialUrl": "https://www.letao.jp/category/HAPPYBAG/J1056.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "チーズケーキなど洋菓子中心の詰め合わせ。",
+        "receive": "最短お届けは2026年12/26。"
+      }
     },
     {
       "id": "letao-2027-c",
@@ -4651,7 +5411,11 @@
       "brand": "ルタオ",
       "officialUrl": "https://www.letao.jp/category/HAPPYBAG/J1057.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "チーズケーキなど洋菓子中心の詰め合わせ。",
+        "receive": "最短お届けは2026年12/26。"
+      }
     },
     {
       "id": "letao-2027-d",
@@ -4673,7 +5437,11 @@
       "brand": "ルタオ",
       "officialUrl": "https://www.letao.jp/category/HAPPYBAG/J1058.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "チーズケーキなど洋菓子中心の詰め合わせ。",
+        "receive": "最短お届けは2026年12/26。"
+      }
     },
     {
       "id": "itoken-2027-shichifuku",
@@ -4695,7 +5463,11 @@
       "brand": "伊藤軒",
       "officialUrl": "https://kyoto-itoken.shop-pro.jp/?pid=194276844",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "お菓子18種20個。",
+        "receive": "1/8以降順次発送。"
+      }
     },
     {
       "id": "itoken-2027-takarabune",
@@ -4717,7 +5489,11 @@
       "brand": "伊藤軒",
       "officialUrl": "https://kyoto-itoken.shop-pro.jp/?mode=grp&gid=2766377",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "お菓子26種28個とクーポン1枚。",
+        "receive": "1/8以降順次発送。"
+      }
     },
     {
       "id": "itoken-2027-takarazukushi",
@@ -4739,7 +5515,11 @@
       "brand": "伊藤軒",
       "officialUrl": "https://kyoto-itoken.shop-pro.jp/?mode=grp&gid=2766377",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "お菓子30種32個とクーポン3枚。",
+        "receive": "1/8以降順次発送。"
+      }
     },
     {
       "id": "ajinoren-2027-fukubako",
@@ -4761,7 +5541,13 @@
       "brand": "新潟味のれん本舗",
       "officialUrl": "https://www.ajinoren.co.jp/shop/g/g8484/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "せんべい・おかきなど10種の詰め合わせ（送料無料）。",
+        "conditions": "数量限定。",
+        "receive": "発送は2027年1/15まで。"
+      },
+      "shipping": "送料無料"
     },
     {
       "id": "shinsendo-2027-hellokitty",
@@ -4783,7 +5569,11 @@
       "brand": "長崎心泉堂",
       "officialUrl": "https://www.kasutera1ban.com/c/newyear/huku-sanrio",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "ハローキティ仕様のカステラ福袋（送料込）。"
+      },
+      "shipping": "送料込"
     },
     {
       "id": "benoist-2027-fukubukuro",
@@ -4805,7 +5595,12 @@
       "brand": "ベノア",
       "officialUrl": "https://www.benoist.co.jp/SHOP/-20501446.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "スコーン・紅茶・ジャムなど6点。",
+        "receive": "送料別、12/22から順次発送。"
+      },
+      "shipping": "送料別"
     },
     {
       "id": "mamanochocolate-2027-a",
@@ -4827,7 +5622,11 @@
       "brand": "ママノチョコレート",
       "officialUrl": "https://mamano-chocolate.com/collections",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "数量限定のチョコレート系福袋。",
+        "receive": "2027年1/5〜1/11に順次発送。"
+      }
     },
     {
       "id": "mamanochocolate-2027-b",
@@ -4849,7 +5648,11 @@
       "brand": "ママノチョコレート",
       "officialUrl": "https://mamano-chocolate.com/collections",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "数量限定のチョコレート系福袋。",
+        "receive": "2027年1/5〜1/11に順次発送。"
+      }
     },
     {
       "id": "mamanochocolate-2027-c",
@@ -4871,7 +5674,11 @@
       "brand": "ママノチョコレート",
       "officialUrl": "https://mamano-chocolate.com/collections",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "数量限定のチョコレート系福袋。",
+        "receive": "2027年1/5〜1/11に順次発送。"
+      }
     },
     {
       "id": "mamanochocolate-2027-d",
@@ -4893,7 +5700,11 @@
       "brand": "ママノチョコレート",
       "officialUrl": "https://mamano-chocolate.com/collections",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "数量限定のチョコレート系福袋。",
+        "receive": "2027年1/5〜1/11に順次発送。"
+      }
     },
     {
       "id": "thisischiffoncake-2027-cake",
@@ -4915,7 +5726,12 @@
       "brand": "This is CHIFFON CAKE.",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000248.000083419.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "シフォンケーキ2台とカッサータ2つなど（送料込）。",
+        "receive": "お届けは12/26〜1/31。"
+      },
+      "shipping": "送料込"
     },
     {
       "id": "thisischiffoncake-2027-sand",
@@ -4937,7 +5753,12 @@
       "brand": "This is CHIFFON CAKE.",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000248.000083419.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "カッサータサンド3種計12個（送料込）。",
+        "receive": "お届けは12/26〜1/31。"
+      },
+      "shipping": "送料込"
     },
     {
       "id": "randysdonuts-2027-l",
@@ -4959,7 +5780,12 @@
       "brand": "ランディーズドーナツ",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000052.000152772.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "ドーナツ6個、ドーナツ券3枚、限定Tシャツ、バッグなど。",
+        "howToBuy": "渋谷代官山店は1/3から。"
+      },
+      "place": "店頭"
     },
     {
       "id": "randysdonuts-2027-s",
@@ -4981,7 +5807,12 @@
       "brand": "ランディーズドーナツ",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000052.000152772.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "ドーナツ2個、ドーナツ券2枚、クリアボトルなど。",
+        "howToBuy": "渋谷代官山店は1/3から。"
+      },
+      "place": "店頭"
     },
     {
       "id": "kayanoya-2027-matsu",
@@ -5003,7 +5834,11 @@
       "brand": "茅乃舎(久原本家)",
       "officialUrl": "https://www.kubara.jp/selection/medetabako/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "限定の橙ぽん酢やだし等の詰め合わせと限定の飯茶碗。",
+        "receive": "12/18以降お届け。"
+      }
     },
     {
       "id": "kayanoya-2027-take",
@@ -5025,7 +5860,11 @@
       "brand": "茅乃舎(久原本家)",
       "officialUrl": "https://www.kubara.jp/selection/medetabako/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "限定の橙ぽん酢やだし等の詰め合わせと限定の琺瑯保存容器。",
+        "receive": "12/18以降お届け。"
+      }
     },
     {
       "id": "kayanoya-2027-ume",
@@ -5047,7 +5886,11 @@
       "brand": "茅乃舎(久原本家)",
       "officialUrl": "https://www.kubara.jp/selection/medetabako/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "限定の橙ぽん酢やだし等の詰め合わせとぽち袋。",
+        "receive": "12/18以降お届け。"
+      }
     },
     {
       "id": "yamaya-2027-premium",
@@ -5069,7 +5912,11 @@
       "brand": "やまや",
       "officialUrl": "https://www.onlineshop-yamaya.com/lp/fukubukuro.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "宮崎牛、もつ鍋、明太子、いくらなど計9品。",
+        "receive": "1月上旬より順次発送。"
+      }
     },
     {
       "id": "yamaya-2027-kyushu",
@@ -5091,7 +5938,11 @@
       "brand": "やまや",
       "officialUrl": "https://www.onlineshop-yamaya.com/lp/fukubukuro.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "明太子、もつ鍋、馬刺しなど計8品。",
+        "receive": "1月上旬より順次発送。"
+      }
     },
     {
       "id": "yamaya-2027-mentai",
@@ -5113,7 +5964,11 @@
       "brand": "やまや",
       "officialUrl": "https://www.onlineshop-yamaya.com/lp/fukubukuro.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "明太子、明太いわしなど計7品。",
+        "receive": "1月上旬より順次発送。"
+      }
     },
     {
       "id": "yamaya-2027-umadashi",
@@ -5135,7 +5990,11 @@
       "brand": "やまや",
       "officialUrl": "https://www.onlineshop-yamaya.com/lp/fukubukuro.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "だし商品の福袋。予約特典ポーチ付き。",
+        "receive": "1月上旬より順次発送。"
+      }
     },
     {
       "id": "sogaseimen-2027-fukubukuro",
@@ -5157,7 +6016,17 @@
       "brand": "曽我製麺",
       "officialUrl": "https://sogaseimen.co.jp/blogs/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/2027%E5%B9%B4%E7%A6%8F%E8%A2%8B-%E6%95%B0%E9%87%8F%E9%99%90%E5%AE%9A%E4%BA%88%E7%B4%84%E8%B2%A9%E5%A3%B2%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "生麺5種、スープ5種、チャーシュー、買物券3000円分。",
+        "howToBuy": "店頭か電話で予約し。",
+        "conditions": "300セット限定。",
+        "receive": "店頭受け取り（1/2〜1/7）。"
+      },
+      "limitTotal": 300,
+      "receiveEndAt": "2027-01-07",
+      "method": "予約",
+      "place": "店頭"
     },
     {
       "id": "keycoffee-2027-otanoshimi",
@@ -5179,7 +6048,13 @@
       "brand": "キーコーヒー",
       "officialUrl": "https://www.keycoffee.co.jp/news/detail/news_261210",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "真空パックの粉3種(各180g)とドリップ オン3種の詰め合わせ。",
+        "howToBuy": "全国の直営ショップで年始の初売りから。",
+        "conditions": "数量限定。"
+      },
+      "place": "店頭"
     },
     {
       "id": "keycoffee-2027-5shu",
@@ -5201,7 +6076,13 @@
       "brand": "キーコーヒー",
       "officialUrl": "https://www.keycoffee.co.jp/news/detail/news_261210",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "限定ニューイヤーブレンドを含むコーヒー豆5種(各200g)。",
+        "howToBuy": "全国の直営ショップで年始の初売りから。",
+        "conditions": "数量限定。"
+      },
+      "place": "店頭"
     },
     {
       "id": "keycoffee-2027-9shu",
@@ -5223,7 +6104,13 @@
       "brand": "キーコーヒー",
       "officialUrl": "https://www.keycoffee.co.jp/news/detail/news_261210",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "トアルコ トラジャなどコーヒー豆9種(各200g)。",
+        "howToBuy": "全国の直営ショップで年始の初売りから。",
+        "conditions": "数量限定。"
+      },
+      "place": "店頭"
     },
     {
       "id": "keycoffee-2027-4shu",
@@ -5245,7 +6132,13 @@
       "brand": "キーコーヒー",
       "officialUrl": "https://www.keycoffee.co.jp/news/detail/news_261210",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "ブルーマウンテンNo.1など希少豆4種(各400g)。",
+        "howToBuy": "全国の直営ショップで年始の初売りから。",
+        "conditions": "数量限定。"
+      },
+      "place": "店頭"
     },
     {
       "id": "capitalcoffee-2027-coffee",
@@ -5267,7 +6160,13 @@
       "brand": "キャピタルコーヒー",
       "officialUrl": "https://www.capital-coffee.co.jp/?p=21877",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "ブレンドの粉と缶、ドリップコーヒー3箱のセット。",
+        "conditions": "ネット予約は数量限定。"
+      },
+      "method": "予約",
+      "place": "ネット"
     },
     {
       "id": "capitalcoffee-2027-tea",
@@ -5289,7 +6188,13 @@
       "brand": "キャピタルコーヒー",
       "officialUrl": "https://www.capital-coffee.co.jp/?p=21877",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "リーフ缶2種とティーバッグの詰め合わせ。",
+        "conditions": "ネット予約は数量限定。"
+      },
+      "method": "予約",
+      "place": "ネット"
     },
     {
       "id": "capitalcoffee-2027-coffee-store",
@@ -5311,7 +6216,10 @@
       "brand": "キャピタルコーヒー",
       "officialUrl": "https://www.capital-coffee.co.jp/?p=21877",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "howToBuy": "店舗により予約・店頭販売の方法や取扱種類が異なる。本社店は1/4から。"
+      }
     },
     {
       "id": "karelcapek-2027-premium",
@@ -5333,7 +6241,11 @@
       "brand": "カレルチャペック紅茶店",
       "officialUrl": "https://karelcapek.co.jp/item/01610256.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "紅茶の福袋。",
+        "receive": "11月下旬〜12月下旬ごろ発送予定。"
+      }
     },
     {
       "id": "londontearoom-2027-a-green",
@@ -5355,7 +6267,11 @@
       "brand": "ロンドンティールーム",
       "officialUrl": "https://www.london-tearoom-shop.com/SHOP/135965/193790/list.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "紅茶14種(茶葉13種とティーバッグ缶)とトートバッグ。",
+        "receive": "12/15以降発送。"
+      }
     },
     {
       "id": "londontearoom-2027-a-red",
@@ -5377,7 +6293,11 @@
       "brand": "ロンドンティールーム",
       "officialUrl": "https://www.london-tearoom-shop.com/SHOP/135965/193790/list.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "紅茶14種(茶葉13種とティーバッグ缶)とトートバッグ。",
+        "receive": "12/17以降発送。"
+      }
     },
     {
       "id": "basilur-2027-10000",
@@ -5399,7 +6319,12 @@
       "brand": "バシラーティー",
       "officialUrl": "https://www.basilurtea.jp/SHOP/313199/list.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "ティーバッグの福袋。",
+        "howToBuy": "第二弾は12/15 20時発売。",
+        "conditions": "数量限定。"
+      }
     },
     {
       "id": "basilur-2027-teabag",
@@ -5421,7 +6346,12 @@
       "brand": "バシラーティー",
       "officialUrl": "https://www.basilurtea.jp/SHOP/313199/list.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "ティーバッグの福袋。",
+        "howToBuy": "第二弾は12/15 20時発売。",
+        "conditions": "数量限定。"
+      }
     },
     {
       "id": "basilur-2027-bookcan",
@@ -5443,7 +6373,12 @@
       "brand": "バシラーティー",
       "officialUrl": "https://www.basilurtea.jp/SHOP/313199/list.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "ミニBOOK缶を集めたセット。",
+        "howToBuy": "第二弾は12/15 20時発売。",
+        "conditions": "数量限定。"
+      }
     },
     {
       "id": "basilur-2027-select-mini",
@@ -5465,7 +6400,14 @@
       "brand": "バシラーティー",
       "officialUrl": "https://www.basilurtea.jp/SHOP/313199/list.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "howToBuy": "第二弾は12/15 20時発売。",
+        "conditions": "数量限定。",
+        "receive": "送料無料。",
+        "sizes": "12種類から4缶を選べる。"
+      },
+      "shipping": "送料無料"
     },
     {
       "id": "kobetea-2027-deluxe",
@@ -5487,7 +6429,12 @@
       "brand": "神戸紅茶",
       "officialUrl": "https://shop.kobetea.co.jp/shopbrand/ct143",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "限定リーフ入りの紅茶詰め合わせ。",
+        "conditions": "数量限定。",
+        "receive": "1/1以降お届け。"
+      }
     },
     {
       "id": "kobetea-2027-variety-a",
@@ -5509,7 +6456,12 @@
       "brand": "神戸紅茶",
       "officialUrl": "https://shop.kobetea.co.jp/shopbrand/ct143",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "紅茶の詰め合わせ。",
+        "conditions": "数量限定。",
+        "receive": "1/1以降お届け。"
+      }
     },
     {
       "id": "kobetea-2027-variety-b",
@@ -5531,7 +6483,12 @@
       "brand": "神戸紅茶",
       "officialUrl": "https://shop.kobetea.co.jp/shopbrand/ct143",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "紅茶の詰め合わせ。",
+        "conditions": "数量限定。",
+        "receive": "1/1以降お届け。"
+      }
     },
     {
       "id": "kobetea-2027-straight",
@@ -5553,7 +6510,12 @@
       "brand": "神戸紅茶",
       "officialUrl": "https://shop.kobetea.co.jp/shopbrand/ct143",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "紅茶の詰め合わせ。",
+        "conditions": "数量限定。",
+        "receive": "1/1以降お届け。"
+      }
     },
     {
       "id": "kobetea-2027-milktea",
@@ -5575,7 +6537,12 @@
       "brand": "神戸紅茶",
       "officialUrl": "https://shop.kobetea.co.jp/shopbrand/ct143",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "紅茶の詰め合わせ。",
+        "conditions": "数量限定。",
+        "receive": "1/1以降お届け。"
+      }
     },
     {
       "id": "kobetea-2027-confiture-a",
@@ -5597,7 +6564,12 @@
       "brand": "神戸紅茶",
       "officialUrl": "https://shop.kobetea.co.jp/shopbrand/ct143",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "ジャム・シロップの詰め合わせ。",
+        "conditions": "数量限定。",
+        "receive": "1/1以降お届け。"
+      }
     },
     {
       "id": "kobetea-2027-confiture-b",
@@ -5619,7 +6591,12 @@
       "brand": "神戸紅茶",
       "officialUrl": "https://shop.kobetea.co.jp/shopbrand/ct143",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "ジャム・シロップ・コンポートの詰め合わせ。",
+        "conditions": "数量限定。",
+        "receive": "1/1以降お届け。"
+      }
     },
     {
       "id": "fukujuen-2027-a",
@@ -5641,7 +6618,12 @@
       "brand": "福寿園",
       "officialUrl": "https://www.fukujuen.com/shop/g/g0583350/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "玉露・煎茶・ほうじ茶など17,000円相当の日本茶。",
+        "conditions": "1人2点まで。",
+        "receive": "入荷予定は1/7頃。"
+      }
     },
     {
       "id": "fukujuen-2027-b",
@@ -5663,7 +6645,12 @@
       "brand": "福寿園",
       "officialUrl": "https://www.fukujuen.com/shop/g/g0583351/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "ふだん使いのティーバッグとリーフ茶の詰め合わせ。",
+        "conditions": "1人2点まで。",
+        "receive": "入荷予定は1/7頃。"
+      }
     },
     {
       "id": "tokichi-2027-10800",
@@ -5685,7 +6672,13 @@
       "brand": "中村藤吉本店",
       "officialUrl": "https://tokichi.jp/collections/hukubako",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "howToBuy": "受付は11/30の12時と16時の2回。",
+        "conditions": "オンラインストアのWebメンバー限定の福箱。"
+      },
+      "requirement": "会員限定",
+      "place": "ネット"
     },
     {
       "id": "tokichi-2027-16200",
@@ -5707,7 +6700,13 @@
       "brand": "中村藤吉本店",
       "officialUrl": "https://tokichi.jp/collections/hukubako",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "howToBuy": "受付は11/30の12時と16時の2回。",
+        "conditions": "オンラインストアのWebメンバー限定の福箱。"
+      },
+      "requirement": "会員限定",
+      "place": "ネット"
     },
     {
       "id": "teaway-2027-happybag",
@@ -5729,7 +6728,12 @@
       "brand": "TeaWay",
       "officialUrl": "https://teaway.jp/products/teaway-happybag-2027",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "ドリンク400円券6枚、トッピング無料券6枚、カレンダー。",
+        "conditions": "オンライン限定。1人4点まで。"
+      },
+      "place": "ネット"
     },
     {
       "id": "chenyi-2027-7000",
@@ -5751,7 +6755,13 @@
       "brand": "辰翼茶荘",
       "officialUrl": "https://chenyi-teahouse.com/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "中国茶7種類以上。",
+        "conditions": "30袋限定。",
+        "receive": "お届けは12/26以降。"
+      },
+      "limitTotal": 30
     },
     {
       "id": "chenyi-2027-12000",
@@ -5773,7 +6783,13 @@
       "brand": "辰翼茶荘",
       "officialUrl": "https://chenyi-teahouse.com/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "中国茶12種類以上。",
+        "conditions": "30袋限定。",
+        "receive": "お届けは12/26以降。"
+      },
+      "limitTotal": 30
     },
     {
       "id": "chenyi-2027-24000",
@@ -5795,7 +6811,13 @@
       "brand": "辰翼茶荘",
       "officialUrl": "https://chenyi-teahouse.com/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "中国茶20種類以上。",
+        "conditions": "30袋限定。",
+        "receive": "お届けは12/26以降。"
+      },
+      "limitTotal": 30
     },
     {
       "id": "chenyi-2027-36000",
@@ -5817,7 +6839,13 @@
       "brand": "辰翼茶荘",
       "officialUrl": "https://chenyi-teahouse.com/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "中国茶30種類以上。",
+        "conditions": "30袋限定。",
+        "receive": "お届けは12/26以降。"
+      },
+      "limitTotal": 30
     },
     {
       "id": "chenyi-2027-100000",
@@ -5839,7 +6867,13 @@
       "brand": "辰翼茶荘",
       "officialUrl": "https://chenyi-teahouse.com/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "中国茶36種類以上と茶壺。",
+        "conditions": "10袋限定。",
+        "receive": "お届けは12/26以降。"
+      },
+      "limitTotal": 10
     },
     {
       "id": "rimtea-2027-fuku",
@@ -5861,7 +6895,11 @@
       "brand": "中国茶専門店リムテー",
       "officialUrl": "https://item.rakuten.co.jp/chinagrand/rimg-020/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "中国茶の全10商品・計35点。",
+        "receive": "12/18以降順次発送。"
+      }
     },
     {
       "id": "toko-2027-tank",
@@ -5883,7 +6921,12 @@
       "brand": "小嶋総本店(東光)",
       "officialUrl": "https://www.sake-toko.com/collections/sake-junmai-daiginjo/products/2027fukubako-tank-jikazume-set",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "純米大吟醸クラス720ml×5本と酒粕クリームチーズ。",
+        "receive": "クール便・送料込み。"
+      },
+      "shipping": "クール便・送料込み"
     },
     {
       "id": "igeta-2027-premium",
@@ -5905,7 +6948,11 @@
       "brand": "秋田清酒(出羽鶴・刈穂)",
       "officialUrl": "https://shop.igeta.jp/shopdetail/000000000255/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "日本酒720ml×6本、限定品の購入権、割引クーポン。",
+        "receive": "12/16頃から発送。"
+      }
     },
     {
       "id": "igeta-2027-plus",
@@ -5971,7 +7018,12 @@
       "brand": "若潮酒造",
       "officialUrl": "https://wakashio.shop-pro.jp/?mode=f20",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "限定焼酎4本と特典3点。",
+        "howToBuy": "第2回販売は12/1から。",
+        "conditions": "なくなり次第終了。"
+      }
     },
     {
       "id": "wakashio-2027-premium",
@@ -5993,7 +7045,12 @@
       "brand": "若潮酒造",
       "officialUrl": "https://wakashio.shop-pro.jp/?mode=f20",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "限定焼酎4本、ほかの焼酎3点、特典1点。",
+        "howToBuy": "第2回販売は12/1から。",
+        "conditions": "なくなり次第終了。"
+      }
     },
     {
       "id": "baeren-2027-take",
@@ -6015,7 +7072,12 @@
       "brand": "ベアレンビール",
       "officialUrl": "https://baeren.jp/products/happybox-take",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "ビールの福箱。",
+        "receive": "送料無料。12/17以降出荷。"
+      },
+      "shipping": "送料無料"
     },
     {
       "id": "tachibana-2027-matsu",
@@ -6037,7 +7099,13 @@
       "brand": "タチバナE酒販",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000261.000145472.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "山崎12年を含むウイスキー3本と米焼酎3本。",
+        "conditions": "150口限定。",
+        "receive": "1/5〜1/10に順次発送。"
+      },
+      "limitTotal": 150
     },
     {
       "id": "tachibana-2027-take",
@@ -6059,7 +7127,13 @@
       "brand": "タチバナE酒販",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000261.000145472.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "山崎シングルモルトを含むウイスキー3本と米焼酎3本。",
+        "conditions": "150口限定。",
+        "receive": "1/5〜1/10に順次発送。"
+      },
+      "limitTotal": 150
     },
     {
       "id": "tachibana-2027-ume",
@@ -6081,7 +7155,13 @@
       "brand": "タチバナE酒販",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000261.000145472.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "ウイスキー2本と米焼酎3本。",
+        "conditions": "150口限定。",
+        "receive": "1/5〜1/10に順次発送。"
+      },
+      "limitTotal": 150
     },
     {
       "id": "hario-2027-barista",
@@ -6103,7 +7183,10 @@
       "brand": "HARIO(ハリオ)",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000083.000068597.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "ドリッパー、サーバー、電動ミル、ケトルなどハンドドリップ器具のセット。"
+      }
     },
     {
       "id": "hario-2027-tea",
@@ -6125,7 +7208,10 @@
       "brand": "HARIO(ハリオ)",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000083.000068597.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "温かいお茶と冷たいお茶を楽しむティー用品のセット。"
+      }
     },
     {
       "id": "hario-2027-table",
@@ -6147,7 +7233,10 @@
       "brand": "HARIO(ハリオ)",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000083.000068597.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "ガラス製の食卓アイテムの詰め合わせ。"
+      }
     },
     {
       "id": "hario-2027-morning",
@@ -6169,7 +7258,10 @@
       "brand": "HARIO(ハリオ)",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000083.000068597.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "朝食向けのガラス製キッチン用品と食器のセット。"
+      }
     },
     {
       "id": "hario-2027-relax",
@@ -6191,7 +7283,10 @@
       "brand": "HARIO(ハリオ)",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000083.000068597.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "香りやお茶、花を楽しむアイテムのセット。"
+      }
     },
     {
       "id": "bruno-2027-blender",
@@ -6213,7 +7308,10 @@
       "brand": "BRUNO(ブルーノ)",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000224.000090148.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "スティックブレンダー、保存容器セット、ふきん。"
+      }
     },
     {
       "id": "bruno-2027-store-mini",
@@ -6235,7 +7333,10 @@
       "brand": "BRUNO(ブルーノ)",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000224.000090148.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "ミニボトルブレンダー、ステンレスマグ、キャリーボトル。"
+      }
     },
     {
       "id": "riedel-2027-winter-10000",
@@ -6257,7 +7358,10 @@
       "brand": "リーデル(RIEDEL)",
       "officialUrl": "https://item.rakuten.co.jp/riedel/2027-wr01/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "通常価格総額22,000円相当のグラス類の数量限定セット。"
+      }
     },
     {
       "id": "prokitchen-2027-no1",
@@ -6279,7 +7383,10 @@
       "brand": "プロキッチン",
       "officialUrl": "https://www.prokitchen.co.jp/special/page?slug=fukub2027",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "小判盆と器、祝箸などの正月向け6点。"
+      }
     },
     {
       "id": "prokitchen-2027-no3",
@@ -6301,7 +7408,10 @@
       "brand": "プロキッチン",
       "officialUrl": "https://www.prokitchen.co.jp/special/page?slug=fukub2027",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "半月盆と有田焼などの器の5点。"
+      }
     },
     {
       "id": "prokitchen-2027-no5",
@@ -6323,7 +7433,10 @@
       "brand": "プロキッチン",
       "officialUrl": "https://www.prokitchen.co.jp/special/page?slug=fukub2027",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "北欧食器ブランドの黄色系の器3点。"
+      }
     },
     {
       "id": "prokitchen-2027-no6",
@@ -6345,7 +7458,10 @@
       "brand": "プロキッチン",
       "officialUrl": "https://www.prokitchen.co.jp/special/page?slug=fukub2027",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "イッタラの食器とクチポールのカトラリーのペアセット。"
+      }
     },
     {
       "id": "prokitchen-2027-no9",
@@ -6367,7 +7483,10 @@
       "brand": "プロキッチン",
       "officialUrl": "https://www.prokitchen.co.jp/special/page?slug=fukub2027",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "蒸し料理向けの調理道具7点。"
+      }
     },
     {
       "id": "actus-2027-culti-standard",
@@ -6389,7 +7508,10 @@
       "brand": "ACTUS(アクタス)",
       "officialUrl": "https://online.actus-interior.com/item/2508720/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "ディフューザー500mlとハンド&ボディーソープ。"
+      }
     },
     {
       "id": "actus-2027-culti-lifestyle",
@@ -6411,7 +7533,10 @@
       "brand": "ACTUS(アクタス)",
       "officialUrl": "https://online.actus-interior.com/item/2508727/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "オードトワレ50mlとハンド&ボディーソープ。"
+      }
     },
     {
       "id": "actus-2027-culti-volume",
@@ -6433,7 +7558,10 @@
       "brand": "ACTUS(アクタス)",
       "officialUrl": "https://online.actus-interior.com/item/2508735/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "ディフューザー500ml、ルームスプレー、カーフレグランス。"
+      }
     },
     {
       "id": "salut-2027-5000a",
@@ -6455,7 +7583,11 @@
       "brand": "salut!(サリュ)",
       "officialUrl": "https://www.palcloset.jp/display/article/detail/?acd=261119sal_001&b=salut",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "WEB限定のインテリア雑貨福袋。"
+      },
+      "place": "ネット"
     },
     {
       "id": "bleubleuet-2027-5500",
@@ -6477,7 +7609,11 @@
       "brand": "Bleu Bleuet(ブルーブルーエ)",
       "officialUrl": "https://www.bleubleuet.jp/shop/e/e27huku/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "オリジナル商品と雑貨の詰め合わせ。",
+        "receive": "12月下旬から順次発送。"
+      }
     },
     {
       "id": "bleubleuet-2027-11000",
@@ -6499,7 +7635,11 @@
       "brand": "Bleu Bleuet(ブルーブルーエ)",
       "officialUrl": "https://www.bleubleuet.jp/shop/e/e27huku/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "オリジナル商品と雑貨の詰め合わせ。",
+        "receive": "12月下旬から順次発送。"
+      }
     },
     {
       "id": "bleubleuet-2027-22000",
@@ -6521,7 +7661,11 @@
       "brand": "Bleu Bleuet(ブルーブルーエ)",
       "officialUrl": "https://www.bleubleuet.jp/shop/e/e27huku/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "オリジナル商品と雑貨の詰め合わせ。",
+        "receive": "12月下旬から順次発送。"
+      }
     },
     {
       "id": "nealsyard-2027-bodycare",
@@ -6543,7 +7687,10 @@
       "brand": "ニールズヤード レメディーズ",
       "officialUrl": "https://www.nealsyard.co.jp/online/16268",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "ハンドウォッシュやボディローションなどのボディケアセット。"
+      }
     },
     {
       "id": "idc-otsuka-2027-towel",
@@ -6565,7 +7712,10 @@
       "brand": "大塚家具",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000001223.000082557.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "オリジナルタオルのバスタオル2枚とフェイスタオル2枚。"
+      }
     },
     {
       "id": "idc-otsuka-2027-foot",
@@ -6587,7 +7737,10 @@
       "brand": "大塚家具",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000001223.000082557.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "ムートンスリッパとカシミヤのレッグウォーマー。"
+      }
     },
     {
       "id": "idc-otsuka-2027-sleep",
@@ -6609,7 +7762,11 @@
       "brand": "大塚家具",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000001223.000082557.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "ベッドパッド、枕、羽毛布団の3点。",
+        "prices": "価格はシングルの下限で、サイズや仕様により異なる。"
+      }
     },
     {
       "id": "jibunmakura-2027-bedding5",
@@ -6631,7 +7788,10 @@
       "brand": "じぶんまくら",
       "officialUrl": "https://store.shopping.yahoo.co.jp/futontanaka/luckybag.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "羽毛布団、トッパーマットレス、枕、枕カバー、収納袋などの寝具セット。"
+      }
     },
     {
       "id": "charis-2027-oil10",
@@ -6653,7 +7813,10 @@
       "brand": "カリス成城",
       "officialUrl": "https://www.charis-shop.com/view/category/fukubukuro2027",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "人気のエッセンシャルオイル10本。"
+      }
     },
     {
       "id": "charis-2027-aroma",
@@ -6675,7 +7838,10 @@
       "brand": "カリス成城",
       "officialUrl": "https://www.charis-shop.com/view/category/fukubukuro2027",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "部屋で香りを楽しむアロマ用品のセット。"
+      }
     },
     {
       "id": "richcandle-2027-store",
@@ -6697,7 +7863,15 @@
       "brand": "リッチキャンドル",
       "officialUrl": "https://www.richcandle.com/post/%E3%80%90%E5%AE%8C%E5%85%A8%E4%BA%88%E7%B4%84%E5%88%B6-%E6%95%B0%E9%87%8F%E9%99%90%E5%AE%9A%E3%80%912027%E5%B9%B4%E3%83%AA%E3%83%83%E3%83%81%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%89%E3%83%AB%E3%81%AE%E7%A6%8F%E8%A2%8B%EF%BC%81%E4%BB%8A%E5%B9%B4%E3%81%AF%E5%AE%8C%E5%85%A8%E4%BA%88%E7%B4%84%E5%88%B6%E3%81%A7%E3%81%94%E7%94%A8%E6%84%8F%E3%81%97%E3%81%BE%E3%81%99",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "22,000円以上相当のフレグランス雑貨。",
+        "howToBuy": "店頭で前払い予約し。",
+        "receive": "1月6日〜31日に受け取り。"
+      },
+      "receiveEndAt": "2027-01-31",
+      "method": "予約",
+      "place": "店頭"
     },
     {
       "id": "grassetokyo-2027-morimori",
@@ -6719,7 +7893,11 @@
       "brand": "GRASSE TOKYO",
       "officialUrl": "https://grassetokyo.ocnk.net/product/379",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "バスソルト、ルームスプレー、ヘア・ボディケアのミニセット。",
+        "receive": "1月5日以降発送。"
+      }
     },
     {
       "id": "grassetokyo-2027-candle",
@@ -6741,7 +7919,11 @@
       "brand": "GRASSE TOKYO",
       "officialUrl": "https://grassetokyo.ocnk.net/product/380",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "香りがランダムのアロマキャンドル1点。",
+        "receive": "1月5日以降発送。"
+      }
     },
     {
       "id": "sirotan-2027-online",
@@ -6763,7 +7945,13 @@
       "brand": "しろたん(マザーガーデン)",
       "officialUrl": "https://sirotan.fun/topic/fukubukuro2027/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "未デザインのトートバッグに福袋限定アイテムを詰めたセット。",
+        "conditions": "数量限定。",
+        "receive": "送料880円が別途かかる(楽天しろたんタウン店の表記)。お届けは12/29以降順次。"
+      },
+      "shipping": "送料880円が別途かかる(楽天しろたんタウン店の表記)"
     },
     {
       "id": "sirotan-2027-store",
@@ -6785,7 +7973,11 @@
       "brand": "しろたん(マザーガーデン)",
       "officialUrl": "https://sirotan.fun/topic/fukubukuro2027/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "howToBuy": "実店舗では12/26から順次販売。開始日と販売方法は店舗ごとに異なる。"
+      },
+      "place": "店頭"
     },
     {
       "id": "mofusand-2027-happybag",
@@ -6807,7 +7999,12 @@
       "brand": "mofusand もふもふマーケット",
       "officialUrl": "https://mofusand-mofumofu-market.jp/pages/happybag2027",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "干支ひつじにゃんのぬいぐるみ、クッション、ブランケットなどと外装トートバッグ。",
+        "conditions": "1会計1個まで。なくなり次第終了。",
+        "receive": "12月下旬より順次発送予定。"
+      }
     },
     {
       "id": "njpw-2027-fukubukuro",
@@ -6829,7 +8026,12 @@
       "brand": "新日本プロレス 闘魂SHOP",
       "officialUrl": "https://shop.njpw.co.jp/products/7618",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "衣類3点とタオル、過去の大会パンフレット、限定アイテム2種。",
+        "receive": "12/18以降お届け。",
+        "sizes": "サイズはS〜XL。"
+      }
     },
     {
       "id": "ksc-2027-9man",
@@ -6851,7 +8053,14 @@
       "brand": "KSC",
       "officialUrl": "https://ksc-guns.co.jp/news/first-come-first-served-ksc-lucky-bag-2027-to-be-released/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "約12.5万円相当の製品と限定グッズ、4万円分クーポン。",
+        "conditions": "オンラインストア会員限定。なくなり次第終了。",
+        "receive": "1月上旬から順次発送予定。"
+      },
+      "requirement": "会員限定",
+      "place": "ネット"
     },
     {
       "id": "shogi-2027-sensu",
@@ -6873,7 +8082,16 @@
       "brand": "日本将棋連盟(棋の音)",
       "officialUrl": "https://www.shogi.or.jp/news/view.php?id=98bdc0c0a949cf85",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "扇子2本ほか。",
+        "howToBuy": "店頭でも受付(予約12/28まで)。",
+        "conditions": "限定100個。",
+        "receive": "オンラインは1/4より順次発送。"
+      },
+      "limitTotal": 100,
+      "method": "予約",
+      "place": "両方"
     },
     {
       "id": "shogi-2027-zakka",
@@ -6895,7 +8113,16 @@
       "brand": "日本将棋連盟(棋の音)",
       "officialUrl": "https://www.shogi.or.jp/news/view.php?id=98bdc0c0a949cf85",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "トートバッグなど雑貨中心。",
+        "howToBuy": "店頭でも受付(予約12/28まで)。",
+        "conditions": "限定60個。",
+        "receive": "オンラインは1/4より順次発送。"
+      },
+      "limitTotal": 60,
+      "method": "予約",
+      "place": "両方"
     },
     {
       "id": "shogi-2027-kisen",
@@ -6917,7 +8144,16 @@
       "brand": "日本将棋連盟(棋の音)",
       "officialUrl": "https://www.shogi.or.jp/news/view.php?id=98bdc0c0a949cf85",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "棋戦グッズ中心。",
+        "howToBuy": "店頭でも受付(予約12/28まで)。",
+        "conditions": "限定60個。",
+        "receive": "オンラインは1/4より順次発送。"
+      },
+      "limitTotal": 60,
+      "method": "予約",
+      "place": "両方"
     },
     {
       "id": "shogi-2027-special",
@@ -6939,7 +8175,16 @@
       "brand": "日本将棋連盟(棋の音)",
       "officialUrl": "https://www.shogi.or.jp/news/view.php?id=98bdc0c0a949cf85",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "扇子、盤駒、雑貨のセット。",
+        "howToBuy": "店頭でも受付(予約12/28まで)。",
+        "conditions": "限定27個。",
+        "receive": "オンラインは1/4より順次発送。"
+      },
+      "limitTotal": 27,
+      "method": "予約",
+      "place": "両方"
     },
     {
       "id": "shogi-2027-ua",
@@ -6961,7 +8206,16 @@
       "brand": "日本将棋連盟(棋の音)",
       "officialUrl": "https://www.shogi.or.jp/news/view.php?id=98bdc0c0a949cf85",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "コラボグッズ4点入り。",
+        "howToBuy": "店頭でも受付(予約12/28まで)。",
+        "conditions": "限定10個。",
+        "receive": "オンラインは1/4より順次発送。"
+      },
+      "limitTotal": 10,
+      "method": "予約",
+      "place": "両方"
     },
     {
       "id": "akibahobby-2027-2man",
@@ -6983,7 +8237,11 @@
       "brand": "アキバホビー",
       "officialUrl": "https://shop.akbh.jp/blogs/news_pickup/2026-2027-luckybag",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "販売価格2万円相当の東方グッズ入り。",
+        "receive": "12/1以降の注文は2027年1/11以降に順次出荷予定。"
+      }
     },
     {
       "id": "hobicole-2027-air144",
@@ -7005,7 +8263,11 @@
       "brand": "ホビコレ",
       "officialUrl": "https://www.hobby-shop.jp/index.php?dispatch=pages.view&page_id=85&sl=",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "1/144飛行機キットの詰め合わせ。",
+        "receive": "12/14より発送開始予定。"
+      }
     },
     {
       "id": "yellowsubmarine-2027-dino3000",
@@ -7027,7 +8289,11 @@
       "brand": "イエローサブマリン",
       "officialUrl": "https://item.rakuten.co.jp/yellowsubmarine/2600001415971/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "恐竜プラモデルの福袋。",
+        "receive": "12/31発送予定。"
+      }
     },
     {
       "id": "flowermiffy-2027-flower",
@@ -7049,7 +8315,16 @@
       "brand": "フラワーミッフィー",
       "officialUrl": "https://www.benelic-flower.com/info/news/news-436/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "壁掛けアレンジとミッフィーグッズ。",
+        "howToBuy": "サンシャインシティアルパ店・ルクア大阪店。12/18から店頭で予約券配布。",
+        "conditions": "通販なし。",
+        "receive": "受け渡しは12/30〜1/2。"
+      },
+      "receiveEndAt": "2027-01-02",
+      "method": "予約",
+      "place": "店頭"
     },
     {
       "id": "flowermiffy-2027-juice",
@@ -7071,7 +8346,16 @@
       "brand": "フラワーミッフィー",
       "officialUrl": "https://www.benelic-flower.com/info/news/news-436/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "小瓶アレンジとミッフィーグッズ。",
+        "howToBuy": "浅草店・天王寺ミオ店。12/18から店頭で予約券配布。",
+        "conditions": "通販なし。",
+        "receive": "受け渡しは12/30〜1/2。"
+      },
+      "receiveEndAt": "2027-01-02",
+      "method": "予約",
+      "place": "店頭"
     },
     {
       "id": "aranziaronzo-2027-store",
@@ -7093,7 +8377,12 @@
       "brand": "アランジアロンゾ",
       "officialUrl": "https://www.aranziaronzo.com/happy2027/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "howToBuy": "ソラマチ店は1/1に30個、大阪本店(60個)と札幌店(30個)は1/3の初売りで販売予定。",
+        "conditions": "なくなり次第終了。"
+      },
+      "place": "店頭"
     },
     {
       "id": "toytime-2027-suicapenguin",
@@ -7115,7 +8404,15 @@
       "brand": "TOY TIME(アサミズカンパニー)",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000181.000027598.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "福袋限定の新商品7点。",
+        "howToBuy": "TOY TIME JREモール店のみ。",
+        "conditions": "数量限定。",
+        "receive": "送料無料。2027年1月中〜下旬頃から順次発送。"
+      },
+      "place": "ネット",
+      "shipping": "送料無料"
     },
     {
       "id": "ravijour-2027-happybag",
@@ -7137,7 +8434,13 @@
       "brand": "RAVIJOUR(ラヴィジュール)",
       "officialUrl": "https://ravijour.com/blog/post.php?bid=510",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "ブラ&ボトム3セットにルームウェアかボディケア、おまけ付き。",
+        "howToBuy": "予約商品。",
+        "receive": "12月下旬から順次発送。"
+      },
+      "method": "予約"
     },
     {
       "id": "fint-2027-store",
@@ -7159,7 +8462,14 @@
       "brand": "F i.n.t(フィント)",
       "officialUrl": "https://fint.jp/news/fukubukuro2027shop/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "福袋限定コートやニットなど計5～6点(5万円相当)。",
+        "howToBuy": "内金1,000円。",
+        "conditions": "1人2点まで。",
+        "receive": "受け取り期限は2027年1月5日。"
+      },
+      "receiveEndAt": "2027-01-05"
     },
     {
       "id": "frayid-2027-happybox",
@@ -7181,7 +8491,11 @@
       "brand": "FRAY I.D(フレイ アイディー)",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000004614.000018505.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "ニットジャケット、オフショルダーニット、サテンスカート、ストールの4点。",
+        "receive": "2027年1月1日以降順次お届け。"
+      }
     },
     {
       "id": "pierrot-2027-warm",
@@ -7203,7 +8517,10 @@
       "brand": "Pierrot(ピエロ)",
       "officialUrl": "https://pierrotshop.jp/c/category/fukubukuro/fu202611-8800",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "防寒アイテム5点セット。"
+      }
     },
     {
       "id": "pierrot-2027-casual",
@@ -7225,7 +8542,11 @@
       "brand": "Pierrot(ピエロ)",
       "officialUrl": "https://pierrotshop.jp/c/category/fukubukuro/fu202611-11000",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "大人カジュアル4点セット。",
+        "sizes": "パンツは身長で選べる。"
+      }
     },
     {
       "id": "pierrot-2027-feminine",
@@ -7247,7 +8568,11 @@
       "brand": "Pierrot(ピエロ)",
       "officialUrl": "https://pierrotshop.jp/c/category/fukubukuro/fu202611-11000-2",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "大人フェミニン4点セット。",
+        "sizes": "ジャンパースカートは身長で選べる。"
+      }
     },
     {
       "id": "pierrot-2027-complete",
@@ -7269,7 +8594,10 @@
       "brand": "Pierrot(ピエロ)",
       "officialUrl": "https://pierrotshop.jp/c/category/fukubukuro/fu202611-22000",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "10点セット。"
+      }
     },
     {
       "id": "pierrot-2027-allstar",
@@ -7291,7 +8619,10 @@
       "brand": "Pierrot(ピエロ)",
       "officialUrl": "https://pierrotshop.jp/c/category/fukubukuro/fu202611-33000",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "3ブランドのアイテム15点セット。"
+      }
     },
     {
       "id": "reedit-2027-trendset",
@@ -7313,7 +8644,12 @@
       "brand": "Re:EDIT(リエディ)",
       "officialUrl": "https://reedit.jp/shop/g/g841198-330-501/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "ナポレオンジャケット、カーディガン、ニットパンツ、ハット、ネックレスの5点。",
+        "howToBuy": "予約販売。"
+      },
+      "method": "予約"
     },
     {
       "id": "reedit-2027-ticket",
@@ -7335,7 +8671,10 @@
       "brand": "Re:EDIT(リエディ)",
       "officialUrl": "https://reedit.jp/shop/g/g140204-007-540/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "対象のアウター、トップス、ボトムスから各1点を選べる福袋。"
+      }
     },
     {
       "id": "asknowas-2027-pinky",
@@ -7357,7 +8696,14 @@
       "brand": "AS KNOW AS(アズノゥアズ)",
       "officialUrl": "https://www.asknowas.co.jp/c/top/pack/grab-bag/51724",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "中身お楽しみの3点入り。",
+        "howToBuy": "予約商品。",
+        "receive": "12月中旬発送予定。送料660円。"
+      },
+      "method": "予約",
+      "shipping": "送料660円"
     },
     {
       "id": "asknowas-2027-debase",
@@ -7379,7 +8725,13 @@
       "brand": "AS KNOW AS(アズノゥアズ)",
       "officialUrl": "https://www.asknowas.co.jp/c/top/pack/grab-bag/51722",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "チェック柄ワンピースとお楽しみアイテム3点、オリジナルバッグ付き。",
+        "howToBuy": "予約商品。",
+        "receive": "12月中旬発送予定。"
+      },
+      "method": "予約"
     },
     {
       "id": "asknowas-2027-olaca",
@@ -7401,7 +8753,13 @@
       "brand": "AS KNOW AS(アズノゥアズ)",
       "officialUrl": "https://www.asknowas.co.jp/c/top/pack/grab-bag/51723",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "チェック柄ワンピースとお楽しみアイテム3点、オリジナルバッグ付き。",
+        "howToBuy": "予約商品。",
+        "receive": "12月中旬発送予定。"
+      },
+      "method": "予約"
     },
     {
       "id": "avv-2027-women",
@@ -7511,7 +8869,13 @@
       "brand": "KRIFF MAYER(クリフメイヤー)",
       "officialUrl": "https://www.kriffmayer.shop/km2027",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "秋冬から春まで使えるメンズウェアの福袋。",
+        "howToBuy": "予約販売。",
+        "receive": "1月1日以降に順次お届け。"
+      },
+      "method": "予約"
     },
     {
       "id": "nanouniverse-2027-mens",
@@ -7533,7 +8897,12 @@
       "brand": "nano・universe(ナノ・ユニバース)",
       "officialUrl": "https://store.nanouniverse.jp/products/6727155201",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "アウターやニットを含む4点入り。",
+        "conditions": "数量限定。",
+        "receive": "2027年1月上旬頃に発送予定。"
+      }
     },
     {
       "id": "avirex-2027-mens",
@@ -7555,7 +8924,11 @@
       "brand": "AVIREX(アヴィレックス)",
       "officialUrl": "https://magazine.mix.tokyo/feature-261208-avi-luckybag",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "ミリタリー調の中綿アウターを中心にトップスを組み合わせた福袋。",
+        "howToBuy": "直営店舗での販売はなし。"
+      }
     },
     {
       "id": "keymemory-2027-1man",
@@ -7577,7 +8950,15 @@
       "brand": "KEY MEMORY(キーメモリー)",
       "officialUrl": "https://keymemory.co.jp/blog/2027happybag/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "約3万円相当。確定アウター入り。",
+        "howToBuy": "12月13日16時から一部商品の再販予約あり。",
+        "conditions": "オンライン限定。",
+        "receive": "お届けは1月1日〜3日頃。"
+      },
+      "method": "予約",
+      "place": "ネット"
     },
     {
       "id": "keymemory-2027-2man",
@@ -7599,7 +8980,15 @@
       "brand": "KEY MEMORY(キーメモリー)",
       "officialUrl": "https://keymemory.co.jp/blog/2027happybag/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "約6万円相当。確定アウター入り。",
+        "howToBuy": "12月13日16時から一部商品の再販予約あり。",
+        "conditions": "オンライン限定。",
+        "receive": "お届けは1月1日〜3日頃。"
+      },
+      "method": "予約",
+      "place": "ネット"
     },
     {
       "id": "mandarinebrothers-2027-happybag",
@@ -7621,7 +9010,12 @@
       "brand": "MANDARINE BROTHERS(マンダリンブラザーズ)",
       "officialUrl": "https://www.mandarinebrothers.shop/view/item/000000000395",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "限定柄のスキンタイトスーツが必ず入る直販限定の予約福袋。",
+        "receive": "12月21日から順次発送。"
+      },
+      "method": "予約"
     },
     {
       "id": "muta-2027-tote",
@@ -7643,7 +9037,15 @@
       "brand": "muta(ムータ)",
       "officialUrl": "https://muta-japan.com/blogs/journal/muta-happybag-2027",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "ビッグトートバッグに福袋向け企画品などを詰めたゴルフ福袋。",
+        "howToBuy": "WEB先行予約。",
+        "conditions": "数量限定。",
+        "receive": "1月1日から順次配送。"
+      },
+      "method": "予約",
+      "place": "ネット"
     },
     {
       "id": "muta-2027-backpack",
@@ -7665,7 +9067,15 @@
       "brand": "muta(ムータ)",
       "officialUrl": "https://muta-japan.com/blogs/journal/muta-happybag-2027",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "バックパックに福袋向け企画品などを詰めたゴルフ福袋。",
+        "howToBuy": "WEB先行予約。",
+        "conditions": "数量限定。",
+        "receive": "1月1日から順次配送。"
+      },
+      "method": "予約",
+      "place": "ネット"
     },
     {
       "id": "muta-2027-suitcase",
@@ -7687,7 +9097,15 @@
       "brand": "muta(ムータ)",
       "officialUrl": "https://muta-japan.com/blogs/journal/muta-happybag-2027",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "スーツケースに福袋向け企画品などを詰めたゴルフ福袋。",
+        "howToBuy": "WEB先行予約。",
+        "conditions": "数量限定。",
+        "receive": "1月1日から順次配送。"
+      },
+      "method": "予約",
+      "place": "ネット"
     },
     {
       "id": "muta-2027-caddybag",
@@ -7709,7 +9127,15 @@
       "brand": "muta(ムータ)",
       "officialUrl": "https://muta-japan.com/blogs/journal/muta-happybag-2027",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "キャディバッグに福袋向け企画品などを詰めたゴルフ福袋。",
+        "howToBuy": "WEB先行予約。",
+        "conditions": "数量限定。",
+        "receive": "1月1日から順次配送。"
+      },
+      "method": "予約",
+      "place": "ネット"
     },
     {
       "id": "v12golf-2027-mens",
@@ -7731,7 +9157,12 @@
       "brand": "V12 GOLF(ヴィ・トゥエルヴ)",
       "officialUrl": "https://v12golf.com/products/v122411-bg05_m",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "ウェアや小物を中心に総額15万円以上の内容。",
+        "conditions": "数量限定。",
+        "receive": "1月5日から順次お届け。"
+      }
     },
     {
       "id": "v12golf-2027-womens",
@@ -7753,7 +9184,12 @@
       "brand": "V12 GOLF(ヴィ・トゥエルヴ)",
       "officialUrl": "https://v12golf.com/products/v122411-bg05_w",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "ウェアや小物を中心に総額15万円以上の内容。",
+        "conditions": "数量限定。",
+        "receive": "1月5日から順次お届け。"
+      }
     },
     {
       "id": "arigaen-2027-bridgestone-mens",
@@ -7775,7 +9211,10 @@
       "brand": "有賀園ゴルフ",
       "officialUrl": "https://www.a-golf.net/c/591/603/858",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "メンズゴルフウェアの5点セット。"
+      }
     },
     {
       "id": "arigaen-2027-fila-mens",
@@ -7797,7 +9236,10 @@
       "brand": "有賀園ゴルフ",
       "officialUrl": "https://www.a-golf.net/c/591/603/858",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "メンズゴルフウェアの6点セット。"
+      }
     },
     {
       "id": "ysroad-2027-pearlizumi",
@@ -7819,7 +9261,11 @@
       "brand": "ワイズロード",
       "officialUrl": "https://online.ysroad.co.jp/shop/l/lfukubukuro/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "冬物を含むサイクルウェアの福袋。",
+        "sizes": "A〜Eセットとサイズを選んで注文。"
+      }
     },
     {
       "id": "ysroad-2027-kapelmuur",
@@ -7841,7 +9287,11 @@
       "brand": "ワイズロード",
       "officialUrl": "https://online.ysroad.co.jp/shop/l/lfukubukuro/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "ジャケットや半袖ジャージなどのサイクルウェア福袋。",
+        "sizes": "色とサイズを選んで注文。"
+      }
     },
     {
       "id": "mobiful-2027-matsu",
@@ -7863,7 +9313,12 @@
       "brand": "モビフル",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000128.000030950.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "ボディ・ガラス・ライトまで手入れできる洗車用品セット。",
+        "receive": "送料無料。12月中旬頃から順次発送。"
+      },
+      "shipping": "送料無料"
     },
     {
       "id": "mobiful-2027-take",
@@ -7885,7 +9340,12 @@
       "brand": "モビフル",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000128.000030950.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "外装ケアに特化した洗車用品セット。",
+        "receive": "送料無料。12月中旬頃から順次発送。"
+      },
+      "shipping": "送料無料"
     },
     {
       "id": "mobiful-2027-ume",
@@ -7907,7 +9367,12 @@
       "brand": "モビフル",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000128.000030950.html",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "水を使わず車内を手入れできる用品セット。",
+        "receive": "送料無料。12月中旬頃から順次発送。"
+      },
+      "shipping": "送料無料"
     },
     {
       "id": "tsurigu-point-2027-eraberu-online",
@@ -7929,7 +9394,11 @@
       "brand": "釣具のポイント",
       "officialUrl": "https://www.point-official.shop/shop/pages/eraberu2027.aspx",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "中身の一部を自分で選べる釣具の福袋。",
+        "howToBuy": "ラインナップは会員ログイン後に表示。"
+      }
     },
     {
       "id": "tsurigu-point-2027-eraberu-store",
@@ -7951,7 +9420,13 @@
       "brand": "釣具のポイント",
       "officialUrl": "https://www.point-i.jp/shop_topics/3274407",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "リールやロッドなど中身の一部を選べる福袋を店頭で予約。",
+        "conditions": "キャンセル不可。"
+      },
+      "method": "予約",
+      "place": "店頭"
     },
     {
       "id": "tsurigu-point-2027-maker",
@@ -7973,7 +9448,11 @@
       "brand": "釣具のポイント",
       "officialUrl": "https://www.point-official.shop/shop/pages/maker2027.aspx",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "30以上の釣具メーカーの福袋。",
+        "conditions": "数量限定でなくなり次第終了。"
+      }
     },
     {
       "id": "tsurigu-point-2027-store",
@@ -7995,7 +9474,11 @@
       "brand": "釣具のポイント",
       "officialUrl": "https://www.point-i.jp/flyers/3284765",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "ラッキー抽選くじ付き。",
+        "conditions": "全店で数量限定販売。"
+      }
     },
     {
       "id": "kameya-tsurigu-2027-yoyaku",
@@ -8017,7 +9500,11 @@
       "brand": "かめや釣具",
       "officialUrl": "https://kameya-event.com/schedule/%E3%80%90%E5%85%A8%E5%BA%97%E3%80%91%E4%BA%88%E7%B4%84%E7%A6%8F%E8%A2%8B%E8%B2%A9%E5%A3%B22027/",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "howToBuy": "全店で実施する予約制の福袋。"
+      },
+      "method": "予約"
     },
     {
       "id": "casting-2027-order",
@@ -8039,7 +9526,11 @@
       "brand": "キャスティング",
       "officialUrl": "https://castingnet.jp/news/detail.php?no=268909",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "howToBuy": "店舗限定で受け付けるオーダー形式の福袋。"
+      },
+      "method": "予約"
     },
     {
       "id": "casting-2027-store",
@@ -8061,7 +9552,10 @@
       "brand": "キャスティング",
       "officialUrl": "https://castingnet.jp/news/detail.php?no=268909",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "各店舗が用意する福袋。内容は店舗ごとの案内を参照。"
+      }
     },
     {
       "id": "sundaymountain-2027-tnf-3",
@@ -8083,7 +9577,11 @@
       "brand": "SUNDAY MOUNTAIN(サンデーマウンテン)",
       "officialUrl": "https://www.sundaymountain.jp/c/brand/b_other/fukubukuro/f10029",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "アウターを含む4点以上、6万円以上相当。",
+        "receive": "12月末までに順次発送。"
+      }
     },
     {
       "id": "sundaymountain-2027-tnf-5",
@@ -8105,7 +9603,11 @@
       "brand": "SUNDAY MOUNTAIN(サンデーマウンテン)",
       "officialUrl": "https://www.sundaymountain.jp/c/brand/b_other/fukubukuro/f10030",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "ダウンか防水ジャケット入りの5点以上、10万円以上相当。",
+        "receive": "12月末までに順次発送。"
+      }
     },
     {
       "id": "sundaymountain-2027-patagonia-3",
@@ -8127,7 +9629,11 @@
       "brand": "SUNDAY MOUNTAIN(サンデーマウンテン)",
       "officialUrl": "https://www.sundaymountain.jp/c/brand/b_other/fukubukuro/f10020",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "patagonia製品を詰め合わせた店舗独自の福袋。",
+        "receive": "12月末までに順次発送。"
+      }
     },
     {
       "id": "sundaymountain-2027-patagonia-5",
@@ -8149,7 +9655,11 @@
       "brand": "SUNDAY MOUNTAIN(サンデーマウンテン)",
       "officialUrl": "https://www.sundaymountain.jp/c/brand/b_other/fukubukuro/f10022",
       "verifiedAt": "2026-12-11",
-      "resultTime": null
+      "resultTime": null,
+      "details": {
+        "items": "patagonia製品を詰め合わせた店舗独自の福袋。",
+        "receive": "12月末までに順次発送。"
+      }
     },
     {
       "id": "chums-fukubukuro-132",
@@ -8522,7 +10032,12 @@
       "category": "cosme",
       "brand": "uka",
       "officialUrl": "https://uka.co.jp/news/39942",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "スカルプクレンジング、スカルプ&ヘア用マスク、クロモジウォーターミスト、クロモジリセラム、ギフトバッグL。",
+        "howToBuy": "サロン・ストア限定。",
+        "conditions": "店頭予約不可。数量限定。"
+      }
     },
     {
       "id": "uka-2027-nail-hand",
@@ -8543,7 +10058,12 @@
       "category": "cosme",
       "brand": "uka",
       "officialUrl": "https://uka.co.jp/news/39942",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "ネイルオイル、ベターネイルセラム、ハンドウォッシュ、ハンドバーム、ギフトバッグL。",
+        "howToBuy": "サロン・ストア限定。",
+        "conditions": "店頭予約不可。数量限定。"
+      }
     },
     {
       "id": "uka-2027-scalp-hair",
@@ -8564,7 +10084,13 @@
       "category": "cosme",
       "brand": "uka",
       "officialUrl": "https://uka.co.jp/news/39942",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "選べるケンザン1点、スカルプクレンジング、クロモジリセラム、シャンプー400mL、コンディショナー400mL、エコバッグ。",
+        "howToBuy": "公式オンラインストア限定。",
+        "receive": "12/31一斉発送。"
+      },
+      "place": "ネット"
     },
     {
       "id": "uka-2027-body",
@@ -8585,7 +10111,13 @@
       "category": "cosme",
       "brand": "uka",
       "officialUrl": "https://uka.co.jp/news/39942",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "ボディ&フットバーム、バスソルト、ボディウォッシュ、モイスチャライジングジェル、プチューム ナイティナイト、エコバッグ。",
+        "howToBuy": "公式オンラインストア限定。",
+        "receive": "12/31一斉発送。"
+      },
+      "place": "ネット"
     },
     {
       "id": "uka-2027-nail",
@@ -8606,7 +10138,13 @@
       "category": "cosme",
       "brand": "uka",
       "officialUrl": "https://uka.co.jp/news/39942",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "ネイルオイル、カラーベースコート5色、ネイルカラーリムーバー、エコバッグ。",
+        "howToBuy": "公式オンラインストア限定。",
+        "receive": "12/31一斉発送。"
+      },
+      "place": "ネット"
     },
     {
       "id": "uka-2027-fragrance",
@@ -8627,7 +10165,13 @@
       "category": "cosme",
       "brand": "uka",
       "officialUrl": "https://uka.co.jp/news/39942",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "パフューム 7:15、パフューム 24:45、エコバッグ。",
+        "howToBuy": "公式オンラインストア限定。",
+        "receive": "12/31一斉発送。"
+      },
+      "place": "ネット"
     },
     {
       "id": "kvillage-meon-2027-body-care",
@@ -8648,7 +10192,13 @@
       "category": "cosme",
       "brand": "K Village Meon",
       "officialUrl": "https://meon-premier.gangnamdoll.jp/products/officialluckybox02",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "Aife バルトックスEMSマット、ANACISクリーム2種、TREATISコラーゲンマスク2枚、限定GIFTなど計9点。",
+        "howToBuy": "公式サイト限定。",
+        "conditions": "数量限定、なくなり次第終了。"
+      },
+      "place": "ネット"
     },
     {
       "id": "kvillage-meon-2027-pore-premium",
@@ -8669,7 +10219,13 @@
       "category": "cosme",
       "brand": "K Village Meon",
       "officialUrl": "https://meon-premier.gangnamdoll.jp/products/meon-2027luckybox04",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "大容量ダーマスキンピーリング、リセルキュアアンプル2箱、スピキュールクリーム、ALAバランスクリーム等計12点。",
+        "howToBuy": "公式サイト・楽天・Qoo10・Amazonで販売。",
+        "conditions": "数量限定、なくなり次第終了。"
+      },
+      "place": "ネット"
     },
     {
       "id": "comme-ca-ism-2027-kids-boys",
@@ -8690,7 +10246,15 @@
       "category": "kids",
       "brand": "コムサイズム",
       "officialUrl": "https://online.fivefoxes.co.jp/topics/fukubukuro-yokoku-261106",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "howToBuy": "公式オンラインストアで2026-11-13 10:00から予約受付。支払いはクレジットカードのみ。",
+        "conditions": "数量限定でなくなり次第終了。",
+        "receive": "お届けは2027年1月上旬(日時指定不可)。",
+        "sizes": "一部フリーサイズ商品を含む。"
+      },
+      "method": "予約",
+      "place": "ネット"
     },
     {
       "id": "comme-ca-ism-2027-kids-girls",
@@ -8711,7 +10275,14 @@
       "category": "kids",
       "brand": "コムサイズム",
       "officialUrl": "https://online.fivefoxes.co.jp/topics/fukubukuro-yokoku-261106",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "howToBuy": "公式オンラインストアで2026-11-13 10:00から予約受付。支払いはクレジットカードのみ。",
+        "conditions": "数量限定でなくなり次第終了。",
+        "receive": "お届けは2027年1月上旬(日時指定不可)。"
+      },
+      "method": "予約",
+      "place": "ネット"
     },
     {
       "id": "comme-ca-ism-2027-baby-boys",
@@ -8732,7 +10303,14 @@
       "category": "kids",
       "brand": "コムサイズム",
       "officialUrl": "https://online.fivefoxes.co.jp/topics/fukubukuro-yokoku-261106",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "howToBuy": "公式オンラインストアで2026-11-13 10:00から予約受付。支払いはクレジットカードのみ。",
+        "conditions": "数量限定でなくなり次第終了。",
+        "receive": "お届けは2027年1月上旬(日時指定不可)。"
+      },
+      "method": "予約",
+      "place": "ネット"
     },
     {
       "id": "comme-ca-ism-2027-baby-girls",
@@ -8753,7 +10331,14 @@
       "category": "kids",
       "brand": "コムサイズム",
       "officialUrl": "https://online.fivefoxes.co.jp/topics/fukubukuro-yokoku-261106",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "howToBuy": "公式オンラインストアで2026-11-13 10:00から予約受付。支払いはクレジットカードのみ。",
+        "conditions": "数量限定でなくなり次第終了。",
+        "receive": "お届けは2027年1月上旬(日時指定不可)。"
+      },
+      "method": "予約",
+      "place": "ネット"
     },
     {
       "id": "outdoor-shop-orange-2027-manastash",
@@ -8774,7 +10359,12 @@
       "category": "sports",
       "brand": "アウトドアショップ Orange",
       "officialUrl": "https://shop-orange.info/collections/happybag2027/products/1013-0144-hb",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "7〜9点入り。アウター(ダウン・ボア・フリース・レザー・コーチジャケット・ダウンベスト等)が必ず入り、他は衣類・小物・雑貨。",
+        "conditions": "中身・色は選べない。返品・交換・キャンセル不可。他商品との同時注文不可。店舗と在庫共有のため欠品時はキャンセルの場合あり。",
+        "receive": "3営業日以内発送予定。"
+      }
     },
     {
       "id": "tama-cat-2027-otoshidama",
@@ -8795,7 +10385,11 @@
       "category": "pet",
       "brand": "tama(たまのおねだり)",
       "officialUrl": "https://www.tamaone.jp/shop/g/g208663/",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "ドライフード9種(お試しサイズ含む)、ウェット・レトルト15種、ふりかけ・おやつ2種、サプリ1種。4箱に1つの割合で猫用ヤギミルクが当たる。",
+        "conditions": "数量限定。"
+      }
     },
     {
       "id": "cui-cui-2027-lucky-16500",
@@ -8816,7 +10410,14 @@
       "category": "fashion",
       "brand": "cui-cui(キュイキュイ)",
       "officialUrl": "https://cui-cui-onlineshop.com/8515/cui_luckybug",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "K10・ダイヤモンド・天然石などのジュエリー(約34,000円相当)。中身は開けてからのお楽しみで同価格帯でも一部異なる場合あり。",
+        "howToBuy": "公式オンラインは11/29〜、店舗は12/1〜予約受付。",
+        "conditions": "数量限定、なくなり次第終了。"
+      },
+      "method": "予約",
+      "place": "両方"
     },
     {
       "id": "cui-cui-2027-lucky-22000",
@@ -8837,7 +10438,14 @@
       "category": "fashion",
       "brand": "cui-cui(キュイキュイ)",
       "officialUrl": "https://cui-cui-onlineshop.com/8515/cui_luckybug",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "K10・ダイヤモンド・天然石などのジュエリー(約44,000〜50,000円相当)。中身は開けてからのお楽しみで同価格帯でも一部異なる場合あり。",
+        "howToBuy": "公式オンラインは11/29〜、店舗は12/1〜予約受付。",
+        "conditions": "数量限定、なくなり次第終了。"
+      },
+      "method": "予約",
+      "place": "両方"
     },
     {
       "id": "cui-cui-2027-lucky-33000",
@@ -8858,7 +10466,14 @@
       "category": "fashion",
       "brand": "cui-cui(キュイキュイ)",
       "officialUrl": "https://cui-cui-onlineshop.com/8515/cui_luckybug",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "K10・ダイヤモンド・天然石などのジュエリー(約78,000円相当)。中身は開けてからのお楽しみで同価格帯でも一部異なる場合あり。",
+        "howToBuy": "公式オンラインは11/29〜、店舗は12/1〜予約受付。",
+        "conditions": "数量限定、なくなり次第終了。"
+      },
+      "method": "予約",
+      "place": "両方"
     },
     {
       "id": "cui-cui-2027-lucky-55000",
@@ -8879,7 +10494,14 @@
       "category": "fashion",
       "brand": "cui-cui(キュイキュイ)",
       "officialUrl": "https://cui-cui-onlineshop.com/8515/cui_luckybug",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "K10・ダイヤモンド・天然石などのジュエリー(約130,000円相当)。中身は開けてからのお楽しみで同価格帯でも一部異なる場合あり。",
+        "howToBuy": "公式オンラインは11/29〜、店舗は12/1〜予約受付。",
+        "conditions": "数量限定、なくなり次第終了。"
+      },
+      "method": "予約",
+      "place": "両方"
     },
     {
       "id": "cui-cui-2027-lucky-110000",
@@ -8900,7 +10522,14 @@
       "category": "fashion",
       "brand": "cui-cui(キュイキュイ)",
       "officialUrl": "https://cui-cui-onlineshop.com/8515/cui_luckybug",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "K10・ダイヤモンド・天然石などのジュエリー(約240,000円相当)。中身は開けてからのお楽しみで同価格帯でも一部異なる場合あり。",
+        "howToBuy": "公式オンラインは11/29〜、店舗は12/1〜予約受付。",
+        "conditions": "数量限定、なくなり次第終了。"
+      },
+      "method": "予約",
+      "place": "両方"
     },
     {
       "id": "endless-mode-2027-yumebukuro",
@@ -8921,7 +10550,13 @@
       "category": "hobby",
       "brand": "ENDLESS MODE(エンドレスモード)",
       "officialUrl": "https://endlessmode.jp/ext/yumebukuro_2027.html",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "ビーズ・アクセサリーパーツ・アクセサリーやヘアアイテムの詰め合わせ。",
+        "howToBuy": "公式ECで個数限定の予約販売(12/15〜17)。事前予約で2つ以上同時購入20%OFF。"
+      },
+      "method": "予約",
+      "place": "ネット"
     },
     {
       "id": "map-design-gallery-2027-umbrella",
@@ -8942,7 +10577,13 @@
       "category": "other",
       "brand": "Map Design GALLERY(ゼンリン)",
       "officialUrl": "https://www.mapdesigngallery.com/blogs/pickup/luckybag2027",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "遮光率100%の晴雨兼用折りたたみ傘(5デザインから選択)を含む5点以上(総額9,350円相当)。福袋購入者に先着でオリジナルバッグ進呈。",
+        "howToBuy": "オンラインストア限定。",
+        "conditions": "数量限定でなくなり次第終了。"
+      },
+      "place": "ネット"
     },
     {
       "id": "thanko-2027-utsubukuro",
@@ -8963,7 +10604,14 @@
       "category": "digital",
       "brand": "サンコー",
       "officialUrl": "https://www.thanko.jp/view/item/000000004969",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "中身が分からない完全シークレット。3種のいずれも合計5点・約25,000円相当。",
+        "howToBuy": "公式サンコー通販サイトで予約受付中。",
+        "conditions": "数量限定、予定数に達し次第終了。返品・返金不可(不具合は交換)。"
+      },
+      "method": "予約",
+      "place": "ネット"
     },
     {
       "id": "thanko-2027-cafe-box",
@@ -8984,7 +10632,14 @@
       "category": "digital",
       "brand": "サンコー",
       "officialUrl": "https://www.thanko.jp/view/item/000000004968",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "コーヒーミル「ホーミル」・小型エスプレッソメーカー「ミニバリ」・ミルクフロッサー「ラテハグ」・コーヒーロースター「ロイジー」の4点(約50,000円相当)。",
+        "howToBuy": "公式サンコー通販サイトで予約受付中。",
+        "conditions": "数量限定、予定数に達し次第終了。返品・返金不可(不具合は交換)。"
+      },
+      "method": "予約",
+      "place": "ネット"
     },
     {
       "id": "thanko-2027-traveler-box",
@@ -9005,7 +10660,14 @@
       "category": "digital",
       "brand": "サンコー",
       "officialUrl": "https://www.thanko.jp/view/item/000000004967",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "目玉の「ボトルケトル」+コンパクト家電4点の計5点・約24,000円相当。",
+        "howToBuy": "公式サンコー通販サイトで予約受付中。",
+        "conditions": "数量限定、予定数に達し次第終了。返品・返金不可(不具合は交換)。"
+      },
+      "method": "予約",
+      "place": "ネット"
     },
     {
       "id": "thanko-2027-hitsuji-box",
@@ -9026,7 +10688,14 @@
       "category": "digital",
       "brand": "サンコー",
       "officialUrl": "https://www.thanko.jp/view/item/000000004966",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "公式ラインナップに掲載の福箱。",
+        "howToBuy": "公式サンコー通販サイトで予約受付中。",
+        "conditions": "数量限定、予定数に達し次第終了。返品・返金不可(不具合は交換)。"
+      },
+      "method": "予約",
+      "place": "ネット"
     },
     {
       "id": "thanko-2027-gourmet-box",
@@ -9047,7 +10716,14 @@
       "category": "digital",
       "brand": "サンコー",
       "officialUrl": "https://www.thanko.jp/view/item/000000004965",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "公式ラインナップに掲載の福箱。",
+        "howToBuy": "公式サンコー通販サイトで予約受付中。",
+        "conditions": "数量限定、予定数に達し次第終了。返品・返金不可(不具合は交換)。"
+      },
+      "method": "予約",
+      "place": "ネット"
     },
     {
       "id": "thanko-2027-gaming-box",
@@ -9068,7 +10744,14 @@
       "category": "digital",
       "brand": "サンコー",
       "officialUrl": "https://www.thanko.jp/view/item/000000004964",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "公式ラインナップに掲載の福箱。",
+        "howToBuy": "公式サンコー通販サイトで予約受付中。",
+        "conditions": "数量限定、予定数に達し次第終了。返品・返金不可(不具合は交換)。"
+      },
+      "method": "予約",
+      "place": "ネット"
     },
     {
       "id": "xreal-2027-wakuwaku",
@@ -9089,7 +10772,12 @@
       "category": "digital",
       "brand": "XREAL",
       "officialUrl": "https://jp.shop.xreal.com/71u60",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "xbx a01+に、Beam Pro/Hub/グッズ+USB-Cケーブルのいずれか(ランダム)を同梱。共通特典でオリジナルバッグ・チャーム。",
+        "conditions": "100個限定。選択不可、返品・交換・キャンセル不可(初期不良除く)。"
+      },
+      "limitTotal": 100
     },
     {
       "id": "ugreen-2027-a",
@@ -9110,7 +10798,12 @@
       "category": "digital",
       "brand": "UGREEN",
       "officialUrl": "https://item.rakuten.co.jp/ugreen-gear/26380/",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "10000mAh 45Wモバイルバッテリー・65W充電器・MagSafeスタンド・25Wワイヤレス充電器。",
+        "howToBuy": "UGREEN公式楽天市場店で販売。"
+      },
+      "place": "ネット"
     },
     {
       "id": "ugreen-2027-b",
@@ -9131,7 +10824,12 @@
       "category": "digital",
       "brand": "UGREEN",
       "officialUrl": "https://item.rakuten.co.jp/ugreen-gear/26379/",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "充電器・モバイルバッテリー・USB-C充電ケーブルのセット。",
+        "howToBuy": "UGREEN公式楽天市場店で販売。"
+      },
+      "place": "ネット"
     },
     {
       "id": "hamee-2027-salisty",
@@ -9152,7 +10850,15 @@
       "category": "digital",
       "brand": "Hamee",
       "officialUrl": "https://www.rakuten.ne.jp/gold/keitai/feature/2027fukubukuro/",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "salistyのケース・ショルダーポーチ・ミニウォレット・ストラップ(iPhone専用)。",
+        "howToBuy": "Hamee楽天市場店。2026-12-01から。",
+        "conditions": "なくなり次第終了。不良品以外の返品・交換不可。",
+        "receive": "送料無料。"
+      },
+      "place": "ネット",
+      "shipping": "送料無料"
     },
     {
       "id": "hamee-2027-neon",
@@ -9173,7 +10879,15 @@
       "category": "digital",
       "brand": "Hamee",
       "officialUrl": "https://www.rakuten.ne.jp/gold/keitai/feature/2027fukubukuro/",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "MagSafe対応iFaceクリアケース・カメラレンズカバー・ストラップ・USBタップ・Type-Cケーブル(iPhone専用)。",
+        "howToBuy": "Hamee楽天市場店。2026-12-01から。",
+        "conditions": "なくなり次第終了。不良品以外の返品・交換不可。",
+        "receive": "送料無料。"
+      },
+      "place": "ネット",
+      "shipping": "送料無料"
     },
     {
       "id": "hamee-2027-film-battery",
@@ -9194,7 +10908,15 @@
       "category": "digital",
       "brand": "Hamee",
       "officialUrl": "https://www.rakuten.ne.jp/gold/keitai/feature/2027fukubukuro/",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "iFace Look in Clearケース・5000mAhモバイルバッテリー・強化ガラス画面保護フィルム(iPhone専用)。",
+        "howToBuy": "Hamee楽天市場店。2026-12-01から。",
+        "conditions": "なくなり次第終了。不良品以外の返品・交換不可。",
+        "receive": "送料無料。"
+      },
+      "place": "ネット",
+      "shipping": "送料無料"
     },
     {
       "id": "hamee-2027-protect",
@@ -9215,7 +10937,15 @@
       "category": "digital",
       "brand": "Hamee",
       "officialUrl": "https://www.rakuten.ne.jp/gold/keitai/feature/2027fukubukuro/",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "iFace Reflection強化ガラスクリアケース・ブルーライトカット画面保護フィルム×2・カメラレンズプロテクター×2(iPhone専用)。",
+        "howToBuy": "Hamee楽天市場店。2026-12-01から。",
+        "conditions": "なくなり次第終了。不良品以外の返品・交換不可。",
+        "receive": "送料無料。"
+      },
+      "place": "ネット",
+      "shipping": "送料無料"
     },
     {
       "id": "hamee-2027-beblingaero",
@@ -9236,7 +10966,15 @@
       "category": "digital",
       "brand": "Hamee",
       "officialUrl": "https://www.rakuten.ne.jp/gold/keitai/feature/2027fukubukuro/",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "iFace BeBling Aero MagSafe対応ケース・グリップホルダー・ハンドストラップ・ストラップホルダー。",
+        "howToBuy": "Hamee楽天市場店。2026-12-01から。",
+        "conditions": "なくなり次第終了。不良品以外の返品・交換不可。",
+        "receive": "送料無料。"
+      },
+      "place": "ネット",
+      "shipping": "送料無料"
     },
     {
       "id": "hamee-2027-charm-strap",
@@ -9257,7 +10995,15 @@
       "category": "digital",
       "brand": "Hamee",
       "officialUrl": "https://www.rakuten.ne.jp/gold/keitai/feature/2027fukubukuro/",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "スマホアクセサリー4点セット。",
+        "howToBuy": "Hamee楽天市場店。2026-12-01から。",
+        "conditions": "なくなり次第終了。不良品以外の返品・交換不可。",
+        "receive": "送料無料。"
+      },
+      "place": "ネット",
+      "shipping": "送料無料"
     },
     {
       "id": "hiraboku-2027-kinka-pork",
@@ -9278,7 +11024,13 @@
       "category": "food",
       "brand": "平田牧場",
       "officialUrl": "https://www.hiraboku.com/category/K42_22/",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "金華豚の肉1.4kg入り(冷凍)。お年玉ポイント・ギフト付き。",
+        "conditions": "数量限定、完売次第終了。",
+        "receive": "送料無料。"
+      },
+      "shipping": "送料無料"
     },
     {
       "id": "hiraboku-2027-popular",
@@ -9299,7 +11051,13 @@
       "category": "food",
       "brand": "平田牧場",
       "officialUrl": "https://www.hiraboku.com/category/K42_22/",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "人気商品9種14点入り(冷凍)。お年玉ポイント・ギフト付き。",
+        "conditions": "数量限定で完売次第終了。",
+        "receive": "送料無料。"
+      },
+      "shipping": "送料無料"
     },
     {
       "id": "hiraboku-2027-pantry",
@@ -9320,7 +11078,14 @@
       "category": "food",
       "brand": "平田牧場",
       "officialUrl": "https://www.hiraboku.com/category/K42_22/",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "常温商品7種9点入り。",
+        "conditions": "数量限定(50セット)。完売次第終了。",
+        "receive": "送料無料。"
+      },
+      "limitTotal": 50,
+      "shipping": "送料無料"
     },
     {
       "id": "hiraboku-2027-collagen",
@@ -9341,7 +11106,14 @@
       "category": "food",
       "brand": "平田牧場",
       "officialUrl": "https://www.hiraboku.com/category/K42_22/",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "コラーゲンペプチド入り(常温)。",
+        "conditions": "数量限定(50セット)。完売次第終了。",
+        "receive": "送料無料。"
+      },
+      "limitTotal": 50,
+      "shipping": "送料無料"
     },
     {
       "id": "amano-foods-2027-a-set",
@@ -9362,7 +11134,13 @@
       "category": "food",
       "brand": "アマノフーズ",
       "officialUrl": "https://www.amanofd.jp/lp/fukubako/",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "おみそ汁・スープ・にゅうめん・丼の具・カレー・雑炊・シチュー計102食。",
+        "howToBuy": "先行応募は2026-12-07終了。通常販売は2027-01-04 13:00開始(1人3セットまで)。",
+        "conditions": "中身の指定不可。",
+        "receive": "送料負担あり無料。"
+      }
     },
     {
       "id": "amano-foods-2027-b-set",
@@ -9383,7 +11161,11 @@
       "category": "food",
       "brand": "アマノフーズ",
       "officialUrl": "https://www.amanofd.jp/lp/fukubako/",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "おみそ汁40食・金のだしおみそ汁10食・たまごスープ10食の計60食。",
+        "howToBuy": "先行応募は2026-12-07終了。通常販売は2027-01-04 13:00開始(1人3セットまで)。"
+      }
     },
     {
       "id": "amano-foods-2027-web-limited",
@@ -9404,7 +11186,12 @@
       "category": "food",
       "brand": "アマノフーズ",
       "officialUrl": "https://www.amanofd.jp/lp/fukubako/",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "おみそ汁10食・定番にゅうめん6食・雑炊4食の計20食。",
+        "conditions": "WEB限定。1人1セット。数量限定。"
+      },
+      "place": "ネット"
     },
     {
       "id": "calbee-2027-matsu",
@@ -9425,7 +11212,11 @@
       "category": "food",
       "brand": "カルビー",
       "officialUrl": "https://shop.calbee.jp/marche/shop/pages/lp-fukubako27.aspx",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "カルビー公式通販の福箱。21品目。3,000円以上購入で使える500円OFFクーポン付き(松3枚・竹2枚・梅1枚、1人1回まで)。",
+        "conditions": "なくなり次第終了。"
+      }
     },
     {
       "id": "calbee-2027-take",
@@ -9446,7 +11237,11 @@
       "category": "food",
       "brand": "カルビー",
       "officialUrl": "https://shop.calbee.jp/marche/shop/pages/lp-fukubako27.aspx",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "カルビー公式通販の福箱。12品目(松の内容に含まれる構成)。3,000円以上購入で使える500円OFFクーポン付き(松3枚・竹2枚・梅1枚、1人1回まで)。",
+        "conditions": "なくなり次第終了。"
+      }
     },
     {
       "id": "calbee-2027-ume",
@@ -9467,7 +11262,11 @@
       "category": "food",
       "brand": "カルビー",
       "officialUrl": "https://shop.calbee.jp/marche/shop/pages/lp-fukubako27.aspx",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "カルビー公式通販の福箱。9品目(ピザポテト等の期間限定品を除く構成)。3,000円以上購入で使える500円OFFクーポン付き(松3枚・竹2枚・梅1枚、1人1回まで)。",
+        "conditions": "なくなり次第終了。"
+      }
     },
     {
       "id": "mikuniya-zengoro-2027-charaku",
@@ -9488,7 +11287,12 @@
       "category": "food",
       "brand": "三國屋善五郎",
       "officialUrl": "https://www.mikuniyazengoro.com/c/campaign/happy-bag",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "一煎分ティーバッグ「茶楽」詰め合わせ全16点。",
+        "receive": "発送は12月23日から。5,400円以上で送料無料。"
+      },
+      "shipping": "5,400円以上で送料無料"
     },
     {
       "id": "mikuniya-zengoro-2027-variety3000",
@@ -9509,7 +11313,12 @@
       "category": "food",
       "brand": "三國屋善五郎",
       "officialUrl": "https://www.mikuniyazengoro.com/c/campaign/happy-bag",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "「式部の香り」と福袋限定茶を含む全7種(日本茶・紅茶・中国茶・健康茶)。",
+        "receive": "発送は12月23日から。5,400円以上で送料無料。"
+      },
+      "shipping": "5,400円以上で送料無料"
     },
     {
       "id": "mikuniya-zengoro-2027-nihoncha5000",
@@ -9530,7 +11339,12 @@
       "category": "food",
       "brand": "三國屋善五郎",
       "officialUrl": "https://www.mikuniyazengoro.com/c/campaign/happy-bag",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "煎茶・玄米茶・ほうじ茶・雁ヶ音などの全8種。",
+        "receive": "発送は12月23日から。5,400円以上で送料無料。"
+      },
+      "shipping": "5,400円以上で送料無料"
     },
     {
       "id": "mikuniya-zengoro-2027-nihoncha10000",
@@ -9551,7 +11365,12 @@
       "category": "food",
       "brand": "三國屋善五郎",
       "officialUrl": "https://www.mikuniyazengoro.com/c/campaign/happy-bag",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "8産地の煎茶・玉露・雁ヶ音・ほうじ茶・抹茶など全15種。",
+        "receive": "送料無料。発送は12月23日から。5,400円以上で送料無料。"
+      },
+      "shipping": "送料無料、5,400円以上で送料無料"
     },
     {
       "id": "mikuniya-zengoro-2027-kyo-fukubako",
@@ -9572,7 +11391,14 @@
       "category": "food",
       "brand": "三國屋善五郎",
       "officialUrl": "https://www.mikuniyazengoro.com/c/campaign/happy-bag",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "京都府産茶を茶箱に詰めた全8種。",
+        "howToBuy": "オンラインショップ限定。",
+        "receive": "送料無料。発送は12月23日から。5,400円以上で送料無料。"
+      },
+      "place": "ネット",
+      "shipping": "送料無料、5,400円以上で送料無料"
     },
     {
       "id": "hf-belx-2027-30000",
@@ -9593,7 +11419,15 @@
       "category": "food",
       "brand": "H&F BELX",
       "officialUrl": "https://hfbelx.com/c/all/campaign_event/happybag2027",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "相当額47,658円。",
+        "howToBuy": "オンライン予約11/20~12/25。通常販売12/26~1/15。",
+        "conditions": "ネット限定。内容指定・返品不可。",
+        "receive": "予約分は12/14から順次発送。"
+      },
+      "method": "予約",
+      "place": "ネット"
     },
     {
       "id": "hf-belx-2027-20000",
@@ -9614,7 +11448,15 @@
       "category": "food",
       "brand": "H&F BELX",
       "officialUrl": "https://hfbelx.com/c/all/campaign_event/happybag2027",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "相当額26,088円。",
+        "howToBuy": "オンライン予約11/20~12/25。通常販売12/26~1/15。",
+        "conditions": "ネット限定。内容指定・返品不可。",
+        "receive": "予約分は12/14から順次発送。"
+      },
+      "method": "予約",
+      "place": "ネット"
     },
     {
       "id": "hf-belx-2027-juni-fuku",
@@ -9635,7 +11477,15 @@
       "category": "food",
       "brand": "H&F BELX",
       "officialUrl": "https://hfbelx.com/c/all/campaign_event/happybag2027",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "相当額16,010円。",
+        "howToBuy": "12/13までの予約でルイボスマルチバームのプレゼント。オンライン予約11/20~12/25。通常販売12/26~1/15。",
+        "conditions": "内容指定・返品不可。",
+        "receive": "予約分は12/14から順次発送。"
+      },
+      "method": "予約",
+      "place": "ネット"
     },
     {
       "id": "hf-belx-2027-matsu",
@@ -9656,7 +11506,15 @@
       "category": "food",
       "brand": "H&F BELX",
       "officialUrl": "https://hfbelx.com/c/all/campaign_event/happybag2027",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "相当額7,560円。",
+        "howToBuy": "オンライン予約11/20~12/25。通常販売12/26~1/15。",
+        "conditions": "内容指定・返品不可。",
+        "receive": "予約分は12/14から順次発送。"
+      },
+      "method": "予約",
+      "place": "ネット"
     },
     {
       "id": "hf-belx-2027-take",
@@ -9677,7 +11535,15 @@
       "category": "food",
       "brand": "H&F BELX",
       "officialUrl": "https://hfbelx.com/c/all/campaign_event/happybag2027",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "相当額4,440円。",
+        "howToBuy": "オンライン予約11/20~12/25。通常販売12/26~1/15。",
+        "conditions": "内容指定・返品不可。",
+        "receive": "予約分は12/14から順次発送。"
+      },
+      "method": "予約",
+      "place": "ネット"
     },
     {
       "id": "hf-belx-2027-ume",
@@ -9698,7 +11564,15 @@
       "category": "food",
       "brand": "H&F BELX",
       "officialUrl": "https://hfbelx.com/c/all/campaign_event/happybag2027",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "相当額2,760円。",
+        "howToBuy": "オンライン予約11/20~12/25。通常販売12/26~1/15。",
+        "conditions": "内容指定・返品不可。",
+        "receive": "メール便。予約分は12/14から順次発送。"
+      },
+      "method": "予約",
+      "place": "ネット"
     },
     {
       "id": "tirol-choco-2027-big",
@@ -9719,7 +11593,12 @@
       "category": "food",
       "brand": "チロルチョコ",
       "officialUrl": "https://shop.tirol-choco.com/pages/20261130happybag2027_cp",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "オリジナルトートバッグ、もちチョコ3箱、チロテイン3種、バラエティパック2種、500円OFFクーポン2枚。",
+        "conditions": "1人3個まで。なくなり次第終了。",
+        "receive": "12/18から順次発送。"
+      }
     },
     {
       "id": "tirol-choco-2027-mini",
@@ -9740,7 +11619,12 @@
       "category": "food",
       "brand": "チロルチョコ",
       "officialUrl": "https://shop.tirol-choco.com/pages/20261130happybag2027_cp",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "オリジナルポーチ、ミルク・冬ミルクチョコ、チロテイン3種、バラエティパック、500円OFFクーポン2枚。",
+        "conditions": "1人3個まで。なくなり次第終了。",
+        "receive": "12/18から順次発送。"
+      }
     },
     {
       "id": "shiraki-kajuen-2027-take",
@@ -9761,7 +11645,15 @@
       "category": "food",
       "brand": "白木果樹園",
       "officialUrl": "https://buntan.com/c/ivent/newyear",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "土佐文旦を中心に旬の柑橘と高知の特産品。",
+        "howToBuy": "予約のみ。",
+        "conditions": "数量限定。",
+        "receive": "送料無料。発送は2027-01-06~13。"
+      },
+      "method": "予約",
+      "shipping": "送料無料"
     },
     {
       "id": "shiraki-kajuen-2027-matsu",
@@ -9782,7 +11674,15 @@
       "category": "food",
       "brand": "白木果樹園",
       "officialUrl": "https://buntan.com/c/ivent/newyear",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "土佐文旦を中心に旬の柑橘と高知の特産品。",
+        "howToBuy": "予約のみ。",
+        "conditions": "数量限定。",
+        "receive": "送料無料。発送は2027-01-06~13。"
+      },
+      "method": "予約",
+      "shipping": "送料無料"
     },
     {
       "id": "yamamotonori-2027-fukubako",
@@ -9803,7 +11703,12 @@
       "category": "food",
       "brand": "山本海苔店",
       "officialUrl": "https://www.yamamotonori-shop.jp/c/osusume/Z49058",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "焼海苔を中心に味付海苔・海苔茶漬け・みそ汁入り(約15,050円相当)。",
+        "conditions": "数量限定。",
+        "receive": "お届けは2027-01-01指定不可(1/4・1/5不可)。"
+      }
     },
     {
       "id": "miel-mie-2027-honey-tabekurabe",
@@ -9824,7 +11729,13 @@
       "category": "food",
       "brand": "ミールミィ",
       "officialUrl": "https://miel-mie.com/c/product-category/luckybag2027",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "はちみつの食べ比べ。",
+        "howToBuy": "予約商品。",
+        "receive": "2027-01-05以降順次発送。"
+      },
+      "method": "予約"
     },
     {
       "id": "miel-mie-2027-honey-tappuri",
@@ -9845,7 +11756,13 @@
       "category": "food",
       "brand": "ミールミィ",
       "officialUrl": "https://miel-mie.com/c/product-category/luckybag2027",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "はちみつ詰め合わせ。",
+        "howToBuy": "予約商品。",
+        "receive": "2027-01-05以降順次発送。"
+      },
+      "method": "予約"
     },
     {
       "id": "miel-mie-2027-mead-start",
@@ -9866,7 +11783,13 @@
       "category": "food",
       "brand": "ミールミィ",
       "officialUrl": "https://miel-mie.com/c/product-category/luckybag2027",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "京都蜂蜜酒醸造所のミード250ml×3本。",
+        "howToBuy": "予約商品。",
+        "receive": "2027-01-05以降順次発送。"
+      },
+      "method": "予約"
     },
     {
       "id": "miel-mie-2027-mead-numa",
@@ -9887,7 +11810,13 @@
       "category": "food",
       "brand": "ミールミィ",
       "officialUrl": "https://miel-mie.com/c/product-category/luckybag2027",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "ミード250ml×6本。",
+        "howToBuy": "予約商品。",
+        "receive": "2027-01-05以降順次発送。"
+      },
+      "method": "予約"
     },
     {
       "id": "miel-mie-2027-mead-popular",
@@ -9908,7 +11837,13 @@
       "category": "food",
       "brand": "ミールミィ",
       "officialUrl": "https://miel-mie.com/c/product-category/luckybag2027",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "ミード500ml×4本、トートバッグ付。",
+        "howToBuy": "予約商品。",
+        "receive": "2027-01-05以降順次発送。"
+      },
+      "method": "予約"
     },
     {
       "id": "miel-mie-2027-mead-tappuri",
@@ -9929,7 +11864,13 @@
       "category": "food",
       "brand": "ミールミィ",
       "officialUrl": "https://miel-mie.com/c/product-category/luckybag2027",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "ミード500ml×6本、トートバッグ付。",
+        "howToBuy": "予約商品。",
+        "receive": "2027-01-05以降順次発送。"
+      },
+      "method": "予約"
     },
     {
       "id": "thanko-2027-gaming-pc",
@@ -9950,7 +11891,14 @@
       "category": "digital",
       "brand": "サンコー",
       "officialUrl": "https://www.thanko.jp/view/item/000000004964",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "5点・約31,000円相当。目玉は「クランプ式CPU吊り下げホルダー」、ほかPCゲーマー向けアイテム4点(残りはお楽しみ)。",
+        "howToBuy": "予約商品。",
+        "conditions": "予定数に達し次第終了、返品不可(不具合時のみ交換)。",
+        "receive": "12月16日頃から順次出荷。"
+      },
+      "method": "予約"
     },
     {
       "id": "thanko-2027-gaming-switch2",
@@ -9971,14 +11919,21 @@
       "category": "digital",
       "brand": "サンコー",
       "officialUrl": "https://www.thanko.jp/view/item/000000004964",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "6点・約24,000円相当。目玉は「ジャストフィット SW2守るッチ(グレー)」、ほかSwitch2関連アイテム5点。",
+        "howToBuy": "予約商品。",
+        "conditions": "予定数に達し次第終了、返品不可(不具合時のみ交換)。",
+        "receive": "12月16日頃から順次出荷。"
+      },
+      "method": "予約"
     },
     {
       "id": "hapins-2027-fukufuku-nyanko",
       "companyId": "hapins",
       "name": "ふくふくにゃんこ 2027年福袋",
       "price": 5500,
-      "contents": "丈夫なトートバッグ+カラビナポーチ、ブランケット+アームウォーマー、アクリルステッカー8枚、ミニ収納ボックス+折りたたみシリコン容器のセット(公式ページ記載)。",
+      "contents": "丈夫なトートバッグ+カラビナポーチ、ブランケット+アームウォーマー、アクリルステッカー8枚、ミニ収納ボックス+折りたたみシリコン容器のセット。",
       "channel": "ネット",
       "startAt": "2026-11-06",
       "startTime": "17:00",
@@ -9992,14 +11947,17 @@
       "category": "hobby",
       "brand": "HAPiNS(ハピンズ)",
       "officialUrl": "https://www.hapins-online.com/pages/happy-bag-2027",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "丈夫なトートバッグ+カラビナポーチ、ブランケット+アームウォーマー、アクリルステッカー8枚、ミニ収納ボックス+折りたたみシリコン容器のセット。"
+      }
     },
     {
       "id": "hapins-2027-hannari-tofu",
       "companyId": "hapins",
       "name": "はんなり豆腐 2027年福袋",
       "price": null,
-      "contents": "50cm抱き枕、タペストリー+クリアファイル、マスコット+ミニクッション+ラバーストラップのデザインBOX入り7点セット(公式ページ記載)。",
+      "contents": "50cm抱き枕、タペストリー+クリアファイル、マスコット+ミニクッション+ラバーストラップのデザインBOX入り7点セット。",
       "channel": "ネット",
       "startAt": null,
       "startTime": null,
@@ -10013,7 +11971,10 @@
       "category": "hobby",
       "brand": "HAPiNS(ハピンズ)",
       "officialUrl": "https://www.hapins-online.com/pages/happy-bag-2027",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "50cm抱き枕、タペストリー+クリアファイル、マスコット+ミニクッション+ラバーストラップのデザインBOX入り7点セット。"
+      }
     },
     {
       "id": "big-echo-2027-bigsmile",
@@ -10027,14 +11988,21 @@
       "endAt": "2026-12-16",
       "endTime": "23:59",
       "resultAt": null,
-      "saleAt": null,
+      "saleAt": "2026-12-30",
       "saleTime": null,
       "payBy": null,
       "kind": "product",
       "category": "hobby",
       "brand": "カラオケ BIG ECHO(ビッグエコー)",
       "officialUrl": "https://big-echo.jp/campaign/fukubukuro2027/",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "年間カラオケパスポート(2027/1/1~12/31)、フードクーポン計17枚(クランチポテト・たこ焼き・ソース焼きそば・チョコレートパフェ)、60分室料無料サービス券、BRUNOコラボニットバッグ・豆皿。",
+        "howToBuy": "数量限定のWeb販売で無くなり次第終了。決済はクレジットカードまたはPayPay。",
+        "receive": "受取は2026/12/30~2027/1/11に指定店舗(発送なし)。"
+      },
+      "receiveEndAt": "2027-01-11",
+      "place": "ネット"
     },
     {
       "id": "hyatt-regency-yokohama-2027-lunch",
@@ -10055,7 +12023,13 @@
       "category": "other",
       "brand": "ハイアット リージェンシー 横浜",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000073.000053527.html",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "ミラノグリルのマーレコース、ザ・ユニオンバー&ラウンジのアフタヌーンティー、ハーバーキッチンのランチビュッフェ(+ワイン)から1つ選べるペア利用。",
+        "howToBuy": "事前決済で2026/11/1から受付、店頭(MARKET)でも販売。",
+        "conditions": "売り切れ次第終了。"
+      },
+      "limitTotal": 50
     },
     {
       "id": "hyatt-regency-yokohama-2027-dinner",
@@ -10076,7 +12050,13 @@
       "category": "other",
       "brand": "ハイアット リージェンシー 横浜",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000073.000053527.html",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "ミラノグリルのスカラコースペア+ワインペアリング(相当額44,000円)。",
+        "howToBuy": "事前決済で2026/11/1から受付、店頭(MARKET)でも販売。",
+        "conditions": "売り切れ次第終了。"
+      },
+      "limitTotal": 20
     },
     {
       "id": "hyatt-regency-yokohama-2027-premium",
@@ -10097,7 +12077,13 @@
       "category": "other",
       "brand": "ハイアット リージェンシー 横浜",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000000073.000053527.html",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "シティービューツインルーム宿泊(朝食付き)+ミラノコースペア+ワインペアリング(相当額92,000円)。",
+        "howToBuy": "事前決済で2026/11/1から受付、店頭(MARKET)でも販売。",
+        "conditions": "売り切れ次第終了。"
+      },
+      "limitTotal": 5
     },
     {
       "id": "parkfront-hotel-usj-2027-otoshidama",
@@ -10118,7 +12104,14 @@
       "category": "other",
       "brand": "ホテル・ザ・パークフロント ユニバーサル・スタジオ・ジャパン",
       "officialUrl": "https://parkfront-hotel.com/news/271437",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "宿泊券や館内利用券が当たるくじ引き特典(1滞在1人1回)と、ホテルオリジナル折りたたみボストンバッグ入り福袋(1滞在1人1つ)が付く宿泊プラン。",
+        "howToBuy": "ファンクラブ先行10/27、一般販売10/30開始。",
+        "conditions": "添い寝の子どもは福袋対象外。",
+        "receive": "宿泊期間2027/1/1~1/31。",
+        "sizes": "食事なし/朝食付きの2種。"
+      }
     },
     {
       "id": "mieux-forest-2027-fukubukuro-plan",
@@ -10139,7 +12132,12 @@
       "category": "other",
       "brand": "ミューの森",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000001402.000060567.html",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "夕食・朝食付きで、チーズフォンデュプランまたは洋風おでんプランから選択(食事は2人前固定)。",
+        "prices": "1泊1室20,270円(全部屋同料金)。定員4~6名、ソファーベッドは別途3,000円。",
+        "receive": "宿泊は2027/1/3~2/28チェックイン。"
+      }
     },
     {
       "id": "hotel-oriental-express-kagoshima-2027-fukubiki",
@@ -10160,7 +12158,15 @@
       "category": "other",
       "brand": "ホテル オリエンタル エクスプレス 鹿児島天文館",
       "officialUrl": "https://prtimes.jp/main/html/rd/p/000002223.000016207.html",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "details": {
+        "items": "ハズレなしのふくびき。ペア宿泊券が必ず当たる(例:桜島VIEWジュニアスイート朝食付き+SOLID BARのパルフェ等)。",
+        "howToBuy": "2027/1/1 9:00からホテル2階ロビーで販売。",
+        "conditions": "限定10本、1人1回限り。なくなり次第終了。宿泊券は2027/6/30まで利用可。"
+      },
+      "limitTotal": 10,
+      "place": "店頭",
+      "voucherExpiresAt": "2027-06-30"
     }
   ]
 }
