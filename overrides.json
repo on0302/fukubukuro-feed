@@ -243,7 +243,10 @@
     },
     "kamogawa-2027-鴨川シーワールド2027年(館内ショップ販売)": {
       "verifiedAt": "2026-12-06",
-      "sourceFingerprint": "c053145f4eefda78"
+      "sourceFingerprint": "c053145f4eefda78",
+      "set": {
+        "startAt": "2026-12-10"
+      }
     },
     "tullys-2027-2027happybag10,000円": {
       "verifiedAt": "2026-12-06",
