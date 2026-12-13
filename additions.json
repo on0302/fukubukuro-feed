@@ -3190,10 +3190,10 @@
       "companyId": "shokz",
       "name": "Shokz 福袋 2027",
       "price": 29880,
-      "contents": "OpenDots ONE 1台に、対象モデルからランダムでもう1台が入るイヤホン2台セット。数量限定。",
+      "contents": "OpenDots ONE 1台に、対象モデルからランダムでもう1台が入るイヤホン2台セット。数量限定。会員は12/15 23:00から先行販売。",
       "channel": "ネット",
       "startAt": "2026-12-16",
-      "startTime": null,
+      "startTime": "00:00",
       "endAt": "2026-12-22",
       "endTime": null,
       "resultAt": null,
@@ -3208,7 +3208,7 @@
       "resultTime": null,
       "details": {
         "items": "OpenDots ONE 1台に、対象モデルからランダムでもう1台が入るイヤホン2台セット。",
-        "conditions": "数量限定。"
+        "conditions": "数量限定。会員は12/15 23:00から先行販売。"
       }
     },
     {
@@ -12193,6 +12193,60 @@
       "limitTotal": 10,
       "place": "店頭",
       "voucherExpiresAt": "2027-06-30"
+    },
+    {
+      "id": "wendys-2027-otanoshimi-a",
+      "companyId": "wendys",
+      "name": "おたのしみ袋2027 Aセット",
+      "price": 3000,
+      "contents": "商品無料券7枚(最大3,240円相当)と、おもちゃ3点(電動キューブバブル ダイナソー、レーザーガン ノヴァDX、もっちりパンケーキスクイーズ(4種ランダム))。対象の28店舗のみで販売。数量限定。無料券は2027/3/31まで(競馬場店は対象外)。",
+      "channel": "店頭",
+      "startAt": "2026-12-18",
+      "startTime": "10:00",
+      "endAt": null,
+      "endTime": null,
+      "resultAt": null,
+      "saleAt": null,
+      "saleTime": null,
+      "payBy": null,
+      "kind": "product",
+      "category": "restaurant",
+      "brand": "ウェンディーズ・ファーストキッチン",
+      "officialUrl": "https://www.ssnp.co.jp/foodservice/715883/",
+      "verifiedAt": "2026-12-13",
+      "place": "店頭",
+      "voucherExpiresAt": "2027-03-31",
+      "details": {
+        "items": "商品無料券7枚(最大3,240円相当)と、おもちゃ3点(電動キューブバブル ダイナソー、レーザーガン ノヴァDX、もっちりパンケーキスクイーズ(4種ランダム))。",
+        "conditions": "対象の28店舗のみで販売。数量限定。無料券は2027/3/31まで(競馬場店は対象外)。"
+      }
+    },
+    {
+      "id": "wendys-2027-otanoshimi-b",
+      "companyId": "wendys",
+      "name": "おたのしみ袋2027 Bセット",
+      "price": 3000,
+      "contents": "商品無料券7枚(最大3,240円相当)と、おもちゃ3点(電動キューブバブル くじら、メタリックフライボール、もっちりパンケーキスクイーズ(4種ランダム))。対象の28店舗のみで販売。数量限定。無料券は2027/3/31まで(競馬場店は対象外)。",
+      "channel": "店頭",
+      "startAt": "2026-12-18",
+      "startTime": "10:00",
+      "endAt": null,
+      "endTime": null,
+      "resultAt": null,
+      "saleAt": null,
+      "saleTime": null,
+      "payBy": null,
+      "kind": "product",
+      "category": "restaurant",
+      "brand": "ウェンディーズ・ファーストキッチン",
+      "officialUrl": "https://www.ssnp.co.jp/foodservice/715883/",
+      "verifiedAt": "2026-12-13",
+      "place": "店頭",
+      "voucherExpiresAt": "2027-03-31",
+      "details": {
+        "items": "商品無料券7枚(最大3,240円相当)と、おもちゃ3点(電動キューブバブル くじら、メタリックフライボール、もっちりパンケーキスクイーズ(4種ランダム))。",
+        "conditions": "対象の28店舗のみで販売。数量限定。無料券は2027/3/31まで(競馬場店は対象外)。"
+      }
     }
   ]
 }
