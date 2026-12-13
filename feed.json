@@ -1,7 +1,7 @@
 {
  "version": 1,
  "season": 2027,
- "generatedAt": "2026-12-13T15:00:18+09:00",
+ "generatedAt": "2026-12-13T16:00:01+09:00",
  "nextUrl": null,
  "companies": [
   {
@@ -22052,7 +22052,7 @@
    "verifiedAt": "2026-12-11",
    "details": {
     "items": "冷凍食品6品、保冷バッグ、300円クーポン。",
-    "howToBuy": "直営店で予約し。",
+    "howToBuy": "直営店で予約",
     "receive": "12/26〜1/5に受け取り。"
    },
    "receiveEndAt": "2027-01-05",
@@ -22111,7 +22111,7 @@
    "verifiedAt": "2026-12-11",
    "details": {
     "items": "マジカルチョコリングとチーズフランス、1,800円分クーポン付きカレンダー。",
-    "howToBuy": "WEB予約し。",
+    "howToBuy": "WEB予約",
     "receive": "12/26以降に店舗で受け取り。"
    },
    "method": "予約",
@@ -25403,7 +25403,7 @@
    "verifiedAt": "2026-12-11",
    "details": {
     "items": "生麺5種、スープ5種、チャーシュー、買物券3000円分。",
-    "howToBuy": "店頭か電話で予約し。",
+    "howToBuy": "店頭か電話で予約",
     "conditions": "300セット限定。",
     "receive": "店頭受け取り（1/2〜1/7）。"
    },
@@ -27250,7 +27250,7 @@
    "verifiedAt": "2026-12-11",
    "details": {
     "items": "22,000円以上相当のフレグランス雑貨。",
-    "howToBuy": "店頭で前払い予約し。",
+    "howToBuy": "店頭で前払い予約",
     "receive": "1月6日〜31日に受け取り。"
    },
    "receiveEndAt": "2027-01-31",
