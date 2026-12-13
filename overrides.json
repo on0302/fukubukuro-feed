@@ -359,11 +359,17 @@
     },
     "ucc-2027-コーヒー2027cafe@home75個入り": {
       "verifiedAt": "2026-12-11",
-      "sourceFingerprint": "7fe850caa7fb75d3"
+      "sourceFingerprint": "7fe850caa7fb75d3",
+      "set": {
+        "endAt": "2026-12-12"
+      }
     },
     "ucc-2027-コーヒー2027cafe@home300個入り": {
       "verifiedAt": "2026-12-11",
-      "sourceFingerprint": "12ec2ede6f722083"
+      "sourceFingerprint": "12ec2ede6f722083",
+      "set": {
+        "endAt": "2026-12-12"
+      }
     },
     "sanrio-2027-サンリオ": {
       "verifiedAt": "2026-12-11",
