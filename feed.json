@@ -1,7 +1,7 @@
 {
  "version": 1,
  "season": 2027,
- "generatedAt": "2026-12-14T00:00:29+09:00",
+ "generatedAt": "2026-12-14T15:00:24+09:00",
  "nextUrl": null,
  "companies": [
   {
@@ -17467,7 +17467,7 @@
    "companyId": "mos",
    "name": "【福袋】ライスバーガー9個、ポテト2袋、トートバッグ付",
    "price": 7040,
-   "contents": "ライスバーガー9個、ポテト2袋、トートバッグ",
+   "contents": "ライスバーガー9個、ポテト2袋、トートバッグ付",
    "channel": "ネット",
    "startAt": null,
    "startTime": null,
@@ -21275,7 +21275,7 @@
    "companyId": "mos",
    "name": "【福袋】ライスバーガー16個セット",
    "price": 7770,
-   "contents": "ライスバーガー16個",
+   "contents": "ライスバーガー16個セット",
    "channel": "ネット",
    "startAt": null,
    "startTime": null,
