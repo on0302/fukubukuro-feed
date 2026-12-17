@@ -1,7 +1,7 @@
 {
  "version": 1,
  "season": 2027,
- "generatedAt": "2026-12-15T18:00:25+09:00",
+ "generatedAt": "2026-12-17T12:00:26+09:00",
  "nextUrl": null,
  "companies": [
   {
@@ -17481,7 +17481,7 @@
    "category": "restaurant",
    "brand": null,
    "officialUrl": "https://www.mos.jp/",
-   "verifiedAt": "2026-12-15"
+   "verifiedAt": "2026-12-17"
   },
   {
    "id": "nojima-2027-ノジマオンライン2027年新春no.1運だめし!ゲーム・おもちゃ特典",
@@ -21275,7 +21275,7 @@
    "companyId": "mos",
    "name": "【福袋】ライスバーガー16個セット",
    "price": 7770,
-   "contents": "ライスバーガー16個",
+   "contents": "ライスバーガー16個セット",
    "channel": "ネット",
    "startAt": null,
    "startTime": null,
@@ -21289,7 +21289,7 @@
    "category": "restaurant",
    "brand": null,
    "officialUrl": "https://www.mos.jp/",
-   "verifiedAt": "2026-12-15"
+   "verifiedAt": "2026-12-17"
   },
   {
    "id": "hamazushi-2027-shirotan",
