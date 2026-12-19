@@ -1,7 +1,7 @@
 {
  "version": 1,
  "season": 2027,
- "generatedAt": "2026-12-19T21:00:23+09:00",
+ "generatedAt": "2026-12-20T03:00:22+09:00",
  "nextUrl": null,
  "companies": [
   {
@@ -21317,7 +21317,7 @@
    "companyId": "mos",
    "name": "【福袋】ライスバーガー16個セット※送料無料",
    "price": 7770,
-   "contents": "ライスバーガー16個セット",
+   "contents": "ライスバーガー16個",
    "channel": "ネット",
    "startAt": null,
    "startTime": null,
@@ -21331,14 +21331,14 @@
    "category": "restaurant",
    "brand": null,
    "officialUrl": "https://www.mos.jp/",
-   "verifiedAt": "2026-12-19"
+   "verifiedAt": "2026-12-20"
   },
   {
    "id": "mos-2027-【】ライスバーガー9個、ポテト2袋、トートバッグ付※送料無料",
    "companyId": "mos",
    "name": "【福袋】ライスバーガー9個、ポテト2袋、トートバッグ付※送料無料",
    "price": 7040,
-   "contents": "ライスバーガー9個、ポテト2袋、トートバッグ付",
+   "contents": "ライスバーガー9個、ポテト2袋、トートバッグ",
    "channel": "ネット",
    "startAt": null,
    "startTime": null,
@@ -21352,7 +21352,7 @@
    "category": "restaurant",
    "brand": null,
    "officialUrl": "https://www.mos.jp/",
-   "verifiedAt": "2026-12-19"
+   "verifiedAt": "2026-12-20"
   },
   {
    "id": "mos-2027-【】ライスバーガーおまかせ16個※送料無料",
@@ -21373,7 +21373,7 @@
    "category": "restaurant",
    "brand": null,
    "officialUrl": "https://www.mos.jp/",
-   "verifiedAt": "2026-12-19"
+   "verifiedAt": "2026-12-20"
   },
   {
    "id": "hamazushi-2027-shirotan",
