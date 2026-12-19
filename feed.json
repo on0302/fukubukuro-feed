@@ -1,7 +1,7 @@
 {
  "version": 1,
  "season": 2027,
- "generatedAt": "2026-12-19T13:00:02+09:00",
+ "generatedAt": "2026-12-19T21:00:23+09:00",
  "nextUrl": null,
  "companies": [
   {
@@ -21338,7 +21338,28 @@
    "companyId": "mos",
    "name": "【福袋】ライスバーガー9個、ポテト2袋、トートバッグ付※送料無料",
    "price": 7040,
-   "contents": "ライスバーガー9個、ポテト2袋、トートバッグ",
+   "contents": "ライスバーガー9個、ポテト2袋、トートバッグ付",
+   "channel": "ネット",
+   "startAt": null,
+   "startTime": null,
+   "endAt": null,
+   "endTime": null,
+   "resultAt": null,
+   "saleAt": null,
+   "saleTime": null,
+   "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": null,
+   "officialUrl": "https://www.mos.jp/",
+   "verifiedAt": "2026-12-19"
+  },
+  {
+   "id": "mos-2027-【】ライスバーガーおまかせ16個※送料無料",
+   "companyId": "mos",
+   "name": "【福袋】ライスバーガーおまかせ16個※送料無料",
+   "price": 7170,
+   "contents": "ライスバーガーおまかせ16個",
    "channel": "ネット",
    "startAt": null,
    "startTime": null,
