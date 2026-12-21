@@ -1,7 +1,7 @@
 {
  "version": 1,
  "season": 2027,
- "generatedAt": "2026-12-21T15:00:21+09:00",
+ "generatedAt": "2026-12-21T21:00:22+09:00",
  "nextUrl": null,
  "companies": [
   {
@@ -17481,7 +17481,7 @@
    "category": "restaurant",
    "brand": null,
    "officialUrl": "https://www.mos.jp/",
-   "verifiedAt": "2026-12-18"
+   "verifiedAt": "2026-12-21"
   },
   {
    "id": "nojima-2027-ノジマオンライン2027年新春no.1運だめし!ゲーム・おもちゃ特典",
@@ -21289,7 +21289,7 @@
    "category": "restaurant",
    "brand": null,
    "officialUrl": "https://www.mos.jp/",
-   "verifiedAt": "2026-12-18"
+   "verifiedAt": "2026-12-21"
   },
   {
    "id": "mos-2027-【】モスライスバーガーおまかせ16個※送料無料",
@@ -21360,6 +21360,48 @@
    "name": "【福袋】ライスバーガーおまかせ16個※送料無料",
    "price": 7170,
    "contents": "ライスバーガーおまかせ16個",
+   "channel": "ネット",
+   "startAt": null,
+   "startTime": null,
+   "endAt": null,
+   "endTime": null,
+   "resultAt": null,
+   "saleAt": null,
+   "saleTime": null,
+   "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": null,
+   "officialUrl": "https://www.mos.jp/",
+   "verifiedAt": "2026-12-21"
+  },
+  {
+   "id": "mos-2027-【】ライスバーガーおまかせ16個",
+   "companyId": "mos",
+   "name": "【福袋】ライスバーガーおまかせ16個",
+   "price": 7170,
+   "contents": "ライスバーガーおまかせ16個",
+   "channel": "ネット",
+   "startAt": null,
+   "startTime": null,
+   "endAt": null,
+   "endTime": null,
+   "resultAt": null,
+   "saleAt": null,
+   "saleTime": null,
+   "payBy": null,
+   "kind": "product",
+   "category": "restaurant",
+   "brand": null,
+   "officialUrl": "https://www.mos.jp/",
+   "verifiedAt": "2026-12-21"
+  },
+  {
+   "id": "mos-2027-【】ライスバーガー9個、ポテト3袋、保冷バッグ付",
+   "companyId": "mos",
+   "name": "【福袋】ライスバーガー9個、ポテト3袋、保冷バッグ付",
+   "price": 7200,
+   "contents": "ライスバーガー9個、ポテト3袋、保冷バッグ",
    "channel": "ネット",
    "startAt": null,
    "startTime": null,
