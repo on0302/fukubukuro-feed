@@ -1,7 +1,7 @@
 {
  "version": 1,
  "season": 2027,
- "generatedAt": "2026-12-22T21:08:07+09:00",
+ "generatedAt": "2026-12-22T21:10:29+09:00",
  "nextUrl": null,
  "companies": [
   {
@@ -6959,7 +6959,7 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "saleAt": "2027-01-03",
+   "saleAt": null,
    "saleTime": null,
    "payBy": null,
    "kind": "product",
@@ -7131,12 +7131,12 @@
    "price": 5000,
    "contents": "2027/1/1 から一部店舗で店頭販売。価格・内容の詳細は後日 WEB・アプリで案内(公式)。予約・取り置き不可。",
    "channel": "店頭",
-   "startAt": null,
+   "startAt": "2027-01-01",
    "startTime": null,
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "saleAt": "2027-01-01",
+   "saleAt": null,
    "saleTime": null,
    "payBy": null,
    "kind": "product",
@@ -7153,12 +7153,12 @@
    "price": 9000,
    "contents": "2027/1/1 から一部店舗で店頭販売。価格・内容の詳細は後日 WEB・アプリで案内(公式)。予約・取り置き不可。",
    "channel": "店頭",
-   "startAt": null,
+   "startAt": "2027-01-01",
    "startTime": null,
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "saleAt": "2027-01-01",
+   "saleAt": null,
    "saleTime": null,
    "payBy": null,
    "kind": "product",
@@ -8020,13 +8020,13 @@
    "price": null,
    "contents": "コーデュロイバッグ、保温冷ポーチ、チャーム(4種からランダム)、お食事クーポン3,900円分(期限4/30)。約10個に1個「絶品ビーフバーガー無料券」入り。全国269店で先着、予約なし、1人4個まで。価格は公式リリースに記載なし。",
    "channel": "店頭",
-   "startAt": null,
-   "startTime": null,
+   "startAt": "2026-12-23",
+   "startTime": "09:00",
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "saleAt": "2026-12-23",
-   "saleTime": "09:00",
+   "saleAt": null,
+   "saleTime": null,
    "payBy": null,
    "kind": "product",
    "category": "restaurant",
@@ -8531,7 +8531,7 @@
    "price": null,
    "contents": "SOU・SOUトートバッグ、SOU・SOUタンブラー、デジタルチケット3,000円分(1会計1枚=1,500円、有効2027/1/4〜6/30)。WEB予約→店舗受取。価格は公式ページに記載なし。なくなり次第終了。",
    "channel": "先着",
-   "startAt": "2026-11-20",
+   "startAt": "2027-01-01",
    "startTime": null,
    "endAt": null,
    "endTime": null,
@@ -8591,7 +8591,7 @@
    "channel": "ネット",
    "startAt": null,
    "startTime": null,
-   "endAt": null,
+   "endAt": "2026-12-21",
    "endTime": null,
    "resultAt": null,
    "saleAt": null,
@@ -13146,7 +13146,8 @@
    "brand": "サッポロビール(シュパーク)",
    "officialUrl": "https://shupark.sapporobeer.jp/item/detail/lb-x018ng-20",
    "verifiedAt": "2026-11-29",
-   "place": "ネット"
+   "place": "ネット",
+   "status": "soldout"
   },
   {
    "id": "sapporo-2027-サッポロビール2027竹セット",
@@ -13168,7 +13169,8 @@
    "brand": "サッポロビール(シュパーク)",
    "officialUrl": "https://shupark.sapporobeer.jp/item/detail/lb-p024ng-17",
    "verifiedAt": "2026-11-29",
-   "place": "ネット"
+   "place": "ネット",
+   "status": "soldout"
   },
   {
    "id": "sapporo-2027-サッポロビール2027梅セット",
@@ -15332,7 +15334,7 @@
    "channel": "先着",
    "startAt": null,
    "startTime": null,
-   "endAt": null,
+   "endAt": "2026-12-21",
    "endTime": null,
    "resultAt": null,
    "saleAt": null,
@@ -15353,7 +15355,7 @@
    "channel": "先着",
    "startAt": null,
    "startTime": null,
-   "endAt": null,
+   "endAt": "2026-12-21",
    "endTime": null,
    "resultAt": null,
    "saleAt": null,
@@ -15416,7 +15418,7 @@
    "channel": "先着",
    "startAt": null,
    "startTime": null,
-   "endAt": null,
+   "endAt": "2026-12-21",
    "endTime": null,
    "resultAt": null,
    "saleAt": null,
@@ -15458,7 +15460,7 @@
    "channel": "先着",
    "startAt": null,
    "startTime": null,
-   "endAt": null,
+   "endAt": "2026-12-21",
    "endTime": null,
    "resultAt": null,
    "saleAt": null,
@@ -15479,7 +15481,7 @@
    "channel": "先着",
    "startAt": null,
    "startTime": null,
-   "endAt": null,
+   "endAt": "2026-12-21",
    "endTime": null,
    "resultAt": null,
    "saleAt": null,
@@ -15668,7 +15670,7 @@
    "channel": "先着",
    "startAt": null,
    "startTime": null,
-   "endAt": null,
+   "endAt": "2026-12-21",
    "endTime": null,
    "resultAt": null,
    "saleAt": null,
@@ -15689,7 +15691,7 @@
    "channel": "先着",
    "startAt": null,
    "startTime": null,
-   "endAt": null,
+   "endAt": "2026-12-21",
    "endTime": null,
    "resultAt": null,
    "saleAt": null,
@@ -16562,7 +16564,8 @@
    "category": "hobby",
    "brand": null,
    "officialUrl": "https://perfectworld.shop/?pid=194228825",
-   "verifiedAt": "2026-11-29"
+   "verifiedAt": "2026-11-29",
+   "status": "soldout"
   },
   {
    "id": "perfectworld-2027-パーフェクト・ワールド・トーキョーモンチッチhappybag2027",
@@ -16715,7 +16718,8 @@
    "brand": "貝印",
    "officialUrl": "https://store.kai-group.com/shop/g/g950RC1168/",
    "verifiedAt": "2026-11-29",
-   "place": "ネット"
+   "place": "ネット",
+   "status": "soldout"
   },
   {
    "id": "takashimaya-2027-高島屋日本橋店2027ガボールシューズ2点セット",
@@ -22047,7 +22051,8 @@
     "receive": "2027年1/1以降のお届け(12月下旬から順次発送)。"
    },
    "method": "予約",
-   "place": "ネット"
+   "place": "ネット",
+   "status": "soldout"
   },
   {
    "id": "supersportsxebio-2027-athleta-m",
@@ -22076,7 +22081,8 @@
     "receive": "12/24以降のお届け。"
    },
    "method": "予約",
-   "place": "ネット"
+   "place": "ネット",
+   "status": "soldout"
   },
   {
    "id": "murasaki-2027-ripcurl-m",
@@ -24182,7 +24188,8 @@
     "conditions": "限定予約数に達し次第終了。",
     "receive": "2026年12月下旬発送予定。"
    },
-   "method": "予約"
+   "method": "予約",
+   "status": "soldout"
   },
   {
    "id": "majesticlegon-2027-macaron",
@@ -24211,7 +24218,8 @@
     "conditions": "限定予約数に達し次第終了。",
     "receive": "2026年12月下旬発送予定。"
    },
-   "method": "予約"
+   "method": "予約",
+   "status": "soldout"
   },
   {
    "id": "candystripper-2027-happybag",
@@ -25363,7 +25371,8 @@
     "items": "フルーツサンド、羊羹、ジュレの詰め合わせ。",
     "receive": "12/24以降発送、送料別。"
    },
-   "shipping": "送料別"
+   "shipping": "送料別",
+   "status": "soldout"
   },
   {
    "id": "itoyokado-2027-lindt",
@@ -25488,7 +25497,8 @@
    "details": {
     "items": "チーズケーキなど洋菓子中心の詰め合わせ。",
     "receive": "最短お届けは2026年12/26。"
-   }
+   },
+   "status": "soldout"
   },
   {
    "id": "letao-2027-b",
@@ -25963,7 +25973,8 @@
    "details": {
     "items": "限定の橙ぽん酢やだし等の詰め合わせと限定の飯茶碗。",
     "receive": "12/18以降お届け。"
-   }
+   },
+   "status": "soldout"
   },
   {
    "id": "kayanoya-2027-take",
@@ -27024,7 +27035,8 @@
    "details": {
     "items": "中国茶の全10商品・計35点。",
     "receive": "12/18以降順次発送。"
-   }
+   },
+   "status": "soldout"
   },
   {
    "id": "toko-2027-tank",
@@ -27486,7 +27498,8 @@
    "resultTime": null,
    "details": {
     "items": "通常価格総額22,000円相当のグラス類の数量限定セット。"
-   }
+   },
+   "status": "soldout"
   },
   {
    "id": "prokitchen-2027-no1",
@@ -27916,7 +27929,8 @@
    "resultTime": null,
    "details": {
     "items": "羽毛布団、トッパーマットレス、枕、枕カバー、収納袋などの寝具セット。"
-   }
+   },
+   "status": "soldout"
   },
   {
    "id": "charis-2027-oil10",
@@ -28085,12 +28099,12 @@
    "price": null,
    "contents": "実店舗では12/26から順次販売。開始日と販売方法は店舗ごとに異なる。",
    "channel": "店頭",
-   "startAt": null,
+   "startAt": "2026-12-26",
    "startTime": null,
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "saleAt": "2026-12-26",
+   "saleAt": null,
    "saleTime": null,
    "payBy": null,
    "kind": "product",
@@ -28489,12 +28503,12 @@
    "price": null,
    "contents": "ソラマチ店は1/1に30個、大阪本店(60個)と札幌店(30個)は1/3の初売りで販売予定。なくなり次第終了。",
    "channel": "店頭",
-   "startAt": null,
+   "startAt": "2027-01-01",
    "startTime": null,
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "saleAt": "2027-01-01",
+   "saleAt": null,
    "saleTime": null,
    "payBy": null,
    "kind": "product",
@@ -28799,7 +28813,8 @@
    "resultTime": null,
    "details": {
     "items": "対象のアウター、トップス、ボトムスから各1点を選べる福袋。"
-   }
+   },
+   "status": "soldout"
   },
   {
    "id": "asknowas-2027-pinky",
@@ -31353,7 +31368,7 @@
    "channel": "ネット",
    "startAt": null,
    "startTime": null,
-   "endAt": null,
+   "endAt": "2026-12-21",
    "endTime": null,
    "resultAt": null,
    "saleAt": null,
@@ -33234,7 +33249,8 @@
    "category": "sports",
    "brand": "NO1-GRIP",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000024.000162806.html",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "status": "soldout"
   },
   {
    "id": "no1-grip-2027-30000",
