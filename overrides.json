@@ -41,43 +41,94 @@
       "verifiedAt": "2026-12-06"
     },
     "takashimaya-2027-ニールズヤードレメディーズベストセラーセット2027": {
-      "verifiedAt": "2026-12-06"
+      "verifiedAt": "2026-12-06",
+      "set": {
+        "status": "soldout"
+      }
     },
     "takashimaya-2027-ニールズヤードレメディーズリラックスボディケアセット2027": {
       "verifiedAt": "2026-12-06"
     },
     "kinokuniya-2027-お年玉袋(山崎)": {
-      "verifiedAt": "2026-12-06"
+      "verifiedAt": "2026-12-06",
+      "set": {
+        "saleAt": null,
+        "saleTime": null,
+        "endAt": "2026-12-23",
+        "endTime": "23:59"
+      }
     },
     "kinokuniya-2027-お年玉袋(食品)": {
-      "verifiedAt": "2026-12-06"
+      "verifiedAt": "2026-12-06",
+      "set": {
+        "endAt": "2026-12-23",
+        "endTime": "23:59",
+        "saleAt": null,
+        "saleTime": null
+      }
     },
     "kinokuniya-2027-お年玉袋(白州)": {
-      "verifiedAt": "2026-12-06"
+      "verifiedAt": "2026-12-06",
+      "set": {
+        "endAt": "2026-12-23",
+        "endTime": "23:59",
+        "saleAt": null,
+        "saleTime": null
+      }
     },
     "kinokuniya-2027-ニューイヤーハッピーボックス〈1〉(グレー/イエロー)": {
-      "verifiedAt": "2026-12-06"
+      "verifiedAt": "2026-12-06",
+      "set": {
+        "saleAt": null,
+        "saleTime": null
+      }
     },
     "kinokuniya-2027-ニューイヤーハッピーボックス〈2〉(ベージュ/オリーブ)": {
-      "verifiedAt": "2026-12-06"
+      "verifiedAt": "2026-12-06",
+      "set": {
+        "saleAt": null,
+        "saleTime": null
+      }
     },
     "kinokuniya-2027-ニューイヤーハッピーボックス〈3〉(ナチュラル/シルバー)": {
-      "verifiedAt": "2026-12-06"
+      "verifiedAt": "2026-12-06",
+      "set": {
+        "saleAt": null,
+        "saleTime": null
+      }
     },
     "kinokuniya-2027-ニューイヤーハッピーボックス〈4〉(パステル)": {
-      "verifiedAt": "2026-12-06"
+      "verifiedAt": "2026-12-06",
+      "set": {
+        "saleAt": null,
+        "saleTime": null
+      }
     },
     "kinokuniya-2027-ニューイヤーハッピーボックス〈5〉(イエロー/カーキ)": {
-      "verifiedAt": "2026-12-06"
+      "verifiedAt": "2026-12-06",
+      "set": {
+        "saleAt": null,
+        "saleTime": null
+      }
     },
     "kinokuniya-2027-ニューイヤーハッピーボックス〈6〉(ブラウン/ピンク)": {
-      "verifiedAt": "2026-12-06"
+      "verifiedAt": "2026-12-06",
+      "set": {
+        "saleAt": null,
+        "saleTime": null
+      }
     },
     "kinokuniya-2027-ニューイヤーハッピーボックス〈7〉京町家お手軽食事セット": {
-      "verifiedAt": "2026-12-06"
+      "verifiedAt": "2026-12-06",
+      "set": {
+        "endAt": "2026-12-21"
+      }
     },
     "kinokuniya-2027-ニューイヤーハッピーボックス〈8〉京町家泉屋クッキィ&ホットドリンクセット": {
-      "verifiedAt": "2026-12-06"
+      "verifiedAt": "2026-12-06",
+      "set": {
+        "endAt": "2026-12-21"
+      }
     },
     "kamogawa-2027-鴨川シーワールド2027年(オンライン抽選1回目)": {
       "verifiedAt": "2026-12-06"
@@ -92,13 +143,19 @@
       "verifiedAt": "2026-12-06"
     },
     "buttersand-2027-2027松": {
-      "verifiedAt": "2026-12-06"
+      "verifiedAt": "2026-12-06",
+      "set": {
+        "saleAt": null
+      }
     },
     "mcdonalds-2027-マクドナルドの®2027": {
       "verifiedAt": "2026-12-06"
     },
     "takashimaya-2027-tbeaut限定グッチビューティバンブーラッキーバッグ": {
-      "verifiedAt": "2026-12-06"
+      "verifiedAt": "2026-12-06",
+      "set": {
+        "status": "soldout"
+      }
     },
     "takashimaya-2027-パーフェクトポーションボディケアハッピーバッグ": {
       "verifiedAt": "2026-12-06"
@@ -110,7 +167,10 @@
       "verifiedAt": "2026-12-06"
     },
     "takashimaya-2027-shuuemuraアルティム8∞&コーラルリップデュオキット": {
-      "verifiedAt": "2026-12-06"
+      "verifiedAt": "2026-12-06",
+      "set": {
+        "status": "soldout"
+      }
     },
     "pokemoncenter-2027-ポケモンセンターオンラインピカピカボックス2027(再抽選)": {
       "verifiedAt": "2026-12-06"
@@ -122,7 +182,10 @@
       "verifiedAt": "2026-12-06"
     },
     "deandeluca-2027-冬の2027スイーツタイムアソートメント(andst)": {
-      "verifiedAt": "2026-12-06"
+      "verifiedAt": "2026-12-06",
+      "set": {
+        "status": "soldout"
+      }
     },
     "fujio-2027-まいどおおきに食堂・串家物語2027年": {
       "verifiedAt": "2026-12-06"
@@ -140,18 +203,29 @@
       "verifiedAt": "2026-12-06"
     },
     "buttersand-2027-2027梅": {
-      "verifiedAt": "2026-12-06"
+      "verifiedAt": "2026-12-06",
+      "set": {
+        "saleAt": null
+      }
     },
     "buttersand-2027-2027竹": {
-      "verifiedAt": "2026-12-06"
+      "verifiedAt": "2026-12-06",
+      "set": {
+        "saleAt": null
+      }
     },
     "ringerhut-2027-リンガーハット(2027年正月向け)": {
-      "verifiedAt": "2026-12-06"
+      "verifiedAt": "2026-12-06",
+      "set": {
+        "startAt": "2026-12-10",
+        "saleAt": null
+      }
     },
     "kamogawa-2027-鴨川シーワールド2027年(館内ショップ販売)": {
       "verifiedAt": "2026-12-06",
       "set": {
-        "startAt": "2026-12-10"
+        "startAt": "2026-12-10",
+        "saleAt": null
       }
     },
     "tullys-2027-2027happybag10,000円": {
@@ -672,17 +746,20 @@
     },
     "zionote-2027-イヤホン20275,000円": {
       "set": {
-        "startAt": "2026-12-01"
+        "startAt": "2026-12-01",
+        "saleAt": null
       }
     },
     "zionote-2027-イヤホン202710,000円": {
       "set": {
-        "startAt": "2026-12-01"
+        "startAt": "2026-12-01",
+        "saleAt": null
       }
     },
     "zionote-2027-イヤホン202720,000円": {
       "set": {
-        "startAt": "2026-12-01"
+        "startAt": "2026-12-01",
+        "saleAt": null
       }
     },
     "final-2027-final2027はじめてのfinal袋": {
@@ -877,6 +954,589 @@
       "set": {
         "saleAt": null,
         "saleTime": null
+      }
+    },
+    "cio-2027-pokapoka": {
+      "set": {
+        "startTime": "21:30"
+      }
+    },
+    "deandeluca-2027-冬の2027スイーツタイムアソートメント(楽天)": {
+      "set": {
+        "status": "soldout"
+      }
+    },
+    "kaldi-2027-コーヒー人気セット": {
+      "set": {
+        "startAt": "2027-01-01",
+        "startTime": "10:00",
+        "saleAt": null,
+        "saleTime": null
+      }
+    },
+    "kaldi-2027-コーヒー豪華セット": {
+      "set": {
+        "startAt": "2027-01-01",
+        "startTime": "10:00",
+        "saleAt": null,
+        "saleTime": null
+      }
+    },
+    "kaldi-2027-ドリップコーヒー": {
+      "set": {
+        "startAt": "2027-01-01",
+        "startTime": "10:00",
+        "saleAt": null,
+        "saleTime": null
+      }
+    },
+    "misterdonut-2027-ミスド6,800円": {
+      "set": {
+        "startAt": "2026-12-18",
+        "saleAt": null,
+        "contents": "フレンチウーラーのぬいぐるみチャーム、ヘアバンド、トートバッグ、立体シール、ドリップコーヒー、ドーナツ引換カード35個分。実施ショップで12/18から店頭予約券を配布。12/26から順次店頭販売。予約券による受取は12/26〜12/30。数量限定。"
+      }
+    },
+    "cocos-2027-ココス冬の2027": {
+      "set": {
+        "endAt": "2026-12-21"
+      }
+    },
+    "pisola-2027-pisola2027": {
+      "set": {
+        "status": "soldout"
+      }
+    },
+    "crie-2027-happybag2027(ポムポムプリン)": {
+      "set": {
+        "price": 4980,
+        "startAt": "2026-12-02",
+        "startTime": "20:00",
+        "saleAt": null,
+        "saleTime": null
+      }
+    },
+    "sbfoods-2027-紅白2027(紅/白)": {
+      "set": {
+        "startAt": "2026-12-01",
+        "startTime": "13:00",
+        "saleAt": null,
+        "saleTime": null
+      }
+    },
+    "yojiya-2027-ハッピーバッグ2027": {
+      "set": {
+        "startTime": "10:00",
+        "endAt": "2027-01-15"
+      }
+    },
+    "veloce-2027-40周年記念冬の黒ねこハッピーバッグ2027": {
+      "set": {
+        "startAt": "2026-12-03",
+        "saleAt": null
+      }
+    },
+    "baketart-2027-happybox2027オリジナルグッズセット": {
+      "set": {
+        "startAt": "2026-12-26",
+        "saleAt": null
+      }
+    },
+    "baketart-2027-happybox2027チーズタルトセット": {
+      "set": {
+        "startAt": "2026-12-26",
+        "saleAt": null
+      }
+    },
+    "ucc-2027-コーヒー2027粉セット": {
+      "set": {
+        "startTime": "10:00",
+        "saleAt": null
+      }
+    },
+    "uccmercard-2027-珈琲2027計量豆2万5000円": {
+      "set": {
+        "saleAt": null
+      }
+    },
+    "uccmercard-2027-cafe@home5000円": {
+      "set": {
+        "saleAt": null
+      }
+    },
+    "uccmercard-2027-計量豆3900円": {
+      "set": {
+        "startAt": "2027-01-01",
+        "saleAt": null
+      }
+    },
+    "cheesegarden-2027-チーズガーデン2027公式オンライン限定": {
+      "set": {
+        "status": "soldout"
+      }
+    },
+    "cheesegarden-2027-チーズガーデン福箱(店頭)": {
+      "set": {
+        "startAt": "2027-01-01",
+        "saleAt": null
+      }
+    },
+    "cheesegarden-2027-チーズガーデン(店頭・黒トート)": {
+      "set": {
+        "startAt": "2027-01-01",
+        "saleAt": null
+      }
+    },
+    "snidel-2027-2027snidelhappybox": {
+      "set": {
+        "startTime": "12:00",
+        "saleAt": null,
+        "saleTime": null
+      }
+    },
+    "seijoishii-2027-ニューイヤーバッグ(店頭販売)": {
+      "set": {
+        "startAt": "2026-12-26",
+        "saleAt": null
+      }
+    },
+    "modernnotes-2027-フレグランス4点セット": {
+      "set": {
+        "endAt": "2026-12-21"
+      }
+    },
+    "disneystore-2027-ディズニーストアラッキーボックス2027": {
+      "set": {
+        "startAt": "2027-01-01",
+        "startTime": "10:00",
+        "saleAt": null,
+        "saleTime": null
+      }
+    },
+    "sunshineaq-2027-サンシャイン水族館2027": {
+      "set": {
+        "startTime": "12:00",
+        "saleAt": null,
+        "saleTime": null
+      }
+    },
+    "botanist-2027-botanist2027年": {
+      "set": {
+        "saleAt": null
+      }
+    },
+    "yamanakaya-2027-やまなか家2027": {
+      "set": {
+        "startAt": "2026-12-01",
+        "saleAt": null
+      }
+    },
+    "subway-2027-サブウェイ2027": {
+      "set": {
+        "startAt": "2026-12-28",
+        "saleAt": null
+      }
+    },
+    "cocoichi-2027-ココイチ2027": {
+      "set": {
+        "startAt": "2026-12-25",
+        "saleAt": null
+      }
+    },
+    "ichiran-2027-一蘭2027(松・竹・梅・蕾)": {
+      "set": {
+        "startTime": "11:00",
+        "saleAt": null,
+        "saleTime": null
+      }
+    },
+    "logos-2027-ロゴスの2027": {
+      "set": {
+        "saleAt": null
+      }
+    },
+    "takashimaya-2027-高島屋2027第4弾(2027/1/310:00)": {
+      "set": {
+        "startAt": "2027-01-03",
+        "startTime": "10:00",
+        "saleAt": null,
+        "saleTime": null
+      }
+    },
+    "mitsukoshi-2027-三越伊勢丹2027銀座三越テイスティングカウンターワイン": {
+      "set": {
+        "endAt": "2026-12-21"
+      }
+    },
+    "mitsukoshi-2027-三越伊勢丹2027タオル美術館(国産バスタオルほか)": {
+      "set": {
+        "endAt": "2026-12-21"
+      }
+    },
+    "mitsukoshi-2027-三越伊勢丹2027barcosレザー2way": {
+      "set": {
+        "endAt": "2026-12-21"
+      }
+    },
+    "mitsukoshi-2027-三越伊勢丹2027franceluxeヘアアクセサリー": {
+      "set": {
+        "endAt": "2026-12-21"
+      }
+    },
+    "mitsukoshi-2027-三越伊勢丹2027imz紳士ドレスシャツ": {
+      "set": {
+        "endAt": "2026-12-21"
+      }
+    },
+    "komeda-2027-おかげ庵の2027": {
+      "set": {
+        "endAt": "2027-01-06"
+      }
+    },
+    "logos-2027-ロゴスアパレル2027メンズ4点セット": {
+      "set": {
+        "saleAt": null
+      }
+    },
+    "logos-2027-ロゴスアパレル2027レディース4点セット": {
+      "set": {
+        "saleAt": null
+      }
+    },
+    "bronco-2027-ブロンコビリー2027": {
+      "set": {
+        "startAt": "2027-01-02",
+        "saleAt": null
+      }
+    },
+    "towelmuseum-2027-タオル美術館新春2027(先行予約特典付き)": {
+      "set": {
+        "endAt": "2026-12-21"
+      }
+    },
+    "moonbat-2027-moonbat2027年happybag豪華3点セット": {
+      "set": {
+        "saleAt": null
+      }
+    },
+    "moonbat-2027-moonbat2027年happybag豪華5点セット": {
+      "set": {
+        "status": "soldout"
+      }
+    },
+    "tullys-2027-2027happybag": {
+      "set": {
+        "startAt": "2026-12-11",
+        "startTime": "11:00",
+        "saleAt": null,
+        "saleTime": null
+      }
+    },
+    "shirokujichu-2027-四六時中2027四六の": {
+      "set": {
+        "startAt": "2026-12-04",
+        "saleAt": null
+      }
+    },
+    "tomjerry-2027-トムジェリマーケット2027lucuaosaka(5,500円)": {
+      "set": {
+        "startAt": "2027-01-02",
+        "startTime": "10:30",
+        "saleAt": null,
+        "saleTime": null
+      }
+    },
+    "kinokuniya-2027-ニューイヤーハッピーバッグ": {
+      "set": {
+        "status": "soldout"
+      }
+    },
+    "godiva-2027-ゴディバ2027ニューイヤーハッピーバッグアウトレット限定": {
+      "set": {
+        "startAt": "2027-01-01",
+        "saleAt": null,
+        "contents": "ゴディバアウトレット店限定。2027年1月1日以降各店初売日より店頭販売。6,000円。"
+      }
+    },
+    "godiva-2027-ゴディバ2027ニューイヤーハッピーバッグオンライン限定": {
+      "set": {
+        "channel": "ネット",
+        "startAt": "2027-01-01",
+        "startTime": "10:00",
+        "saleAt": null,
+        "contents": "ゴディバ オンラインショップ限定。2027年1月1日10:00より販売。限定アソートメント、カレ、G ショコラ、タブレット2種、ラングドシャクッキー、限定クーポンなど。"
+      }
+    },
+    "yolu-2027-yolu2027年12点カームナイト・リラックスナイト": {
+      "set": {
+        "saleAt": null
+      }
+    },
+    "yolu-2027-yolu2027年12点ディープナイト・メロウナイト": {
+      "set": {
+        "saleAt": null
+      }
+    },
+    "yolu-2027-yolu2027年6点カームナイト・リラックスナイト": {
+      "set": {
+        "saleAt": null
+      }
+    },
+    "yolu-2027-yolu2027年6点ディープナイト・メロウナイト": {
+      "set": {
+        "saleAt": null
+      }
+    },
+    "kurashiki-2027-倉式珈琲店2027倉式うれしき7,000円": {
+      "set": {
+        "saleAt": null
+      }
+    },
+    "sukiya-2027-smilebox-store": {
+      "set": {
+        "startAt": "2026-12-28",
+        "startTime": "11:00",
+        "saleAt": null,
+        "saleTime": null
+      }
+    },
+    "loft-2027-tanukitsune": {
+      "set": {
+        "startAt": "2026-12-11",
+        "saleAt": null
+      }
+    },
+    "nakau-2027-fukubukuro": {
+      "set": {
+        "startAt": "2026-12-16",
+        "startTime": "10:00",
+        "saleAt": null,
+        "saleTime": null
+      }
+    },
+    "saboten-2027-otanoshimi": {
+      "set": {
+        "startAt": "2027-01-01",
+        "saleAt": null
+      }
+    },
+    "saboten-2027-curry": {
+      "set": {
+        "startAt": "2027-01-01",
+        "saleAt": null
+      }
+    },
+    "saboten-2027-premium": {
+      "set": {
+        "startAt": "2027-01-01",
+        "saleAt": null
+      }
+    },
+    "saboten-2027-katsumon": {
+      "set": {
+        "startAt": "2027-01-01",
+        "saleAt": null
+      }
+    },
+    "eggsnthings-2027-store": {
+      "set": {
+        "startAt": "2027-01-01",
+        "saleAt": null
+      }
+    },
+    "tokubei-2027-fukubukuro": {
+      "set": {
+        "saleAt": null
+      }
+    },
+    "harney-2027-classic": {
+      "set": {
+        "saleAt": null
+      }
+    },
+    "harney-2027-special": {
+      "set": {
+        "saleAt": null
+      }
+    },
+    "harney-2027-premium": {
+      "set": {
+        "saleAt": null
+      }
+    },
+    "harney-2027-luxe": {
+      "set": {
+        "saleAt": null
+      }
+    },
+    "peanutscafe-2027-store": {
+      "set": {
+        "startAt": "2027-01-01",
+        "saleAt": null
+      }
+    },
+    "hotelnewgrand-2027-honten": {
+      "set": {
+        "startAt": "2027-01-01",
+        "startTime": "10:00",
+        "saleAt": null,
+        "saleTime": null
+      }
+    },
+    "hotelnewgrand-2027-takashimaya": {
+      "set": {
+        "startAt": "2027-01-03",
+        "startTime": "09:00",
+        "saleAt": null,
+        "saleTime": null
+      }
+    },
+    "randysdonuts-2027-l": {
+      "set": {
+        "startAt": "2027-01-01",
+        "saleAt": null
+      }
+    },
+    "randysdonuts-2027-s": {
+      "set": {
+        "startAt": "2027-01-01",
+        "saleAt": null
+      }
+    },
+    "capitalcoffee-2027-coffee-store": {
+      "set": {
+        "startAt": "2027-01-02",
+        "saleAt": null
+      }
+    },
+    "bruno-2027-store-mini": {
+      "set": {
+        "startAt": "2026-12-26",
+        "saleAt": null
+      }
+    },
+    "tsurigu-point-2027-store": {
+      "set": {
+        "startAt": "2026-12-18",
+        "startTime": "10:00",
+        "saleAt": null,
+        "saleTime": null
+      }
+    },
+    "casting-2027-store": {
+      "set": {
+        "startAt": "2026-12-18",
+        "saleAt": null
+      }
+    },
+    "tama-cat-2027-otoshidama": {
+      "set": {
+        "startAt": "2026-12-08",
+        "saleAt": null
+      }
+    },
+    "logos-2027-panel-great": {
+      "set": {
+        "saleAt": null
+      }
+    },
+    "logos-2027-sleep-duo": {
+      "set": {
+        "saleAt": null
+      }
+    },
+    "logos-2027-tarp": {
+      "set": {
+        "saleAt": null
+      }
+    },
+    "logos-2027-kids4": {
+      "set": {
+        "saleAt": null
+      }
+    },
+    "matsuya-2027-food-gacha": {
+      "set": {
+        "saleAt": null
+      }
+    },
+    "matsuya-2027-yokan": {
+      "set": {
+        "saleAt": null
+      }
+    },
+    "matsuya-2027-bousai": {
+      "set": {
+        "saleAt": null
+      }
+    },
+    "matsuya-2027-kumamoto-beef": {
+      "set": {
+        "saleAt": null
+      }
+    },
+    "matsuya-2027-yatsushiro": {
+      "set": {
+        "saleAt": null
+      }
+    },
+    "matsuya-2027-kumamoto-sake": {
+      "set": {
+        "saleAt": null
+      }
+    },
+    "matsuya-2027-ai-iroiro": {
+      "set": {
+        "saleAt": null
+      }
+    },
+    "matsuya-2027-mekiki": {
+      "set": {
+        "saleAt": null
+      }
+    },
+    "matsuya-2027-aizome-leather": {
+      "set": {
+        "saleAt": null
+      }
+    },
+    "matsuya-2027-asakusa-deli": {
+      "set": {
+        "saleAt": null
+      }
+    },
+    "azabudai-2027-thann": {
+      "set": {
+        "saleAt": null
+      }
+    },
+    "dulton-2027-10000": {
+      "set": {
+        "status": "soldout"
+      }
+    },
+    "hotelnewgrand-2027-petit": {
+      "set": {
+        "saleAt": null,
+        "saleTime": null
+      }
+    },
+    "amidaike-2027-itami": {
+      "set": {
+        "startAt": "2027-01-01",
+        "saleAt": null
+      }
+    },
+    "amidaike-2027-namba": {
+      "set": {
+        "startAt": "2027-01-02",
+        "saleAt": null
+      }
+    },
+    "amidaike-2027-lucua": {
+      "set": {
+        "startAt": "2027-01-02",
+        "saleAt": null
       }
     }
   }
