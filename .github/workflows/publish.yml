@@ -1,0 +1,43 @@
+name: feed を公開
+on:
+  push:
+    branches: [main]
+    paths: [base.json, additions.json, enrich.json, overrides.json, build.py, .github/workflows/publish.yml]
+  schedule:
+    - cron: "7 18,3 * * *" # 日本時間 3:07 と 12:07。公式サイトが generatedAt を今日の日付として使う
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: publish
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 build.py
+      - name: コミットして push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add feed.json
+          git commit -m "feed 更新 $(date -d '+9 hours' +%Y-%m-%dT%H:%M)"
+          git pull --rebase origin main
+          git push
+      # GITHUB_TOKEN の push では Pages が更新されないので、更新を頼む
+      - name: Pages を更新し、反映を確かめる
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api -X POST "repos/${{ github.repository }}/pages/builds"
+          want=$(jq -r .generatedAt feed.json)
+          for _ in $(seq 40); do
+            got=$(curl -fsS "https://on0302.github.io/fukubukuro-feed/feed.json?t=$(date +%s)" | jq -r .generatedAt || true)
+            [ "$got" = "$want" ] && echo "反映済み: $got" && exit 0
+            sleep 15
+          done
+          echo "10分待っても反映されない: 配信中 $got / 期待 $want" && exit 1
