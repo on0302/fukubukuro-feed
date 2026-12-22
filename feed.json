@@ -1,7 +1,7 @@
 {
  "version": 1,
  "season": 2027,
- "generatedAt": "2026-12-22T21:00:16+09:00",
+ "generatedAt": "2026-12-22T21:08:07+09:00",
  "nextUrl": null,
  "companies": [
   {
@@ -3792,7 +3792,7 @@
    "price": 8640,
    "contents": "マーケット店舗で各店舗の初売りから販売(日付は店舗による)。ショッピングトート(レッド・簡易保冷)、ステンレスボトル260ml、ニューイヤークッキー缶(干支・未のクッキー バニラ/ショコラ/ソルトキャラメル各4枚、抹茶メレンゲ)、ニューイヤーブレンドコーヒー シングルブリュー3袋、ニューイヤーブレンドティー缶3pcs、リッパ バーチ・ディ・ダーマ10個、アンティカ トッロネリア ピエモンテーゼ ト",
    "channel": "店頭",
-   "startAt": null,
+   "startAt": "2027-01-01",
    "startTime": null,
    "endAt": null,
    "endTime": null,
@@ -5532,7 +5532,8 @@
    "officialUrl": "https://www.ucc.co.jp/company/news/2026/rel261111.html",
    "verifiedAt": "2026-12-11",
    "method": "予約",
-   "place": "ネット"
+   "place": "ネット",
+   "status": "soldout"
   },
   {
    "id": "ucc-2027-コーヒー2027cafe@home300個入り",
@@ -5554,7 +5555,8 @@
    "brand": "UCC上島珈琲",
    "officialUrl": "https://www.ucc.co.jp/company/news/2026/rel261111.html",
    "verifiedAt": "2026-12-11",
-   "method": "予約"
+   "method": "予約",
+   "status": "soldout"
   },
   {
    "id": "uccmercard-2027-珈琲2027計量豆2万5000円",
@@ -7126,7 +7128,7 @@
    "id": "krispykreme-2027-クリスピー・クリーム2027オリジナル・グレーズドダズンハーフセット(店頭)",
    "companyId": "krispykreme",
    "name": "クリスピー・クリーム 福袋2027 オリジナル・グレーズド ダズン ハーフ セット(店頭)",
-   "price": null,
+   "price": 5000,
    "contents": "2027/1/1 から一部店舗で店頭販売。価格・内容の詳細は後日 WEB・アプリで案内(公式)。予約・取り置き不可。",
    "channel": "店頭",
    "startAt": null,
@@ -7148,7 +7150,7 @@
    "id": "krispykreme-2027-クリスピー・クリーム2027干支ダズンプレミアムセット(店頭)",
    "companyId": "krispykreme",
    "name": "クリスピー・クリーム 福袋2027 干支ダズンプレミアムセット(店頭)",
-   "price": null,
+   "price": 9000,
    "contents": "2027/1/1 から一部店舗で店頭販売。価格・内容の詳細は後日 WEB・アプリで案内(公式)。予約・取り置き不可。",
    "channel": "店頭",
    "startAt": null,
@@ -21450,7 +21452,6 @@
    "endAt": "2026-12-21",
    "endTime": "15:00",
    "resultAt": "2026-12-23",
-   "resultTime": "14:00",
    "saleAt": "2027-01-13",
    "saleTime": null,
    "payBy": null,
@@ -21459,6 +21460,7 @@
    "brand": "はま寿司",
    "officialUrl": "https://www.hama-sushi.co.jp/special/sirotann_fukubako/",
    "verifiedAt": "2026-12-11",
+   "resultTime": "14:00",
    "details": {
     "howToBuy": "アプリで抽選に応募し、当選したら店舗で受け取り・支払い。",
     "receive": "受け取りは2027年1/13〜1/19。"
@@ -21889,10 +21891,10 @@
    "price": 9000,
    "contents": "公式通販で販売。数量限定。2027年1/3から順次発送。",
    "channel": "ネット",
-   "startAt": null,
-   "startTime": null,
-   "endAt": null,
-   "endTime": null,
+   "startAt": "2026-12-01",
+   "startTime": "00:00",
+   "endAt": "2027-01-11",
+   "endTime": "23:59",
    "resultAt": null,
    "saleAt": null,
    "saleTime": null,
@@ -21916,10 +21918,10 @@
    "price": 6500,
    "contents": "公式通販で販売。数量限定。2027年1/3から順次発送。",
    "channel": "ネット",
-   "startAt": null,
-   "startTime": null,
-   "endAt": null,
-   "endTime": null,
+   "startAt": "2026-12-01",
+   "startTime": "00:00",
+   "endAt": "2027-01-11",
+   "endTime": "23:59",
    "resultAt": null,
    "saleAt": null,
    "saleTime": null,
@@ -21943,10 +21945,10 @@
    "price": 5500,
    "contents": "公式通販で販売。数量限定。2027年1/3から順次発送。",
    "channel": "ネット",
-   "startAt": null,
-   "startTime": null,
-   "endAt": null,
-   "endTime": null,
+   "startAt": "2026-12-01",
+   "startTime": "00:00",
+   "endAt": "2027-01-11",
+   "endTime": "23:59",
    "resultAt": null,
    "saleAt": null,
    "saleTime": null,
@@ -22246,7 +22248,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -22254,7 +22255,8 @@
    "category": "fashion",
    "brand": "マイケル・コース",
    "officialUrl": "https://michaelkors.jp/products/35r7lkbag19999",
-   "verifiedAt": "2026-12-11"
+   "verifiedAt": "2026-12-11",
+   "resultTime": null
   },
   {
    "id": "michaelkors-2027-mens",
@@ -22268,7 +22270,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -22276,7 +22277,8 @@
    "category": "fashion",
    "brand": "マイケル・コース",
    "officialUrl": "https://michaelkors.jp/products/37r7lkbag29999",
-   "verifiedAt": "2026-12-11"
+   "verifiedAt": "2026-12-11",
+   "resultTime": null
   },
   {
    "id": "nakau-2027-fukubukuro",
@@ -22290,7 +22292,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2026-12-16",
    "saleTime": "10:00",
    "payBy": null,
@@ -22299,6 +22300,7 @@
    "brand": "なか卯",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000001236.000097263.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "保温冷巾着袋、陶磁器碗、赤さじ・箸、京風旨味だし、3,500円分クーポン。",
     "conditions": "全店合計12,000個。1人1点。予約不可。"
@@ -22317,7 +22319,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
@@ -22326,6 +22327,7 @@
    "brand": "とんかつ新宿さぼてん",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000222.000064061.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "とんかつソース、ゆずドレッシングに、引換券と20%OFFクーポン付き。",
     "conditions": "数量限定。"
@@ -22343,7 +22345,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
@@ -22352,6 +22353,7 @@
    "brand": "とんかつ新宿さぼてん",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000222.000064061.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "レトルトカレー3袋に、引換券と20%OFFクーポン付き。",
     "conditions": "数量限定。"
@@ -22369,7 +22371,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
@@ -22378,6 +22379,7 @@
    "brand": "とんかつ新宿さぼてん",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000222.000064061.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "ソース・ドレッシングとレトルト惣菜に、引換券と20%OFFクーポン付き。",
     "conditions": "数量限定。"
@@ -22395,7 +22397,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
@@ -22404,6 +22405,7 @@
    "brand": "とんかつ新宿さぼてん",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000222.000064061.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "キャラクターのマスコット、卓上カレンダー、エコバッグに、引換券と20%OFFクーポン付き。",
     "conditions": "数量限定。"
@@ -22421,7 +22423,6 @@
    "endAt": "2027-01-05",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
@@ -22430,6 +22431,7 @@
    "brand": "ビアードパパ",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000447.000007024.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "シュークリーム5個、2,500円分の割引券、トートバッグ。",
     "howToBuy": "販売は1/1〜1/5。",
@@ -22448,7 +22450,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -22457,6 +22458,7 @@
    "brand": "Eggs 'n Things",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000336.000012385.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "トートバッグ、ステンレスボトル、お菓子、ドリップコーヒー、ミールチケット。",
     "receive": "送料1,210円が別途。1/1以降に順次配送。"
@@ -22475,7 +22477,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
@@ -22484,6 +22485,7 @@
    "brand": "Eggs 'n Things",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000336.000012385.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "トートバッグ、ステンレスボトル、お菓子、ドリップコーヒー、ミールチケット。",
     "conditions": "数量限定。"
@@ -22501,7 +22503,6 @@
    "endAt": "2027-01-12",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -22510,6 +22511,7 @@
    "brand": "ロイヤルホスト デリ",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000608.000071323.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "冷凍のドリア・グラタンなど5種10食と500円OFFクーポン。",
     "conditions": "2,000セット限定。",
@@ -22530,7 +22532,6 @@
    "endAt": "2027-01-12",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -22539,6 +22540,7 @@
    "brand": "ロイヤルホスト デリ",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000608.000071323.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "冷凍の洋食10種10食と500円OFFクーポン。",
     "conditions": "1,500セット限定。",
@@ -22559,7 +22561,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
@@ -22568,6 +22569,7 @@
    "brand": "家族亭",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000001100.000122416.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "3,500円分の値引き券、トートバッグ、そば乾麺、七味、だし醤油。",
     "howToBuy": "ネット注文し。",
@@ -22588,7 +22590,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -22597,6 +22598,7 @@
    "brand": "日東紅茶",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000305.000038764.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "18種類の詰め合わせ。",
     "conditions": "一般予約は予定数に達し次第終了。",
@@ -22616,7 +22618,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -22625,6 +22626,7 @@
    "brand": "日東紅茶",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000305.000038764.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "27種類40品の詰め合わせ。",
     "conditions": "一般予約は予定数に達し次第終了。",
@@ -22644,7 +22646,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -22653,6 +22654,7 @@
    "brand": "日東紅茶",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000305.000038764.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "リーフティー中心の29種類とティーポット。",
     "conditions": "一般予約は予定数に達し次第終了。",
@@ -22672,7 +22674,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -22681,6 +22682,7 @@
    "brand": "エバラ食品",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000171.000019957.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "焼肉のたれ、鍋つゆ、ジャーキーなど8品。",
     "howToBuy": "公式の楽天市場店・Yahoo!店で数量限定。"
@@ -22699,7 +22701,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2027-01-03",
    "saleTime": null,
    "payBy": null,
@@ -22708,6 +22709,7 @@
    "brand": "にぎりの徳兵衛・海鮮アトム",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000809.000043111.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "ミツカン鍋セット、寿司醤油、お茶缶、5,800円分クーポン。",
     "howToBuy": "12/1から予約受付。",
@@ -22727,7 +22729,6 @@
    "endAt": "2026-12-25",
    "endTime": "15:59",
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2027-01-06",
    "saleTime": null,
    "payBy": null,
@@ -22736,6 +22737,7 @@
    "brand": "木村屋總本店",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000398.000110949.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "あんぱん・菓子パン・食パン9種、トートバッグ、10%OFFクーポン。",
     "receive": "送料込み、1/6〜1/11お届け。"
@@ -22754,7 +22756,6 @@
    "endAt": "2026-12-21",
    "endTime": "10:00",
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2026-12-26",
    "saleTime": null,
    "payBy": null,
@@ -22763,6 +22764,7 @@
    "brand": "Picard(ピカール)",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000006253.000007505.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "冷凍食品6品、保冷バッグ、300円クーポン。",
     "receive": "12/26から順次発送。"
@@ -22780,7 +22782,6 @@
    "endAt": "2026-12-20",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2026-12-26",
    "saleTime": null,
    "payBy": null,
@@ -22789,6 +22790,7 @@
    "brand": "Picard(ピカール)",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000006253.000007505.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "冷凍食品6品、保冷バッグ、300円クーポン。",
     "howToBuy": "直営店で予約",
@@ -22810,7 +22812,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -22819,6 +22820,7 @@
    "brand": "Soup Stock Tokyo",
    "officialUrl": "https://ec.soup-stock-tokyo.com/blogs/news/2027lb",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "12パック入りの福箱。",
     "howToBuy": "全3回販売の第三回(第一回12/3、第二回12/10)。",
@@ -22839,7 +22841,6 @@
    "endAt": "2026-12-20",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2026-12-26",
    "saleTime": null,
    "payBy": null,
@@ -22848,6 +22849,7 @@
    "brand": "ハートブレッドアンティーク",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000001288.000035909.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "マジカルチョコリングとチーズフランス、1,800円分クーポン付きカレンダー。",
     "howToBuy": "WEB予約",
@@ -22868,7 +22870,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2026-12-12",
    "saleTime": null,
    "payBy": null,
@@ -22877,6 +22878,7 @@
    "brand": "HARNEY & SONS",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000013.000187794.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "紅茶3缶入り。",
     "howToBuy": "公式オンラインストアと直営店で数量限定。"
@@ -22895,7 +22897,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2026-12-12",
    "saleTime": null,
    "payBy": null,
@@ -22904,6 +22905,7 @@
    "brand": "HARNEY & SONS",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000013.000187794.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "紅茶5缶入り。",
     "howToBuy": "公式オンラインストアと直営店で数量限定。"
@@ -22922,7 +22924,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2026-12-12",
    "saleTime": null,
    "payBy": null,
@@ -22931,6 +22932,7 @@
    "brand": "HARNEY & SONS",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000013.000187794.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "紅茶9缶入り。",
     "howToBuy": "公式オンラインストアと直営店で数量限定。"
@@ -22949,7 +22951,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2026-12-12",
    "saleTime": null,
    "payBy": null,
@@ -22958,6 +22959,7 @@
    "brand": "HARNEY & SONS",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000013.000187794.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "紅茶11缶入り。",
     "howToBuy": "公式オンラインストアと直営店で数量限定。"
@@ -22976,7 +22978,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -22985,6 +22986,7 @@
    "brand": "PEANUTS Cafe",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000002375.000024488.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "限定トートバッグ、ポーチ、グラス、ドリンクチケットなど9点。",
     "receive": "12/21から順次発送。"
@@ -23002,7 +23004,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
@@ -23011,6 +23012,7 @@
    "brand": "PEANUTS Cafe",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000002375.000024488.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "限定トートバッグ、ポーチ、グラス、ドリンクチケットなど9点。",
     "howToBuy": "神戸・原宿・大阪は1/1、南町田・名古屋は1/2発売。"
@@ -23029,7 +23031,6 @@
    "endAt": "2027-01-11",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2026-12-25",
    "saleTime": null,
    "payBy": null,
@@ -23038,6 +23039,7 @@
    "brand": "上高地あずさ珈琲",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000191.000177867.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "珈琲チケット12枚、トートバッグ、ボトル、珈琲豆、りんごなど8点。",
     "conditions": "全店1,500セット。予約なし。"
@@ -23056,7 +23058,6 @@
    "endAt": "2026-12-25",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2026-12-26",
    "saleTime": null,
    "payBy": null,
@@ -23065,6 +23066,7 @@
    "brand": "台湾甜商店",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000144.000036360.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "500円チケット5枚、白桃烏龍茶、パイナップルケーキ2個。",
     "howToBuy": "店頭予約あり、販売は12/26〜1/4。"
@@ -23083,7 +23085,6 @@
    "endAt": "2027-01-03",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2026-12-21",
    "saleTime": null,
    "payBy": null,
@@ -23092,6 +23093,7 @@
    "brand": "ディッパーダン",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000037.000086361.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "クレープ引換券5枚。",
     "howToBuy": "一部店舗で12/21以降順次販売。"
@@ -23110,7 +23112,6 @@
    "endAt": "2027-01-03",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2026-12-21",
    "saleTime": null,
    "payBy": null,
@@ -23119,6 +23120,7 @@
    "brand": "ディッパーダン",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000037.000086361.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "クレープ引換券10枚とカレンダー。",
     "howToBuy": "一部店舗で12/21以降順次販売。"
@@ -23137,7 +23139,6 @@
    "endAt": "2027-01-03",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2026-12-21",
    "saleTime": null,
    "payBy": null,
@@ -23146,6 +23147,7 @@
    "brand": "ディッパーダン",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000037.000086361.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "クレープ引換券15枚、カレンダー、エコバッグ。",
     "howToBuy": "一部店舗で12/21以降順次販売。"
@@ -23164,7 +23166,6 @@
    "endAt": "2027-01-12",
    "endTime": "16:00",
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -23173,6 +23174,7 @@
    "brand": "タイガー魔法瓶",
    "officialUrl": "https://www.tiger-corporation.com/ja/jpn/product/lucky-bag2027/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "土鍋圧力IH炊飯器、電気ケトル、オーブントースター、真空断熱ボトルのセット。"
    }
@@ -23189,7 +23191,6 @@
    "endAt": "2027-01-12",
    "endTime": "16:00",
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -23198,6 +23199,7 @@
    "brand": "タイガー魔法瓶",
    "officialUrl": "https://www.tiger-corporation.com/ja/jpn/product/lucky-bag2027/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "圧力IH炊飯器、電気ケトル、ホットプレート、真空断熱ボトルのセット。"
    }
@@ -23214,7 +23216,6 @@
    "endAt": "2027-01-12",
    "endTime": "16:00",
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -23223,6 +23224,7 @@
    "brand": "タイガー魔法瓶",
    "officialUrl": "https://www.tiger-corporation.com/ja/jpn/product/lucky-bag2027/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "真空断熱ボトル・炭酸ボトルの詰め合わせ。"
    }
@@ -23239,7 +23241,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -23248,6 +23249,7 @@
    "brand": "エレコム",
    "officialUrl": "https://shop.elecom.co.jp/category/HAPPYBOX/4549550482080.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "howToBuy": "数量限定の予約商品。",
     "receive": "2026年12月末から順次お届け。"
@@ -23266,7 +23268,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -23275,6 +23276,7 @@
    "brand": "エレコム",
    "officialUrl": "https://shop.elecom.co.jp/category/HAPPYBOX/4549550482097.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "howToBuy": "数量限定の予約商品。",
     "receive": "2026年12月末から順次お届け。"
@@ -23293,7 +23295,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -23302,6 +23303,7 @@
    "brand": "エレコム",
    "officialUrl": "https://shop.elecom.co.jp/category/HAPPYBOX/4549550482103.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "howToBuy": "数量限定の予約商品。",
     "receive": "2026年12月末から順次お届け。"
@@ -23320,7 +23322,6 @@
    "endAt": "2026-12-22",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -23329,6 +23330,7 @@
    "brand": "Shokz",
    "officialUrl": "https://jp.shokz.com/pages/2027fukubukuro-pre",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "OpenDots ONE 1台に、対象モデルからランダムでもう1台が入るイヤホン2台セット。",
     "conditions": "数量限定。会員は12/15 23:00から先行販売。"
@@ -23346,7 +23348,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -23355,6 +23356,7 @@
    "brand": "BRUNO",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000224.000090148.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "オーバルホットプレートにスチーマー(グレージュ)またはグリルプレート(ブラック)などを組み合わせたセット。"
    }
@@ -23371,7 +23373,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -23380,6 +23381,7 @@
    "brand": "BRUNO",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000224.000090148.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "コンパクトホットプレート、セラミックコート鍋、グリルプレート、スパイスミルのセット。"
    }
@@ -23396,7 +23398,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -23405,6 +23406,7 @@
    "brand": "BRUNO",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000224.000090148.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "圧力クッカー、レンジ調理器、箸セット。"
    }
@@ -23421,7 +23423,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -23430,6 +23431,7 @@
    "brand": "BRUNO",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000224.000090148.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "自動調理ポット0.6Lとスープジャーのセット。"
    }
@@ -23446,7 +23448,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -23455,6 +23456,7 @@
    "brand": "HARIO",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000083.000068597.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "耐熱ガラス製品などの調理向けセット。中身公開型。"
    }
@@ -23471,7 +23473,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -23480,6 +23481,7 @@
    "brand": "HARIO",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000083.000068597.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "コーヒー器具のセット。中身公開型。"
    }
@@ -23496,7 +23498,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -23505,6 +23506,7 @@
    "brand": "HARIO",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000083.000068597.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "猫向け用品のセット。中身公開型。"
    }
@@ -23521,7 +23523,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -23530,6 +23531,7 @@
    "brand": "HARIO",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000083.000068597.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "犬向け用品のセット。中身公開型。"
    }
@@ -23546,7 +23548,6 @@
    "endAt": "2026-12-25",
    "endTime": "13:00",
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2027-01-04",
    "saleTime": null,
    "payBy": null,
@@ -23555,6 +23556,7 @@
    "brand": "丸善ジュンク堂書店",
    "officialUrl": "https://www.maruzenjunkudo.co.jp/pages/st-fukubukuro2027",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "パーカーのボールペン、手作りノート、ブックカバー、レトルト食品など。"
    }
@@ -23571,7 +23573,6 @@
    "endAt": "2026-12-25",
    "endTime": "13:00",
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2027-01-04",
    "saleTime": null,
    "payBy": null,
@@ -23580,6 +23581,7 @@
    "brand": "丸善ジュンク堂書店",
    "officialUrl": "https://www.maruzenjunkudo.co.jp/pages/st-fukubukuro2027",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "パーカーの万年筆、手作りノート、読書グッズ、レトルト食品など5点。"
    }
@@ -23596,7 +23598,6 @@
    "endAt": "2026-12-25",
    "endTime": "13:00",
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2027-01-04",
    "saleTime": null,
    "payBy": null,
@@ -23604,7 +23605,8 @@
    "category": "books",
    "brand": "丸善ジュンク堂書店",
    "officialUrl": "https://www.maruzenjunkudo.co.jp/pages/st-fukubukuro2027",
-   "verifiedAt": "2026-12-11"
+   "verifiedAt": "2026-12-11",
+   "resultTime": null
   },
   {
    "id": "yuzawaya-2027-keito",
@@ -23618,7 +23620,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -23627,6 +23628,7 @@
    "brand": "ユザワヤ",
    "officialUrl": "https://www.yuzawaya.co.jp/landingpage/fukubukuro/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "毛糸の福袋。"
    }
@@ -23643,7 +23645,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -23652,6 +23653,7 @@
    "brand": "ユザワヤ",
    "officialUrl": "https://www.yuzawaya.co.jp/landingpage/fukubukuro/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "生地の詰め合わせ。"
    }
@@ -23668,7 +23670,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -23677,6 +23678,7 @@
    "brand": "ユザワヤ",
    "officialUrl": "https://www.yuzawaya.co.jp/landingpage/fukubukuro/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "ビーズの詰め合わせ。"
    }
@@ -23693,7 +23695,6 @@
    "endAt": "2027-01-15",
    "endTime": "12:00",
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2027-01-02",
    "saleTime": null,
    "payBy": null,
@@ -23702,6 +23703,7 @@
    "brand": "たち吉",
    "officialUrl": "https://tachikichi.jp/c/i000000/i010000",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "和食器の詰め合わせ全4コース。",
     "receive": "元日明けの1/2着は12/27までの注文が対象。"
@@ -23719,7 +23721,6 @@
    "endAt": "2027-01-15",
    "endTime": "12:00",
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2027-01-02",
    "saleTime": null,
    "payBy": null,
@@ -23728,6 +23729,7 @@
    "brand": "たち吉",
    "officialUrl": "https://tachikichi.jp/c/i000000/i010000",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "九谷焼の器の福箱。",
     "receive": "1/2着は12/20までの注文が対象。"
@@ -23745,7 +23747,6 @@
    "endAt": "2026-12-15",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -23754,6 +23755,7 @@
    "brand": "チャイハネ",
    "officialUrl": "https://www.cayhane.jp/shop/e/eca201929/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "Kahikoブランドのレディース福袋。",
     "receive": "12月下旬発送予定。"
@@ -23771,7 +23773,6 @@
    "endAt": "2026-12-15",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -23780,6 +23781,7 @@
    "brand": "チャイハネ",
    "officialUrl": "https://www.cayhane.jp/shop/e/eca201929/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "天然石の原石の福箱。",
     "conditions": "10点限定。"
@@ -23798,7 +23800,6 @@
    "endAt": "2026-12-21",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -23807,6 +23808,7 @@
    "brand": "ペットショップジョーカー",
    "officialUrl": "https://www.joker.co.jp/product/fukubukuro/index.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "犬用の福袋。",
     "conditions": "予定数に達し次第終了。"
@@ -23825,7 +23827,6 @@
    "endAt": "2026-12-21",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -23834,6 +23835,7 @@
    "brand": "ペットショップジョーカー",
    "officialUrl": "https://www.joker.co.jp/product/fukubukuro/index.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "猫用おやつの詰め合わせ。",
     "conditions": "予定数に達し次第終了。"
@@ -23852,7 +23854,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -23861,6 +23862,7 @@
    "brand": "ホビコレ",
    "officialUrl": "https://www.hobby-shop.jp/index.php?dispatch=pages.view&page_id=85&sl=",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "プラモデルの詰め合わせ。",
     "sizes": "ほかに車・飛行機などのジャンル別福袋あり。"
@@ -23878,7 +23880,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -23887,6 +23888,7 @@
    "brand": "KSC",
    "officialUrl": "https://ksc-guns.co.jp/news/first-come-first-served-ksc-lucky-bag-2027-to-be-released/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "エアガン・モデルガン関連品とオンラインストア用クーポンのセット。",
     "conditions": "会員限定。",
@@ -23906,7 +23908,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -23915,6 +23916,7 @@
    "brand": "KSC",
    "officialUrl": "https://ksc-guns.co.jp/news/first-come-first-served-ksc-lucky-bag-2027-to-be-released/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "エアガン・モデルガン関連品とオンラインストア用クーポンのセット。",
     "conditions": "会員限定。",
@@ -23934,7 +23936,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -23943,6 +23944,7 @@
    "brand": "アキバホビー",
    "officialUrl": "https://shop.akbh.jp/blogs/news_pickup/2026-2027-luckybag",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "東方Projectグッズの福袋。タペストリーかラバーマットを必ず封入。",
     "receive": "12/1以降の予約は1/11以降に出荷。"
@@ -23960,7 +23962,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -23969,6 +23970,7 @@
    "brand": "ネイル工房",
    "officialUrl": "https://shop.nailkoubou.com/pages/2027happybag",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "ジェルネイル25本の福袋。内容はランダム。"
    }
@@ -23985,7 +23987,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -23994,6 +23995,7 @@
    "brand": "ネイル工房",
    "officialUrl": "https://shop.nailkoubou.com/pages/2027happybag",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "マグネットネイル中心のジェル12本。"
    }
@@ -24010,7 +24012,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -24018,7 +24019,8 @@
    "category": "fashion",
    "brand": "PEACH JOHN(ピーチ・ジョン)",
    "officialUrl": "https://www.peachjohn.co.jp/shop/e/eal-happybag/",
-   "verifiedAt": "2026-12-11"
+   "verifiedAt": "2026-12-11",
+   "resultTime": null
   },
   {
    "id": "takaq-2027-mens",
@@ -24032,7 +24034,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -24041,6 +24042,7 @@
    "brand": "TAKA-Q(タカキュー)",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000049.000167693.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "中綿アウター、カジュアルシャツ、インナーカットソー2点の計4点。",
     "conditions": "公式オンラインショップ限定90個。なくなり次第終了。",
@@ -24061,7 +24063,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -24070,6 +24071,7 @@
    "brand": "nano universe(ナノ・ユニバース)",
    "officialUrl": "https://store.nanouniverse.jp/blogs/news/nano-universe-2027-happy-bag",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "receive": "発送は2027年1月上旬頃の予定。",
     "sizes": "中身の組み合わせが異なる2パターン。"
@@ -24087,7 +24089,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -24096,6 +24097,7 @@
    "brand": "ikka(イッカ)",
    "officialUrl": "https://tokyodesignchannel.com/f/ikka-fukubukuro-2027-preorder",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "アウター、カーディガン、プルオーバーなど6点セット。",
     "conditions": "在庫がなくなり次第終了。"
@@ -24113,7 +24115,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -24122,6 +24123,7 @@
    "brand": "ikka(イッカ)",
    "officialUrl": "https://tokyodesignchannel.com/f/ikka-fukubukuro-2027-preorder",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "ステンカラーコートを含む5点セット。",
     "conditions": "在庫がなくなり次第終了。"
@@ -24139,7 +24141,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -24148,6 +24149,7 @@
    "brand": "ikka(イッカ)",
    "officialUrl": "https://tokyodesignchannel.com/f/ikka-fukubukuro-2027-preorder",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "チェスターコートを含む5点セット。",
     "conditions": "在庫がなくなり次第終了。"
@@ -24165,7 +24167,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -24174,6 +24175,7 @@
    "brand": "MAJESTIC LEGON(マジェスティックレゴン)",
    "officialUrl": "https://store.cityhill.co.jp/item/948874.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "アウター、ニットチュニック、ボトム、バッグ（35,750円相当）。",
     "howToBuy": "予約商品。",
@@ -24194,7 +24196,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -24203,6 +24204,7 @@
    "brand": "MAJESTIC LEGON(マジェスティックレゴン)",
    "officialUrl": "https://store.cityhill.co.jp/item/948873.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "アウター、カーディガン、ワンピース、バッグ（35,750円相当）。",
     "howToBuy": "予約商品。",
@@ -24223,7 +24225,6 @@
    "endAt": "2027-01-01",
    "endTime": "11:59",
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
@@ -24232,6 +24233,7 @@
    "brand": "Candy Stripper(キャンディストリッパー)",
    "officialUrl": "https://store.candystripper.jp/c/goods/1269971",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "中綿ジャケット、ニットトップス、シュシュ、ショルダーバッグの4点と新春宝くじ。",
     "conditions": "数量限定。"
@@ -24249,7 +24251,6 @@
    "endAt": "2026-12-15",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -24258,6 +24259,7 @@
    "brand": "チャイハネ",
    "officialUrl": "https://www.cayhane.jp/shop/e/ecay12011/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "レディース向けアクセサリーの福袋。",
     "conditions": "メンズは完売。",
@@ -24276,7 +24278,6 @@
    "endAt": "2026-12-20",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
@@ -24285,6 +24286,7 @@
    "brand": "YAMADAYA(ヤマダヤ)",
    "officialUrl": "https://www.ymdy.co.jp/2027_luckybag2/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "税抜2万円・3万円・5万円などの洋服福袋。",
     "howToBuy": "予約は店頭のみ（会員登録が必要）。",
@@ -24305,7 +24307,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -24314,6 +24315,7 @@
    "brand": "ROXY(ロキシー)",
    "officialUrl": "https://boardriders.co.jp/products/rz5359122",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "中身は届いてからのお楽しみ。",
     "howToBuy": "オンラインストア・直営店限定。",
@@ -24333,7 +24335,6 @@
    "endAt": "2026-12-20",
    "endTime": "23:59",
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -24342,6 +24343,7 @@
    "brand": "好日山荘",
    "officialUrl": "https://mall.kojitusanso.co.jp/products/2027marmot_wa",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "ダウンジャケット、ハーフジップシャツ、小物（37,000円相当）。",
     "conditions": "数量限定。",
@@ -24360,7 +24362,6 @@
    "endAt": "2026-12-20",
    "endTime": "23:59",
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -24369,6 +24370,7 @@
    "brand": "好日山荘",
    "officialUrl": "https://mall.kojitusanso.co.jp/products/2027millet_mb",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "ジャケット、長袖シャツ、小物（60,000円相当）。",
     "conditions": "数量限定。",
@@ -24387,7 +24389,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -24396,6 +24397,7 @@
    "brand": "メガスポーツ",
    "officialUrl": "https://store.megasports.jp/feature/fukubukuro/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "howToBuy": "オンラインショップ限定の先行予約。",
     "conditions": "在庫がなくなり次第終了。",
@@ -24416,7 +24418,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -24425,6 +24426,7 @@
    "brand": "メガスポーツ",
    "officialUrl": "https://store.megasports.jp/feature/fukubukuro/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "howToBuy": "オンラインショップ限定の先行予約。",
     "conditions": "在庫がなくなり次第終了。",
@@ -24445,7 +24447,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -24454,6 +24455,7 @@
    "brand": "メガスポーツ",
    "officialUrl": "https://store.megasports.jp/feature/fukubukuro/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "howToBuy": "オンラインショップ限定の先行予約。",
     "conditions": "在庫がなくなり次第終了。",
@@ -24474,7 +24476,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -24483,6 +24484,7 @@
    "brand": "メガスポーツ",
    "officialUrl": "https://store.megasports.jp/feature/fukubukuro/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "howToBuy": "オンラインショップ限定の先行予約。",
     "conditions": "在庫がなくなり次第終了。",
@@ -24503,7 +24505,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -24512,6 +24513,7 @@
    "brand": "メガスポーツ",
    "officialUrl": "https://store.megasports.jp/feature/fukubukuro/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "howToBuy": "オンラインショップ限定の先行予約。",
     "conditions": "在庫がなくなり次第終了。",
@@ -24532,7 +24534,6 @@
    "endAt": "2026-12-31",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2026-12-21",
    "saleTime": null,
    "payBy": null,
@@ -24541,6 +24542,7 @@
    "brand": "DADWAY(ダッドウェイ)",
    "officialUrl": "https://www.dadway-onlineshop.com/shop/g/gSTEG2701/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "エルゴベビーの抱っこひもOMNI Classicとmetro3のセット。"
    }
@@ -24557,7 +24559,6 @@
    "endAt": "2026-12-31",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2026-12-21",
    "saleTime": null,
    "payBy": null,
@@ -24566,6 +24567,7 @@
    "brand": "DADWAY(ダッドウェイ)",
    "officialUrl": "https://www.dadway-onlineshop.com/shop/g/gSTEG2702/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "抱っこひもとバウンサーのセット。"
    }
@@ -24582,7 +24584,6 @@
    "endAt": "2026-12-31",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2026-12-21",
    "saleTime": null,
    "payBy": null,
@@ -24591,6 +24592,7 @@
    "brand": "DADWAY(ダッドウェイ)",
    "officialUrl": "https://www.dadway-onlineshop.com/shop/g/gSTAD2612019/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "タオルセットとぬいぐるみのセット。"
    }
@@ -24607,7 +24609,6 @@
    "endAt": "2026-12-31",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2026-12-21",
    "saleTime": null,
    "payBy": null,
@@ -24616,6 +24617,7 @@
    "brand": "DADWAY(ダッドウェイ)",
    "officialUrl": "https://www.dadway-onlineshop.com/shop/g/gSTAD2612014/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "エイデンアンドアネイの足つきスリーパーとブランケット。"
    }
@@ -24632,7 +24634,6 @@
    "endAt": "2026-12-31",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2026-12-21",
    "saleTime": null,
    "payBy": null,
@@ -24641,6 +24642,7 @@
    "brand": "DADWAY(ダッドウェイ)",
    "officialUrl": "https://www.dadway-onlineshop.com/shop/g/gSTAD2612017/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "おくるみとラトルソックスのセット。"
    }
@@ -24657,7 +24659,6 @@
    "endAt": "2026-12-18",
    "endTime": "17:00",
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
@@ -24666,6 +24667,7 @@
    "brand": "ホテルニューグランド",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000002691.000030117.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "モカルーロ柄ブランケット、レトルト、焼菓子、レストラン優待券など全13品。",
     "conditions": "限定300個。",
@@ -24686,7 +24688,6 @@
    "endAt": "2026-12-18",
    "endTime": "17:00",
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
@@ -24695,6 +24696,7 @@
    "brand": "ホテルニューグランド",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000002691.000030117.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "ドリアやハンバーグなどの冷凍食品と保冷バッグの全9品。",
     "conditions": "限定100個。",
@@ -24715,7 +24717,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2027-01-01",
    "saleTime": "10:00",
    "payBy": null,
@@ -24724,6 +24725,7 @@
    "brand": "ホテルニューグランド",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000002691.000030117.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "ブランケット、タンブラー、コーヒーチケット、レストラン優待券など全5品。",
     "conditions": "限定100個。"
@@ -24742,7 +24744,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2027-01-03",
    "saleTime": "09:00",
    "payBy": null,
@@ -24751,6 +24752,7 @@
    "brand": "ホテルニューグランド",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000002691.000030117.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "ブランケット、保冷バッグ、冷凍食品、ソフトクリームチケットなど全6品。",
     "conditions": "限定100個。"
@@ -24769,7 +24771,6 @@
    "endAt": "2027-01-05",
    "endTime": "23:59",
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2027-01-20",
    "saleTime": null,
    "payBy": null,
@@ -24778,6 +24779,7 @@
    "brand": "神戸ポートピアホテル",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000432.000040183.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "スイートルーム1泊2名・朝食付の宿泊券。",
     "conditions": "限定20枚。",
@@ -24798,7 +24800,6 @@
    "endAt": "2027-01-05",
    "endTime": "23:59",
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2027-01-20",
    "saleTime": null,
    "payBy": null,
@@ -24807,6 +24808,7 @@
    "brand": "神戸ポートピアホテル",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000432.000040183.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "対象の3レストランから選べるペアのコースランチ券。",
     "conditions": "限定45枚。",
@@ -24827,7 +24829,6 @@
    "endAt": "2027-01-05",
    "endTime": "23:59",
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2027-01-09",
    "saleTime": null,
    "payBy": null,
@@ -24836,6 +24837,7 @@
    "brand": "神戸ポートピアホテル",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000432.000040183.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "冷凍のカレー類3種とスープ3種。",
     "receive": "1/9から順次発送、送料別。"
@@ -24854,7 +24856,6 @@
    "endAt": "2027-01-11",
    "endTime": "23:59",
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -24863,6 +24864,7 @@
    "brand": "東京ステーションホテル",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000002705.000030117.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "リバティ生地のクッション・トート・ポーチ、タオルなどのセット。",
     "conditions": "限定10セット。"
@@ -24881,7 +24883,6 @@
    "endAt": "2027-01-11",
    "endTime": "23:59",
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -24890,6 +24891,7 @@
    "brand": "東京ステーションホテル",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000002705.000030117.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "ペアのカップ&ソーサー、ティーポット、フレーバーティー2缶。"
    }
@@ -24906,7 +24908,6 @@
    "endAt": "2027-01-11",
    "endTime": "23:59",
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -24915,6 +24916,7 @@
    "brand": "東京ステーションホテル",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000002705.000030117.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "カップ&ソーサー、ティーポット、コーヒー2種。"
    }
@@ -24931,7 +24933,6 @@
    "endAt": "2027-01-10",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -24940,6 +24941,7 @@
    "brand": "横浜ベイホテル東急",
    "officialUrl": "https://www.tokyuhotels.co.jp/yokohamabay-h/feature/fukubukuro-2027/index.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "最大7名の1泊2食付と写真撮影。",
     "howToBuy": "先着。",
@@ -24960,7 +24962,6 @@
    "endAt": "2027-01-10",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -24969,6 +24970,7 @@
    "brand": "横浜ベイホテル東急",
    "officialUrl": "https://www.tokyuhotels.co.jp/yokohamabay-h/feature/fukubukuro-2027/index.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "スイートに最長24時間滞在、2名分の3食と特典付き。",
     "conditions": "限定1本。"
@@ -24987,7 +24989,6 @@
    "endAt": "2027-01-10",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -24996,6 +24997,7 @@
    "brand": "横浜ベイホテル東急",
    "officialUrl": "https://www.tokyuhotels.co.jp/yokohamabay-h/feature/fukubukuro-2027/index.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "館内3レストランのディナーを各1回利用できるペア券。",
     "conditions": "限定3本。"
@@ -25014,7 +25016,6 @@
    "endAt": "2027-01-10",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -25023,6 +25024,7 @@
    "brand": "横浜ベイホテル東急",
    "officialUrl": "https://www.tokyuhotels.co.jp/yokohamabay-h/feature/fukubukuro-2027/index.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "館内レストランの平日ランチのペア利用券。",
     "conditions": "限定5本。"
@@ -25041,7 +25043,6 @@
    "endAt": "2026-12-25",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -25050,6 +25051,7 @@
    "brand": "フジドリームエアラインズ(FDA)",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000980.000046341.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "オリジナル・新商品を含むFDAグッズの詰め合わせ。",
     "conditions": "限定150セット。",
@@ -25069,7 +25071,6 @@
    "endAt": "2026-12-25",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -25078,6 +25079,7 @@
    "brand": "フジドリームエアラインズ(FDA)",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000980.000046341.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "福袋限定パーカー、マグカップ、ステッカーなど。",
     "howToBuy": "受注販売。",
@@ -25096,7 +25098,6 @@
    "endAt": "2026-12-25",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -25105,6 +25106,7 @@
    "brand": "フジドリームエアラインズ(FDA)",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000980.000046341.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "脱出スライドを再利用したバッグなど。",
     "conditions": "限定2セット。"
@@ -25123,7 +25125,6 @@
    "endAt": "2026-12-25",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -25132,6 +25133,7 @@
    "brand": "フジドリームエアラインズ(FDA)",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000980.000046341.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "脱出スライドを再利用したポーチなど。",
     "conditions": "限定2セット。"
@@ -25150,7 +25152,6 @@
    "endAt": "2026-12-17",
    "endTime": "17:00",
    "resultAt": "2026-12-22",
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -25159,6 +25160,7 @@
    "brand": "能勢電鉄",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000002635.000005179.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "運転・車掌体験などから希望を組む車庫での90分体験。",
     "conditions": "6組限定。",
@@ -25178,7 +25180,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -25187,6 +25188,7 @@
    "brand": "四国水族館",
    "officialUrl": "https://shikoku-aquarium.jp/news/archive/2007/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "ニホンカワウソ特大ぬいぐるみなど全16点。",
     "howToBuy": "先着。",
@@ -25209,7 +25211,6 @@
    "endAt": "2027-01-03",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2027-01-01",
    "saleTime": "09:00",
    "payBy": null,
@@ -25218,6 +25219,7 @@
    "brand": "四国水族館",
    "officialUrl": "https://shikoku-aquarium.jp/news/archive/2007/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "ニホンカワウソ特大ぬいぐるみなど全16点。",
     "howToBuy": "先着。",
@@ -25238,7 +25240,6 @@
    "endAt": "2026-12-20",
    "endTime": null,
    "resultAt": "2026-12-25",
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -25247,6 +25248,7 @@
    "brand": "湯風景しおり",
    "officialUrl": "http://yufukeishiorinews.blogspot.com/2026/12/2027125.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "入浴回数券(11回分)、1回券4枚、フェイスタオル。",
     "howToBuy": "申込みは館内受付。",
@@ -25264,10 +25266,9 @@
    "channel": "店頭",
    "startAt": null,
    "startTime": null,
-   "endAt": null,
+   "endAt": "2027-01-04",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2027-01-03",
    "saleTime": null,
    "payBy": null,
@@ -25276,6 +25277,7 @@
    "brand": "阪急百貨店",
    "officialUrl": "https://www.hankyu-dept.co.jp/honten/shopnews/detail/12719432_2067.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "食品・美容・リビングなどの福袋。",
     "howToBuy": "1/3・4に店頭販売、一部ブランドは店頭で予約受付中。"
@@ -25294,7 +25296,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2027-01-03",
    "saleTime": "10:30",
    "payBy": null,
@@ -25303,6 +25304,7 @@
    "brand": "阪急百貨店",
    "officialUrl": "https://www.hankyu-dept.co.jp/honten/shopnews/detail/12721017_2067.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "洋菓子や紅茶などの食品ブランド福袋。",
     "howToBuy": "1/3のみ。",
@@ -25321,7 +25323,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -25330,6 +25331,7 @@
    "brand": "阪神百貨店",
    "officialUrl": "https://www.hanshin-dept.jp/hshonten/shopnews/detail/12718774_3429.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "親子の陶芸・絵付け体験と資料館見学。",
     "howToBuy": "1/10開催、LINEで受付し店頭で入金。"
@@ -25348,7 +25350,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -25357,6 +25358,7 @@
    "brand": "イトーヨーカドー",
    "officialUrl": "https://iyec.itoyokado.co.jp/shop/g/g4562247244433/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "フルーツサンド、羊羹、ジュレの詰め合わせ。",
     "receive": "12/24以降発送、送料別。"
@@ -25368,14 +25370,13 @@
    "companyId": "itoyokado",
    "name": "【福袋】リンツ お楽しみ袋",
    "price": 2484,
-   "contents": null,
+   "contents": "リンドール3種(ミルク、アソート、ピスタチオ各3個)とチョコウェイファー2種を、ベロア生地の保冷バッグに詰め合わせ。12/24以降に発送。",
    "channel": "ネット",
    "startAt": null,
    "startTime": null,
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -25383,7 +25384,8 @@
    "category": "food",
    "brand": "イトーヨーカドー",
    "officialUrl": "https://iyec.itoyokado.co.jp/shop/r/rW5/",
-   "verifiedAt": "2026-12-11"
+   "verifiedAt": "2026-12-11",
+   "resultTime": null
   },
   {
    "id": "itoyokado-2027-tfal",
@@ -25397,7 +25399,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -25406,6 +25407,7 @@
    "brand": "イトーヨーカドー",
    "officialUrl": "https://iyec.itoyokado.co.jp/shop/r/rW5/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "電気ケトルとフライパンのセット。"
    }
@@ -25419,10 +25421,9 @@
    "channel": "ネット",
    "startAt": null,
    "startTime": null,
-   "endAt": null,
+   "endAt": "2027-01-05",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -25431,6 +25432,7 @@
    "brand": "ディノス",
    "officialUrl": "https://www.dinos.co.jp/fukubukuro_s/gourmet/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "特大うなぎ蒲焼3尾とまぶし丼4食分。"
    }
@@ -25444,10 +25446,9 @@
    "channel": "ネット",
    "startAt": null,
    "startTime": null,
-   "endAt": null,
+   "endAt": "2027-01-05",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -25456,6 +25457,7 @@
    "brand": "ディノス",
    "officialUrl": "https://www.dinos.co.jp/fukubukuro_s/gourmet/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "冷凍牛丼の具12袋とオリジナル丼。",
     "conditions": "限定100個。"
@@ -25474,7 +25476,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -25483,6 +25484,7 @@
    "brand": "ルタオ",
    "officialUrl": "https://www.letao.jp/category/HAPPYBAG/J1055.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "チーズケーキなど洋菓子中心の詰め合わせ。",
     "receive": "最短お届けは2026年12/26。"
@@ -25500,7 +25502,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -25509,6 +25510,7 @@
    "brand": "ルタオ",
    "officialUrl": "https://www.letao.jp/category/HAPPYBAG/J1056.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "チーズケーキなど洋菓子中心の詰め合わせ。",
     "receive": "最短お届けは2026年12/26。"
@@ -25526,7 +25528,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -25535,6 +25536,7 @@
    "brand": "ルタオ",
    "officialUrl": "https://www.letao.jp/category/HAPPYBAG/J1057.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "チーズケーキなど洋菓子中心の詰め合わせ。",
     "receive": "最短お届けは2026年12/26。"
@@ -25552,7 +25554,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -25561,6 +25562,7 @@
    "brand": "ルタオ",
    "officialUrl": "https://www.letao.jp/category/HAPPYBAG/J1058.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "チーズケーキなど洋菓子中心の詰め合わせ。",
     "receive": "最短お届けは2026年12/26。"
@@ -25578,7 +25580,6 @@
    "endAt": "2026-12-27",
    "endTime": "18:00",
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2027-01-08",
    "saleTime": null,
    "payBy": null,
@@ -25587,6 +25588,7 @@
    "brand": "伊藤軒",
    "officialUrl": "https://kyoto-itoken.shop-pro.jp/?pid=194276844",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "お菓子18種20個。",
     "receive": "1/8以降順次発送。"
@@ -25604,7 +25606,6 @@
    "endAt": "2026-12-27",
    "endTime": "18:00",
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -25613,6 +25614,7 @@
    "brand": "伊藤軒",
    "officialUrl": "https://kyoto-itoken.shop-pro.jp/?mode=grp&gid=2766377",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "お菓子26種28個とクーポン1枚。",
     "receive": "1/8以降順次発送。"
@@ -25630,7 +25632,6 @@
    "endAt": "2026-12-27",
    "endTime": "18:00",
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -25639,6 +25640,7 @@
    "brand": "伊藤軒",
    "officialUrl": "https://kyoto-itoken.shop-pro.jp/?mode=grp&gid=2766377",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "お菓子30種32個とクーポン3枚。",
     "receive": "1/8以降順次発送。"
@@ -25656,7 +25658,6 @@
    "endAt": "2027-01-12",
    "endTime": "16:00",
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -25665,6 +25666,7 @@
    "brand": "新潟味のれん本舗",
    "officialUrl": "https://www.ajinoren.co.jp/shop/g/g8484/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "せんべい・おかきなど10種の詰め合わせ（送料無料）。",
     "conditions": "数量限定。",
@@ -25684,7 +25686,6 @@
    "endAt": "2027-01-26",
    "endTime": "09:59",
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -25693,6 +25694,7 @@
    "brand": "長崎心泉堂",
    "officialUrl": "https://www.kasutera1ban.com/c/newyear/huku-sanrio",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "ハローキティ仕様のカステラ福袋（送料込）。"
    },
@@ -25710,7 +25712,6 @@
    "endAt": "2026-12-14",
    "endTime": "23:59",
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2026-12-22",
    "saleTime": null,
    "payBy": null,
@@ -25719,6 +25720,7 @@
    "brand": "ベノア",
    "officialUrl": "https://www.benoist.co.jp/SHOP/-20501446.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "スコーン・紅茶・ジャムなど6点。",
     "receive": "送料別、12/22から順次発送。"
@@ -25737,7 +25739,6 @@
    "endAt": "2026-12-28",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2027-01-05",
    "saleTime": null,
    "payBy": null,
@@ -25746,6 +25747,7 @@
    "brand": "ママノチョコレート",
    "officialUrl": "https://mamano-chocolate.com/collections",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "数量限定のチョコレート系福袋。",
     "receive": "2027年1/5〜1/11に順次発送。"
@@ -25763,7 +25765,6 @@
    "endAt": "2026-12-28",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2027-01-05",
    "saleTime": null,
    "payBy": null,
@@ -25772,6 +25773,7 @@
    "brand": "ママノチョコレート",
    "officialUrl": "https://mamano-chocolate.com/collections",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "数量限定のチョコレート系福袋。",
     "receive": "2027年1/5〜1/11に順次発送。"
@@ -25789,7 +25791,6 @@
    "endAt": "2026-12-28",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2027-01-05",
    "saleTime": null,
    "payBy": null,
@@ -25798,6 +25799,7 @@
    "brand": "ママノチョコレート",
    "officialUrl": "https://mamano-chocolate.com/collections",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "数量限定のチョコレート系福袋。",
     "receive": "2027年1/5〜1/11に順次発送。"
@@ -25815,7 +25817,6 @@
    "endAt": "2026-12-28",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2027-01-05",
    "saleTime": null,
    "payBy": null,
@@ -25824,6 +25825,7 @@
    "brand": "ママノチョコレート",
    "officialUrl": "https://mamano-chocolate.com/collections",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "数量限定のチョコレート系福袋。",
     "receive": "2027年1/5〜1/11に順次発送。"
@@ -25841,7 +25843,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -25850,6 +25851,7 @@
    "brand": "This is CHIFFON CAKE.",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000248.000083419.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "シフォンケーキ2台とカッサータ2つなど（送料込）。",
     "receive": "お届けは12/26〜1/31。"
@@ -25868,7 +25870,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -25877,6 +25878,7 @@
    "brand": "This is CHIFFON CAKE.",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000248.000083419.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "カッサータサンド3種計12個（送料込）。",
     "receive": "お届けは12/26〜1/31。"
@@ -25895,7 +25897,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
@@ -25904,6 +25905,7 @@
    "brand": "ランディーズドーナツ",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000052.000152772.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "ドーナツ6個、ドーナツ券3枚、限定Tシャツ、バッグなど。",
     "howToBuy": "渋谷代官山店は1/3から。"
@@ -25922,7 +25924,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
@@ -25931,6 +25932,7 @@
    "brand": "ランディーズドーナツ",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000052.000152772.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "ドーナツ2個、ドーナツ券2枚、クリアボトルなど。",
     "howToBuy": "渋谷代官山店は1/3から。"
@@ -25949,7 +25951,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -25958,6 +25959,7 @@
    "brand": "茅乃舎(久原本家)",
    "officialUrl": "https://www.kubara.jp/selection/medetabako/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "限定の橙ぽん酢やだし等の詰め合わせと限定の飯茶碗。",
     "receive": "12/18以降お届け。"
@@ -25975,7 +25977,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -25984,6 +25985,7 @@
    "brand": "茅乃舎(久原本家)",
    "officialUrl": "https://www.kubara.jp/selection/medetabako/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "限定の橙ぽん酢やだし等の詰め合わせと限定の琺瑯保存容器。",
     "receive": "12/18以降お届け。"
@@ -26001,7 +26003,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -26010,6 +26011,7 @@
    "brand": "茅乃舎(久原本家)",
    "officialUrl": "https://www.kubara.jp/selection/medetabako/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "限定の橙ぽん酢やだし等の詰め合わせとぽち袋。",
     "receive": "12/18以降お届け。"
@@ -26027,7 +26029,6 @@
    "endAt": "2026-12-28",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -26036,6 +26037,7 @@
    "brand": "やまや",
    "officialUrl": "https://www.onlineshop-yamaya.com/lp/fukubukuro.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "宮崎牛、もつ鍋、明太子、いくらなど計9品。",
     "receive": "1月上旬より順次発送。"
@@ -26053,7 +26055,6 @@
    "endAt": "2026-12-28",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -26062,6 +26063,7 @@
    "brand": "やまや",
    "officialUrl": "https://www.onlineshop-yamaya.com/lp/fukubukuro.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "明太子、もつ鍋、馬刺しなど計8品。",
     "receive": "1月上旬より順次発送。"
@@ -26079,7 +26081,6 @@
    "endAt": "2026-12-28",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -26088,6 +26089,7 @@
    "brand": "やまや",
    "officialUrl": "https://www.onlineshop-yamaya.com/lp/fukubukuro.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "明太子、明太いわしなど計7品。",
     "receive": "1月上旬より順次発送。"
@@ -26105,7 +26107,6 @@
    "endAt": "2026-12-28",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -26114,6 +26115,7 @@
    "brand": "やまや",
    "officialUrl": "https://www.onlineshop-yamaya.com/lp/fukubukuro.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "だし商品の福袋。予約特典ポーチ付き。",
     "receive": "1月上旬より順次発送。"
@@ -26131,7 +26133,6 @@
    "endAt": "2026-12-13",
    "endTime": "16:30",
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2027-01-02",
    "saleTime": "09:00",
    "payBy": null,
@@ -26140,6 +26141,7 @@
    "brand": "曽我製麺",
    "officialUrl": "https://sogaseimen.co.jp/blogs/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/2027%E5%B9%B4%E7%A6%8F%E8%A2%8B-%E6%95%B0%E9%87%8F%E9%99%90%E5%AE%9A%E4%BA%88%E7%B4%84%E8%B2%A9%E5%A3%B2%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "生麺5種、スープ5種、チャーシュー、買物券3000円分。",
     "howToBuy": "店頭か電話で予約",
@@ -26163,7 +26165,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -26172,6 +26173,7 @@
    "brand": "キーコーヒー",
    "officialUrl": "https://www.keycoffee.co.jp/news/detail/news_261210",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "真空パックの粉3種(各180g)とドリップ オン3種の詰め合わせ。",
     "howToBuy": "全国の直営ショップで年始の初売りから。",
@@ -26191,7 +26193,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -26200,6 +26201,7 @@
    "brand": "キーコーヒー",
    "officialUrl": "https://www.keycoffee.co.jp/news/detail/news_261210",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "限定ニューイヤーブレンドを含むコーヒー豆5種(各200g)。",
     "howToBuy": "全国の直営ショップで年始の初売りから。",
@@ -26219,7 +26221,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -26228,6 +26229,7 @@
    "brand": "キーコーヒー",
    "officialUrl": "https://www.keycoffee.co.jp/news/detail/news_261210",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "トアルコ トラジャなどコーヒー豆9種(各200g)。",
     "howToBuy": "全国の直営ショップで年始の初売りから。",
@@ -26247,7 +26249,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -26256,6 +26257,7 @@
    "brand": "キーコーヒー",
    "officialUrl": "https://www.keycoffee.co.jp/news/detail/news_261210",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "ブルーマウンテンNo.1など希少豆4種(各400g)。",
     "howToBuy": "全国の直営ショップで年始の初売りから。",
@@ -26275,7 +26277,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -26284,6 +26285,7 @@
    "brand": "キャピタルコーヒー",
    "officialUrl": "https://www.capital-coffee.co.jp/?p=21877",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "ブレンドの粉と缶、ドリップコーヒー3箱のセット。",
     "conditions": "ネット予約は数量限定。"
@@ -26303,7 +26305,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -26312,6 +26313,7 @@
    "brand": "キャピタルコーヒー",
    "officialUrl": "https://www.capital-coffee.co.jp/?p=21877",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "リーフ缶2種とティーバッグの詰め合わせ。",
     "conditions": "ネット予約は数量限定。"
@@ -26331,7 +26333,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2027-01-02",
    "saleTime": null,
    "payBy": null,
@@ -26340,6 +26341,7 @@
    "brand": "キャピタルコーヒー",
    "officialUrl": "https://www.capital-coffee.co.jp/?p=21877",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "howToBuy": "店舗により予約・店頭販売の方法や取扱種類が異なる。本社店は1/4から。"
    }
@@ -26356,7 +26358,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -26365,6 +26366,7 @@
    "brand": "カレルチャペック紅茶店",
    "officialUrl": "https://karelcapek.co.jp/item/01610256.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "紅茶の福袋。",
     "receive": "11月下旬〜12月下旬ごろ発送予定。"
@@ -26382,7 +26384,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -26391,6 +26392,7 @@
    "brand": "ロンドンティールーム",
    "officialUrl": "https://www.london-tearoom-shop.com/SHOP/135965/193790/list.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "紅茶14種(茶葉13種とティーバッグ缶)とトートバッグ。",
     "receive": "12/15以降発送。"
@@ -26408,7 +26410,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -26417,6 +26418,7 @@
    "brand": "ロンドンティールーム",
    "officialUrl": "https://www.london-tearoom-shop.com/SHOP/135965/193790/list.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "紅茶14種(茶葉13種とティーバッグ缶)とトートバッグ。",
     "receive": "12/17以降発送。"
@@ -26434,7 +26436,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -26443,6 +26444,7 @@
    "brand": "バシラーティー",
    "officialUrl": "https://www.basilurtea.jp/SHOP/313199/list.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "ティーバッグの福袋。",
     "howToBuy": "第二弾は12/15 20時発売。",
@@ -26461,7 +26463,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -26470,6 +26471,7 @@
    "brand": "バシラーティー",
    "officialUrl": "https://www.basilurtea.jp/SHOP/313199/list.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "ティーバッグの福袋。",
     "howToBuy": "第二弾は12/15 20時発売。",
@@ -26488,7 +26490,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -26497,6 +26498,7 @@
    "brand": "バシラーティー",
    "officialUrl": "https://www.basilurtea.jp/SHOP/313199/list.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "ミニBOOK缶を集めたセット。",
     "howToBuy": "第二弾は12/15 20時発売。",
@@ -26515,7 +26517,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -26524,6 +26525,7 @@
    "brand": "バシラーティー",
    "officialUrl": "https://www.basilurtea.jp/SHOP/313199/list.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "howToBuy": "第二弾は12/15 20時発売。",
     "conditions": "数量限定。",
@@ -26544,7 +26546,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -26553,6 +26554,7 @@
    "brand": "神戸紅茶",
    "officialUrl": "https://shop.kobetea.co.jp/shopbrand/ct143",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "限定リーフ入りの紅茶詰め合わせ。",
     "conditions": "数量限定。",
@@ -26571,7 +26573,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -26580,6 +26581,7 @@
    "brand": "神戸紅茶",
    "officialUrl": "https://shop.kobetea.co.jp/shopbrand/ct143",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "紅茶の詰め合わせ。",
     "conditions": "数量限定。",
@@ -26598,7 +26600,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -26607,6 +26608,7 @@
    "brand": "神戸紅茶",
    "officialUrl": "https://shop.kobetea.co.jp/shopbrand/ct143",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "紅茶の詰め合わせ。",
     "conditions": "数量限定。",
@@ -26625,7 +26627,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -26634,6 +26635,7 @@
    "brand": "神戸紅茶",
    "officialUrl": "https://shop.kobetea.co.jp/shopbrand/ct143",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "紅茶の詰め合わせ。",
     "conditions": "数量限定。",
@@ -26652,7 +26654,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -26661,6 +26662,7 @@
    "brand": "神戸紅茶",
    "officialUrl": "https://shop.kobetea.co.jp/shopbrand/ct143",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "紅茶の詰め合わせ。",
     "conditions": "数量限定。",
@@ -26679,7 +26681,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -26688,6 +26689,7 @@
    "brand": "神戸紅茶",
    "officialUrl": "https://shop.kobetea.co.jp/shopbrand/ct143",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "ジャム・シロップの詰め合わせ。",
     "conditions": "数量限定。",
@@ -26706,7 +26708,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -26715,6 +26716,7 @@
    "brand": "神戸紅茶",
    "officialUrl": "https://shop.kobetea.co.jp/shopbrand/ct143",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "ジャム・シロップ・コンポートの詰め合わせ。",
     "conditions": "数量限定。",
@@ -26733,7 +26735,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -26742,6 +26743,7 @@
    "brand": "福寿園",
    "officialUrl": "https://www.fukujuen.com/shop/g/g0583350/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "玉露・煎茶・ほうじ茶など17,000円相当の日本茶。",
     "conditions": "1人2点まで。",
@@ -26760,7 +26762,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -26769,6 +26770,7 @@
    "brand": "福寿園",
    "officialUrl": "https://www.fukujuen.com/shop/g/g0583351/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "ふだん使いのティーバッグとリーフ茶の詰め合わせ。",
     "conditions": "1人2点まで。",
@@ -26787,7 +26789,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -26796,6 +26797,7 @@
    "brand": "中村藤吉本店",
    "officialUrl": "https://tokichi.jp/collections/hukubako",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "howToBuy": "受付は11/30の12時と16時の2回。",
     "conditions": "オンラインストアのWebメンバー限定の福箱。"
@@ -26815,7 +26817,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -26824,6 +26825,7 @@
    "brand": "中村藤吉本店",
    "officialUrl": "https://tokichi.jp/collections/hukubako",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "howToBuy": "受付は11/30の12時と16時の2回。",
     "conditions": "オンラインストアのWebメンバー限定の福箱。"
@@ -26843,7 +26845,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -26852,6 +26853,7 @@
    "brand": "TeaWay",
    "officialUrl": "https://teaway.jp/products/teaway-happybag-2027",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "ドリンク400円券6枚、トッピング無料券6枚、カレンダー。",
     "conditions": "オンライン限定。1人4点まで。"
@@ -26870,7 +26872,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -26879,6 +26880,7 @@
    "brand": "辰翼茶荘",
    "officialUrl": "https://chenyi-teahouse.com/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "中国茶7種類以上。",
     "conditions": "30袋限定。",
@@ -26898,7 +26900,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -26907,6 +26908,7 @@
    "brand": "辰翼茶荘",
    "officialUrl": "https://chenyi-teahouse.com/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "中国茶12種類以上。",
     "conditions": "30袋限定。",
@@ -26926,7 +26928,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -26935,6 +26936,7 @@
    "brand": "辰翼茶荘",
    "officialUrl": "https://chenyi-teahouse.com/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "中国茶20種類以上。",
     "conditions": "30袋限定。",
@@ -26954,7 +26956,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -26963,6 +26964,7 @@
    "brand": "辰翼茶荘",
    "officialUrl": "https://chenyi-teahouse.com/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "中国茶30種類以上。",
     "conditions": "30袋限定。",
@@ -26982,7 +26984,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -26991,6 +26992,7 @@
    "brand": "辰翼茶荘",
    "officialUrl": "https://chenyi-teahouse.com/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "中国茶36種類以上と茶壺。",
     "conditions": "10袋限定。",
@@ -27010,7 +27012,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -27019,6 +27020,7 @@
    "brand": "中国茶専門店リムテー",
    "officialUrl": "https://item.rakuten.co.jp/chinagrand/rimg-020/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "中国茶の全10商品・計35点。",
     "receive": "12/18以降順次発送。"
@@ -27036,7 +27038,6 @@
    "endAt": "2027-01-05",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -27045,6 +27046,7 @@
    "brand": "小嶋総本店(東光)",
    "officialUrl": "https://www.sake-toko.com/collections/sake-junmai-daiginjo/products/2027fukubako-tank-jikazume-set",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "純米大吟醸クラス720ml×5本と酒粕クリームチーズ。",
     "receive": "クール便・送料込み。"
@@ -27063,7 +27065,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -27072,6 +27073,7 @@
    "brand": "秋田清酒(出羽鶴・刈穂)",
    "officialUrl": "https://shop.igeta.jp/shopdetail/000000000255/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "日本酒720ml×6本、限定品の購入権、割引クーポン。",
     "receive": "12/16頃から発送。"
@@ -27082,14 +27084,13 @@
    "companyId": "igeta",
    "name": "福箱＋Plus【2027出羽鶴・刈穂新春福箱】",
    "price": 15000,
-   "contents": null,
+   "contents": "日本酒720ml×5本(新酒2本、純米大吟醸3本)と300ml×6本、特別限定品の購入権、割引クーポン。12/16頃から発送。",
    "channel": "ネット",
    "startAt": null,
    "startTime": null,
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -27097,21 +27098,21 @@
    "category": "food",
    "brand": "秋田清酒(出羽鶴・刈穂)",
    "officialUrl": "https://shop.igeta.jp/shopdetail/000000000255/",
-   "verifiedAt": "2026-12-11"
+   "verifiedAt": "2026-12-11",
+   "resultTime": null
   },
   {
    "id": "igeta-2027-miracle",
    "companyId": "igeta",
    "name": "未楽来る(ミラクル)BOX【2027出羽鶴・刈穂新春福箱】",
    "price": 11000,
-   "contents": null,
+   "contents": "日本酒720ml×5本(新酒2本、純米大吟醸3本)、特別限定品の購入権、割引クーポン。12/16頃から発送。",
    "channel": "ネット",
    "startAt": null,
    "startTime": null,
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -27119,7 +27120,8 @@
    "category": "food",
    "brand": "秋田清酒(出羽鶴・刈穂)",
    "officialUrl": "https://shop.igeta.jp/shopdetail/000000000255/",
-   "verifiedAt": "2026-12-11"
+   "verifiedAt": "2026-12-11",
+   "resultTime": null
   },
   {
    "id": "wakashio-2027-classic",
@@ -27133,7 +27135,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -27142,6 +27143,7 @@
    "brand": "若潮酒造",
    "officialUrl": "https://wakashio.shop-pro.jp/?mode=f20",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "限定焼酎4本と特典3点。",
     "howToBuy": "第2回販売は12/1から。",
@@ -27160,7 +27162,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -27169,6 +27170,7 @@
    "brand": "若潮酒造",
    "officialUrl": "https://wakashio.shop-pro.jp/?mode=f20",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "限定焼酎4本、ほかの焼酎3点、特典1点。",
     "howToBuy": "第2回販売は12/1から。",
@@ -27187,7 +27189,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -27196,6 +27197,7 @@
    "brand": "ベアレンビール",
    "officialUrl": "https://baeren.jp/products/happybox-take",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "ビールの福箱。",
     "receive": "送料無料。12/17以降出荷。"
@@ -27214,7 +27216,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -27223,6 +27224,7 @@
    "brand": "タチバナE酒販",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000261.000145472.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "山崎12年を含むウイスキー3本と米焼酎3本。",
     "conditions": "150口限定。",
@@ -27242,7 +27244,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -27251,6 +27252,7 @@
    "brand": "タチバナE酒販",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000261.000145472.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "山崎シングルモルトを含むウイスキー3本と米焼酎3本。",
     "conditions": "150口限定。",
@@ -27270,7 +27272,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -27279,6 +27280,7 @@
    "brand": "タチバナE酒販",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000261.000145472.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "ウイスキー2本と米焼酎3本。",
     "conditions": "150口限定。",
@@ -27298,7 +27300,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -27307,6 +27308,7 @@
    "brand": "HARIO(ハリオ)",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000083.000068597.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "ドリッパー、サーバー、電動ミル、ケトルなどハンドドリップ器具のセット。"
    }
@@ -27323,7 +27325,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -27332,6 +27333,7 @@
    "brand": "HARIO(ハリオ)",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000083.000068597.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "温かいお茶と冷たいお茶を楽しむティー用品のセット。"
    }
@@ -27348,7 +27350,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -27357,6 +27358,7 @@
    "brand": "HARIO(ハリオ)",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000083.000068597.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "ガラス製の食卓アイテムの詰め合わせ。"
    }
@@ -27373,7 +27375,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -27382,6 +27383,7 @@
    "brand": "HARIO(ハリオ)",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000083.000068597.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "朝食向けのガラス製キッチン用品と食器のセット。"
    }
@@ -27398,7 +27400,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -27407,6 +27408,7 @@
    "brand": "HARIO(ハリオ)",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000083.000068597.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "香りやお茶、花を楽しむアイテムのセット。"
    }
@@ -27423,7 +27425,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -27432,6 +27433,7 @@
    "brand": "BRUNO(ブルーノ)",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000224.000090148.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "スティックブレンダー、保存容器セット、ふきん。"
    }
@@ -27448,7 +27450,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2026-12-26",
    "saleTime": null,
    "payBy": null,
@@ -27457,6 +27458,7 @@
    "brand": "BRUNO(ブルーノ)",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000224.000090148.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "ミニボトルブレンダー、ステンレスマグ、キャリーボトル。"
    }
@@ -27473,7 +27475,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -27482,6 +27483,7 @@
    "brand": "リーデル(RIEDEL)",
    "officialUrl": "https://item.rakuten.co.jp/riedel/2027-wr01/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "通常価格総額22,000円相当のグラス類の数量限定セット。"
    }
@@ -27498,7 +27500,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -27507,6 +27508,7 @@
    "brand": "プロキッチン",
    "officialUrl": "https://www.prokitchen.co.jp/special/page?slug=fukub2027",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "小判盆と器、祝箸などの正月向け6点。"
    }
@@ -27523,7 +27525,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -27532,6 +27533,7 @@
    "brand": "プロキッチン",
    "officialUrl": "https://www.prokitchen.co.jp/special/page?slug=fukub2027",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "半月盆と有田焼などの器の5点。"
    }
@@ -27548,7 +27550,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -27557,6 +27558,7 @@
    "brand": "プロキッチン",
    "officialUrl": "https://www.prokitchen.co.jp/special/page?slug=fukub2027",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "北欧食器ブランドの黄色系の器3点。"
    }
@@ -27573,7 +27575,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -27582,6 +27583,7 @@
    "brand": "プロキッチン",
    "officialUrl": "https://www.prokitchen.co.jp/special/page?slug=fukub2027",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "イッタラの食器とクチポールのカトラリーのペアセット。"
    }
@@ -27598,7 +27600,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -27607,6 +27608,7 @@
    "brand": "プロキッチン",
    "officialUrl": "https://www.prokitchen.co.jp/special/page?slug=fukub2027",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "蒸し料理向けの調理道具7点。"
    }
@@ -27623,7 +27625,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -27632,6 +27633,7 @@
    "brand": "ACTUS(アクタス)",
    "officialUrl": "https://online.actus-interior.com/item/2508720/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "ディフューザー500mlとハンド&ボディーソープ。"
    }
@@ -27648,7 +27650,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -27657,6 +27658,7 @@
    "brand": "ACTUS(アクタス)",
    "officialUrl": "https://online.actus-interior.com/item/2508727/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "オードトワレ50mlとハンド&ボディーソープ。"
    }
@@ -27673,7 +27675,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -27682,6 +27683,7 @@
    "brand": "ACTUS(アクタス)",
    "officialUrl": "https://online.actus-interior.com/item/2508735/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "ディフューザー500ml、ルームスプレー、カーフレグランス。"
    }
@@ -27698,7 +27700,6 @@
    "endAt": "2026-12-21",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2027-01-02",
    "saleTime": null,
    "payBy": null,
@@ -27707,6 +27708,7 @@
    "brand": "salut!(サリュ)",
    "officialUrl": "https://www.palcloset.jp/display/article/detail/?acd=261119sal_001&b=salut",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "WEB限定のインテリア雑貨福袋。"
    },
@@ -27724,7 +27726,6 @@
    "endAt": "2026-12-16",
    "endTime": "08:30",
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -27733,6 +27734,7 @@
    "brand": "Bleu Bleuet(ブルーブルーエ)",
    "officialUrl": "https://www.bleubleuet.jp/shop/e/e27huku/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "オリジナル商品と雑貨の詰め合わせ。",
     "receive": "12月下旬から順次発送。"
@@ -27750,7 +27752,6 @@
    "endAt": "2026-12-16",
    "endTime": "08:30",
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -27759,6 +27760,7 @@
    "brand": "Bleu Bleuet(ブルーブルーエ)",
    "officialUrl": "https://www.bleubleuet.jp/shop/e/e27huku/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "オリジナル商品と雑貨の詰め合わせ。",
     "receive": "12月下旬から順次発送。"
@@ -27776,7 +27778,6 @@
    "endAt": "2026-12-16",
    "endTime": "08:30",
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -27785,6 +27786,7 @@
    "brand": "Bleu Bleuet(ブルーブルーエ)",
    "officialUrl": "https://www.bleubleuet.jp/shop/e/e27huku/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "オリジナル商品と雑貨の詰め合わせ。",
     "receive": "12月下旬から順次発送。"
@@ -27802,7 +27804,6 @@
    "endAt": "2026-12-18",
    "endTime": "09:59",
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
@@ -27811,6 +27812,7 @@
    "brand": "ニールズヤード レメディーズ",
    "officialUrl": "https://www.nealsyard.co.jp/online/16268",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "ハンドウォッシュやボディローションなどのボディケアセット。"
    }
@@ -27827,7 +27829,6 @@
    "endAt": "2027-01-11",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2026-12-28",
    "saleTime": null,
    "payBy": null,
@@ -27836,6 +27837,7 @@
    "brand": "大塚家具",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000001223.000082557.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "オリジナルタオルのバスタオル2枚とフェイスタオル2枚。"
    }
@@ -27852,7 +27854,6 @@
    "endAt": "2027-01-11",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2026-12-28",
    "saleTime": null,
    "payBy": null,
@@ -27861,6 +27862,7 @@
    "brand": "大塚家具",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000001223.000082557.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "ムートンスリッパとカシミヤのレッグウォーマー。"
    }
@@ -27877,7 +27879,6 @@
    "endAt": "2027-01-11",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2026-12-28",
    "saleTime": null,
    "payBy": null,
@@ -27886,6 +27887,7 @@
    "brand": "大塚家具",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000001223.000082557.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "ベッドパッド、枕、羽毛布団の3点。",
     "prices": "価格はシングルの下限で、サイズや仕様により異なる。"
@@ -27903,7 +27905,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -27912,6 +27913,7 @@
    "brand": "じぶんまくら",
    "officialUrl": "https://store.shopping.yahoo.co.jp/futontanaka/luckybag.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "羽毛布団、トッパーマットレス、枕、枕カバー、収納袋などの寝具セット。"
    }
@@ -27928,7 +27930,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -27937,6 +27938,7 @@
    "brand": "カリス成城",
    "officialUrl": "https://www.charis-shop.com/view/category/fukubukuro2027",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "人気のエッセンシャルオイル10本。"
    }
@@ -27953,7 +27955,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -27962,6 +27963,7 @@
    "brand": "カリス成城",
    "officialUrl": "https://www.charis-shop.com/view/category/fukubukuro2027",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "部屋で香りを楽しむアロマ用品のセット。"
    }
@@ -27978,7 +27980,6 @@
    "endAt": "2026-12-25",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2027-01-06",
    "saleTime": null,
    "payBy": null,
@@ -27987,6 +27988,7 @@
    "brand": "リッチキャンドル",
    "officialUrl": "https://www.richcandle.com/post/%E3%80%90%E5%AE%8C%E5%85%A8%E4%BA%88%E7%B4%84%E5%88%B6-%E6%95%B0%E9%87%8F%E9%99%90%E5%AE%9A%E3%80%912027%E5%B9%B4%E3%83%AA%E3%83%83%E3%83%81%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%89%E3%83%AB%E3%81%AE%E7%A6%8F%E8%A2%8B%EF%BC%81%E4%BB%8A%E5%B9%B4%E3%81%AF%E5%AE%8C%E5%85%A8%E4%BA%88%E7%B4%84%E5%88%B6%E3%81%A7%E3%81%94%E7%94%A8%E6%84%8F%E3%81%97%E3%81%BE%E3%81%99",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "22,000円以上相当のフレグランス雑貨。",
     "howToBuy": "店頭で前払い予約",
@@ -28008,7 +28010,6 @@
    "endAt": "2027-01-05",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2027-01-05",
    "saleTime": null,
    "payBy": null,
@@ -28017,6 +28018,7 @@
    "brand": "GRASSE TOKYO",
    "officialUrl": "https://grassetokyo.ocnk.net/product/379",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "バスソルト、ルームスプレー、ヘア・ボディケアのミニセット。",
     "receive": "1月5日以降発送。"
@@ -28034,7 +28036,6 @@
    "endAt": "2027-01-05",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2027-01-05",
    "saleTime": null,
    "payBy": null,
@@ -28043,6 +28044,7 @@
    "brand": "GRASSE TOKYO",
    "officialUrl": "https://grassetokyo.ocnk.net/product/380",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "香りがランダムのアロマキャンドル1点。",
     "receive": "1月5日以降発送。"
@@ -28060,7 +28062,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2026-12-29",
    "saleTime": null,
    "payBy": null,
@@ -28069,6 +28070,7 @@
    "brand": "しろたん(マザーガーデン)",
    "officialUrl": "https://sirotan.fun/topic/fukubukuro2027/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "未デザインのトートバッグに福袋限定アイテムを詰めたセット。",
     "conditions": "数量限定。",
@@ -28088,7 +28090,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2026-12-26",
    "saleTime": null,
    "payBy": null,
@@ -28097,6 +28098,7 @@
    "brand": "しろたん(マザーガーデン)",
    "officialUrl": "https://sirotan.fun/topic/fukubukuro2027/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "howToBuy": "実店舗では12/26から順次販売。開始日と販売方法は店舗ごとに異なる。"
    },
@@ -28114,7 +28116,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -28123,6 +28124,7 @@
    "brand": "mofusand もふもふマーケット",
    "officialUrl": "https://mofusand-mofumofu-market.jp/pages/happybag2027",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "干支ひつじにゃんのぬいぐるみ、クッション、ブランケットなどと外装トートバッグ。",
     "conditions": "1会計1個まで。なくなり次第終了。",
@@ -28141,7 +28143,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -28150,6 +28151,7 @@
    "brand": "新日本プロレス 闘魂SHOP",
    "officialUrl": "https://shop.njpw.co.jp/products/7618",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "衣類3点とタオル、過去の大会パンフレット、限定アイテム2種。",
     "receive": "12/18以降お届け。",
@@ -28168,7 +28170,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -28177,6 +28178,7 @@
    "brand": "KSC",
    "officialUrl": "https://ksc-guns.co.jp/news/first-come-first-served-ksc-lucky-bag-2027-to-be-released/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "約12.5万円相当の製品と限定グッズ、4万円分クーポン。",
     "conditions": "オンラインストア会員限定。なくなり次第終了。",
@@ -28197,7 +28199,6 @@
    "endAt": "2027-01-11",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2027-01-04",
    "saleTime": null,
    "payBy": null,
@@ -28206,6 +28207,7 @@
    "brand": "日本将棋連盟(棋の音)",
    "officialUrl": "https://www.shogi.or.jp/news/view.php?id=98bdc0c0a949cf85",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "扇子2本ほか。",
     "howToBuy": "店頭でも受付(予約12/28まで)。",
@@ -28228,7 +28230,6 @@
    "endAt": "2027-01-11",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2027-01-04",
    "saleTime": null,
    "payBy": null,
@@ -28237,6 +28238,7 @@
    "brand": "日本将棋連盟(棋の音)",
    "officialUrl": "https://www.shogi.or.jp/news/view.php?id=98bdc0c0a949cf85",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "トートバッグなど雑貨中心。",
     "howToBuy": "店頭でも受付(予約12/28まで)。",
@@ -28259,7 +28261,6 @@
    "endAt": "2027-01-11",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2027-01-04",
    "saleTime": null,
    "payBy": null,
@@ -28268,6 +28269,7 @@
    "brand": "日本将棋連盟(棋の音)",
    "officialUrl": "https://www.shogi.or.jp/news/view.php?id=98bdc0c0a949cf85",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "棋戦グッズ中心。",
     "howToBuy": "店頭でも受付(予約12/28まで)。",
@@ -28290,7 +28292,6 @@
    "endAt": "2027-01-11",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2027-01-04",
    "saleTime": null,
    "payBy": null,
@@ -28299,6 +28300,7 @@
    "brand": "日本将棋連盟(棋の音)",
    "officialUrl": "https://www.shogi.or.jp/news/view.php?id=98bdc0c0a949cf85",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "扇子、盤駒、雑貨のセット。",
     "howToBuy": "店頭でも受付(予約12/28まで)。",
@@ -28321,7 +28323,6 @@
    "endAt": "2027-01-11",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2027-01-04",
    "saleTime": null,
    "payBy": null,
@@ -28330,6 +28331,7 @@
    "brand": "日本将棋連盟(棋の音)",
    "officialUrl": "https://www.shogi.or.jp/news/view.php?id=98bdc0c0a949cf85",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "コラボグッズ4点入り。",
     "howToBuy": "店頭でも受付(予約12/28まで)。",
@@ -28352,7 +28354,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -28361,6 +28362,7 @@
    "brand": "アキバホビー",
    "officialUrl": "https://shop.akbh.jp/blogs/news_pickup/2026-2027-luckybag",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "販売価格2万円相当の東方グッズ入り。",
     "receive": "12/1以降の注文は2027年1/11以降に順次出荷予定。"
@@ -28378,7 +28380,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -28387,6 +28388,7 @@
    "brand": "ホビコレ",
    "officialUrl": "https://www.hobby-shop.jp/index.php?dispatch=pages.view&page_id=85&sl=",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "1/144飛行機キットの詰め合わせ。",
     "receive": "12/14より発送開始予定。"
@@ -28404,7 +28406,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -28413,6 +28414,7 @@
    "brand": "イエローサブマリン",
    "officialUrl": "https://item.rakuten.co.jp/yellowsubmarine/2600001415971/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "恐竜プラモデルの福袋。",
     "receive": "12/31発送予定。"
@@ -28430,7 +28432,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2026-12-30",
    "saleTime": null,
    "payBy": null,
@@ -28439,6 +28440,7 @@
    "brand": "フラワーミッフィー",
    "officialUrl": "https://www.benelic-flower.com/info/news/news-436/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "壁掛けアレンジとミッフィーグッズ。",
     "howToBuy": "サンシャインシティアルパ店・ルクア大阪店。12/18から店頭で予約券配布。",
@@ -28461,7 +28463,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2026-12-30",
    "saleTime": null,
    "payBy": null,
@@ -28470,6 +28471,7 @@
    "brand": "フラワーミッフィー",
    "officialUrl": "https://www.benelic-flower.com/info/news/news-436/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "小瓶アレンジとミッフィーグッズ。",
     "howToBuy": "浅草店・天王寺ミオ店。12/18から店頭で予約券配布。",
@@ -28492,7 +28494,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2027-01-01",
    "saleTime": null,
    "payBy": null,
@@ -28501,6 +28502,7 @@
    "brand": "アランジアロンゾ",
    "officialUrl": "https://www.aranziaronzo.com/happy2027/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "howToBuy": "ソラマチ店は1/1に30個、大阪本店(60個)と札幌店(30個)は1/3の初売りで販売予定。",
     "conditions": "なくなり次第終了。"
@@ -28519,7 +28521,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -28528,6 +28529,7 @@
    "brand": "TOY TIME(アサミズカンパニー)",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000181.000027598.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "福袋限定の新商品7点。",
     "howToBuy": "TOY TIME JREモール店のみ。",
@@ -28549,7 +28551,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -28558,6 +28559,7 @@
    "brand": "RAVIJOUR(ラヴィジュール)",
    "officialUrl": "https://ravijour.com/blog/post.php?bid=510",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "ブラ&ボトム3セットにルームウェアかボディケア、おまけ付き。",
     "howToBuy": "予約商品。",
@@ -28577,7 +28579,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -28586,6 +28587,7 @@
    "brand": "F i.n.t(フィント)",
    "officialUrl": "https://fint.jp/news/fukubukuro2027shop/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "福袋限定コートやニットなど計5～6点(5万円相当)。",
     "howToBuy": "内金1,000円。",
@@ -28606,7 +28608,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -28615,6 +28616,7 @@
    "brand": "FRAY I.D(フレイ アイディー)",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000004614.000018505.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "ニットジャケット、オフショルダーニット、サテンスカート、ストールの4点。",
     "receive": "2027年1月1日以降順次お届け。"
@@ -28632,7 +28634,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -28641,6 +28642,7 @@
    "brand": "Pierrot(ピエロ)",
    "officialUrl": "https://pierrotshop.jp/c/category/fukubukuro/fu202611-8800",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "防寒アイテム5点セット。"
    }
@@ -28657,7 +28659,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -28666,6 +28667,7 @@
    "brand": "Pierrot(ピエロ)",
    "officialUrl": "https://pierrotshop.jp/c/category/fukubukuro/fu202611-11000",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "大人カジュアル4点セット。",
     "sizes": "パンツは身長で選べる。"
@@ -28683,7 +28685,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -28692,6 +28693,7 @@
    "brand": "Pierrot(ピエロ)",
    "officialUrl": "https://pierrotshop.jp/c/category/fukubukuro/fu202611-11000-2",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "大人フェミニン4点セット。",
     "sizes": "ジャンパースカートは身長で選べる。"
@@ -28709,7 +28711,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -28718,6 +28719,7 @@
    "brand": "Pierrot(ピエロ)",
    "officialUrl": "https://pierrotshop.jp/c/category/fukubukuro/fu202611-22000",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "10点セット。"
    }
@@ -28734,7 +28736,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -28743,6 +28744,7 @@
    "brand": "Pierrot(ピエロ)",
    "officialUrl": "https://pierrotshop.jp/c/category/fukubukuro/fu202611-33000",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "3ブランドのアイテム15点セット。"
    }
@@ -28759,7 +28761,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -28768,6 +28769,7 @@
    "brand": "Re:EDIT(リエディ)",
    "officialUrl": "https://reedit.jp/shop/g/g841198-330-501/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "ナポレオンジャケット、カーディガン、ニットパンツ、ハット、ネックレスの5点。",
     "howToBuy": "予約販売。"
@@ -28786,7 +28788,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -28795,6 +28796,7 @@
    "brand": "Re:EDIT(リエディ)",
    "officialUrl": "https://reedit.jp/shop/g/g140204-007-540/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "対象のアウター、トップス、ボトムスから各1点を選べる福袋。"
    }
@@ -28811,7 +28813,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -28820,6 +28821,7 @@
    "brand": "AS KNOW AS(アズノゥアズ)",
    "officialUrl": "https://www.asknowas.co.jp/c/top/pack/grab-bag/51724",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "中身お楽しみの3点入り。",
     "howToBuy": "予約商品。",
@@ -28840,7 +28842,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -28849,6 +28850,7 @@
    "brand": "AS KNOW AS(アズノゥアズ)",
    "officialUrl": "https://www.asknowas.co.jp/c/top/pack/grab-bag/51722",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "チェック柄ワンピースとお楽しみアイテム3点、オリジナルバッグ付き。",
     "howToBuy": "予約商品。",
@@ -28868,7 +28870,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -28877,6 +28878,7 @@
    "brand": "AS KNOW AS(アズノゥアズ)",
    "officialUrl": "https://www.asknowas.co.jp/c/top/pack/grab-bag/51723",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "チェック柄ワンピースとお楽しみアイテム3点、オリジナルバッグ付き。",
     "howToBuy": "予約商品。",
@@ -28889,14 +28891,13 @@
    "companyId": "avv",
    "name": "a.v.v WOMEN 2027福袋",
    "price": 5500,
-   "contents": null,
+   "contents": "ニットまたはカーディガン、カットソー、スカート、パンツ各1点の計4点。お届けは1月2日以降。",
    "channel": "ネット",
    "startAt": null,
    "startTime": null,
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -28904,21 +28905,21 @@
    "category": "fashion",
    "brand": "a.v.v(アー・ヴェ・ヴェ)",
    "officialUrl": "https://www.itokin.net/topics/detail/20261118_MALLTOP_HAPPYBAG",
-   "verifiedAt": "2026-12-11"
+   "verifiedAt": "2026-12-11",
+   "resultTime": null
   },
   {
    "id": "michelklein-2027-mk-main",
    "companyId": "michelklein",
    "name": "ミッシェルクラン 2027福袋",
    "price": 11000,
-   "contents": null,
+   "contents": "コート、ニット、カットソー各1点の3点セット。お届けは1月2日以降。",
    "channel": "ネット",
    "startAt": null,
    "startTime": null,
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -28926,21 +28927,21 @@
    "category": "fashion",
    "brand": "MICHEL KLEIN(ミッシェルクラン)",
    "officialUrl": "https://www.itokin.net/topics/detail/20261118_MALLTOP_HAPPYBAG",
-   "verifiedAt": "2026-12-11"
+   "verifiedAt": "2026-12-11",
+   "resultTime": null
   },
   {
    "id": "michelklein-2027-mkmk",
    "companyId": "michelklein",
    "name": "MK MICHEL KLEIN 2027福袋",
    "price": 11000,
-   "contents": null,
+   "contents": "フード付きのショート丈ダウン、ニット、カーディガン各1点の計3点。お届けは1月2日以降。",
    "channel": "ネット",
    "startAt": null,
    "startTime": null,
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -28948,21 +28949,21 @@
    "category": "fashion",
    "brand": "MICHEL KLEIN(ミッシェルクラン)",
    "officialUrl": "https://www.itokin.net/topics/detail/20261118_MALLTOP_HAPPYBAG",
-   "verifiedAt": "2026-12-11"
+   "verifiedAt": "2026-12-11",
+   "resultTime": null
   },
   {
    "id": "eur3-2027-happybag",
    "companyId": "eur3",
    "name": "eur3 2027年ハッピーバッグ(大きいサイズ)",
    "price": 11000,
-   "contents": null,
+   "contents": "大きいサイズの4点セット。ノーカラージャケット、シャツ、リブベスト、トップス各1点。お届けは1月2日以降。",
    "channel": "ネット",
    "startAt": null,
    "startTime": null,
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -28970,7 +28971,8 @@
    "category": "fashion",
    "brand": "eur3(エウルキューブ)",
    "officialUrl": "https://www.itokin.net/topics/detail/20261118_MALLTOP_HAPPYBAG",
-   "verifiedAt": "2026-12-11"
+   "verifiedAt": "2026-12-11",
+   "resultTime": null
   },
   {
    "id": "kriffmayer-2027-mens",
@@ -28984,7 +28986,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -28993,6 +28994,7 @@
    "brand": "KRIFF MAYER(クリフメイヤー)",
    "officialUrl": "https://www.kriffmayer.shop/km2027",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "秋冬から春まで使えるメンズウェアの福袋。",
     "howToBuy": "予約販売。",
@@ -29012,7 +29014,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -29021,6 +29022,7 @@
    "brand": "nano・universe(ナノ・ユニバース)",
    "officialUrl": "https://store.nanouniverse.jp/products/6727155201",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "アウターやニットを含む4点入り。",
     "conditions": "数量限定。",
@@ -29039,7 +29041,6 @@
    "endAt": "2026-12-14",
    "endTime": "23:59",
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -29048,6 +29049,7 @@
    "brand": "AVIREX(アヴィレックス)",
    "officialUrl": "https://magazine.mix.tokyo/feature-261208-avi-luckybag",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "ミリタリー調の中綿アウターを中心にトップスを組み合わせた福袋。",
     "howToBuy": "直営店舗での販売はなし。"
@@ -29065,7 +29067,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -29074,6 +29075,7 @@
    "brand": "KEY MEMORY(キーメモリー)",
    "officialUrl": "https://keymemory.co.jp/blog/2027happybag/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "約3万円相当。確定アウター入り。",
     "howToBuy": "12月13日16時から一部商品の再販予約あり。",
@@ -29095,7 +29097,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -29104,6 +29105,7 @@
    "brand": "KEY MEMORY(キーメモリー)",
    "officialUrl": "https://keymemory.co.jp/blog/2027happybag/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "約6万円相当。確定アウター入り。",
     "howToBuy": "12月13日16時から一部商品の再販予約あり。",
@@ -29125,7 +29127,6 @@
    "endAt": "2026-12-11",
    "endTime": "23:59",
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -29134,6 +29135,7 @@
    "brand": "MANDARINE BROTHERS(マンダリンブラザーズ)",
    "officialUrl": "https://www.mandarinebrothers.shop/view/item/000000000395",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "限定柄のスキンタイトスーツが必ず入る直販限定の予約福袋。",
     "receive": "12月21日から順次発送。"
@@ -29152,7 +29154,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -29161,6 +29162,7 @@
    "brand": "muta(ムータ)",
    "officialUrl": "https://muta-japan.com/blogs/journal/muta-happybag-2027",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "ビッグトートバッグに福袋向け企画品などを詰めたゴルフ福袋。",
     "howToBuy": "WEB先行予約。",
@@ -29182,7 +29184,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -29191,6 +29192,7 @@
    "brand": "muta(ムータ)",
    "officialUrl": "https://muta-japan.com/blogs/journal/muta-happybag-2027",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "バックパックに福袋向け企画品などを詰めたゴルフ福袋。",
     "howToBuy": "WEB先行予約。",
@@ -29212,7 +29214,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -29221,6 +29222,7 @@
    "brand": "muta(ムータ)",
    "officialUrl": "https://muta-japan.com/blogs/journal/muta-happybag-2027",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "スーツケースに福袋向け企画品などを詰めたゴルフ福袋。",
     "howToBuy": "WEB先行予約。",
@@ -29242,7 +29244,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -29251,6 +29252,7 @@
    "brand": "muta(ムータ)",
    "officialUrl": "https://muta-japan.com/blogs/journal/muta-happybag-2027",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "キャディバッグに福袋向け企画品などを詰めたゴルフ福袋。",
     "howToBuy": "WEB先行予約。",
@@ -29272,7 +29274,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -29281,6 +29282,7 @@
    "brand": "V12 GOLF(ヴィ・トゥエルヴ)",
    "officialUrl": "https://v12golf.com/products/v122411-bg05_m",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "ウェアや小物を中心に総額15万円以上の内容。",
     "conditions": "数量限定。",
@@ -29299,7 +29301,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -29308,6 +29309,7 @@
    "brand": "V12 GOLF(ヴィ・トゥエルヴ)",
    "officialUrl": "https://v12golf.com/products/v122411-bg05_w",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "ウェアや小物を中心に総額15万円以上の内容。",
     "conditions": "数量限定。",
@@ -29326,7 +29328,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -29335,6 +29336,7 @@
    "brand": "有賀園ゴルフ",
    "officialUrl": "https://www.a-golf.net/c/591/603/858",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "メンズゴルフウェアの5点セット。"
    }
@@ -29351,7 +29353,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -29360,6 +29361,7 @@
    "brand": "有賀園ゴルフ",
    "officialUrl": "https://www.a-golf.net/c/591/603/858",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "メンズゴルフウェアの6点セット。"
    }
@@ -29376,7 +29378,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -29385,6 +29386,7 @@
    "brand": "ワイズロード",
    "officialUrl": "https://online.ysroad.co.jp/shop/l/lfukubukuro/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "冬物を含むサイクルウェアの福袋。",
     "sizes": "A〜Eセットとサイズを選んで注文。"
@@ -29402,7 +29404,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -29411,6 +29412,7 @@
    "brand": "ワイズロード",
    "officialUrl": "https://online.ysroad.co.jp/shop/l/lfukubukuro/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "ジャケットや半袖ジャージなどのサイクルウェア福袋。",
     "sizes": "色とサイズを選んで注文。"
@@ -29428,7 +29430,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -29437,6 +29438,7 @@
    "brand": "モビフル",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000128.000030950.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "ボディ・ガラス・ライトまで手入れできる洗車用品セット。",
     "receive": "送料無料。12月中旬頃から順次発送。"
@@ -29455,7 +29457,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -29464,6 +29465,7 @@
    "brand": "モビフル",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000128.000030950.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "外装ケアに特化した洗車用品セット。",
     "receive": "送料無料。12月中旬頃から順次発送。"
@@ -29482,7 +29484,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -29491,6 +29492,7 @@
    "brand": "モビフル",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000128.000030950.html",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "水を使わず車内を手入れできる用品セット。",
     "receive": "送料無料。12月中旬頃から順次発送。"
@@ -29509,7 +29511,6 @@
    "endAt": "2026-12-30",
    "endTime": "23:59",
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -29518,6 +29519,7 @@
    "brand": "釣具のポイント",
    "officialUrl": "https://www.point-official.shop/shop/pages/eraberu2027.aspx",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "中身の一部を自分で選べる釣具の福袋。",
     "howToBuy": "ラインナップは会員ログイン後に表示。"
@@ -29535,7 +29537,6 @@
    "endAt": "2026-12-30",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -29544,6 +29545,7 @@
    "brand": "釣具のポイント",
    "officialUrl": "https://www.point-i.jp/shop_topics/3274407",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "リールやロッドなど中身の一部を選べる福袋を店頭で予約。",
     "conditions": "キャンセル不可。"
@@ -29563,7 +29565,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -29572,6 +29573,7 @@
    "brand": "釣具のポイント",
    "officialUrl": "https://www.point-official.shop/shop/pages/maker2027.aspx",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "30以上の釣具メーカーの福袋。",
     "conditions": "数量限定でなくなり次第終了。"
@@ -29589,7 +29591,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2026-12-01",
    "saleTime": "10:00",
    "payBy": null,
@@ -29598,6 +29599,7 @@
    "brand": "釣具のポイント",
    "officialUrl": "https://www.point-i.jp/flyers/3284765",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "ラッキー抽選くじ付き。",
     "conditions": "全店で数量限定販売。"
@@ -29615,7 +29617,6 @@
    "endAt": "2026-12-20",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -29624,6 +29625,7 @@
    "brand": "かめや釣具",
    "officialUrl": "https://kameya-event.com/schedule/%E3%80%90%E5%85%A8%E5%BA%97%E3%80%91%E4%BA%88%E7%B4%84%E7%A6%8F%E8%A2%8B%E8%B2%A9%E5%A3%B22027/",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "howToBuy": "全店で実施する予約制の福袋。"
    },
@@ -29641,7 +29643,6 @@
    "endAt": "2026-12-24",
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -29650,6 +29651,7 @@
    "brand": "キャスティング",
    "officialUrl": "https://castingnet.jp/news/detail.php?no=268909",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "howToBuy": "店舗限定で受け付けるオーダー形式の福袋。"
    },
@@ -29667,7 +29669,6 @@
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": "2026-12-18",
    "saleTime": null,
    "payBy": null,
@@ -29676,6 +29677,7 @@
    "brand": "キャスティング",
    "officialUrl": "https://castingnet.jp/news/detail.php?no=268909",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "各店舗が用意する福袋。内容は店舗ごとの案内を参照。"
    }
@@ -29692,7 +29694,6 @@
    "endAt": "2026-12-20",
    "endTime": "23:59",
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -29701,6 +29702,7 @@
    "brand": "SUNDAY MOUNTAIN(サンデーマウンテン)",
    "officialUrl": "https://www.sundaymountain.jp/c/brand/b_other/fukubukuro/f10029",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "アウターを含む4点以上、6万円以上相当。",
     "receive": "12月末までに順次発送。"
@@ -29718,7 +29720,6 @@
    "endAt": "2026-12-20",
    "endTime": "23:59",
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -29727,6 +29728,7 @@
    "brand": "SUNDAY MOUNTAIN(サンデーマウンテン)",
    "officialUrl": "https://www.sundaymountain.jp/c/brand/b_other/fukubukuro/f10030",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "ダウンか防水ジャケット入りの5点以上、10万円以上相当。",
     "receive": "12月末までに順次発送。"
@@ -29744,7 +29746,6 @@
    "endAt": "2026-12-20",
    "endTime": "23:59",
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -29753,6 +29754,7 @@
    "brand": "SUNDAY MOUNTAIN(サンデーマウンテン)",
    "officialUrl": "https://www.sundaymountain.jp/c/brand/b_other/fukubukuro/f10020",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "patagonia製品を詰め合わせた店舗独自の福袋。",
     "receive": "12月末までに順次発送。"
@@ -29770,7 +29772,6 @@
    "endAt": "2026-12-20",
    "endTime": "23:59",
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -29779,6 +29780,7 @@
    "brand": "SUNDAY MOUNTAIN(サンデーマウンテン)",
    "officialUrl": "https://www.sundaymountain.jp/c/brand/b_other/fukubukuro/f10022",
    "verifiedAt": "2026-12-11",
+   "resultTime": null,
    "details": {
     "items": "patagonia製品を詰め合わせた店舗独自の福袋。",
     "receive": "12月末までに順次発送。"
@@ -29789,14 +29791,13 @@
    "companyId": "chums",
    "name": "CHUMS 福袋 メンズ Aセット",
    "price": 44000,
-   "contents": null,
+   "contents": "ダウンジャケット1点、トップス3点、ボトムス1点、小物1点の6点セット(70,000～80,000円相当)。オンライン限定で、セット・サイズごとに1人1点まで。",
    "channel": "ネット",
-   "startAt": null,
+   "startAt": "2026-12-02",
    "startTime": null,
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -29804,21 +29805,21 @@
    "category": "fashion",
    "brand": "CHUMS",
    "officialUrl": "https://www.chums.jp/shop/g/gFB00-0132-0000-04/",
-   "verifiedAt": "2026-12-11"
+   "verifiedAt": "2026-12-11",
+   "resultTime": null
   },
   {
    "id": "chums-fukubukuro-133",
    "companyId": "chums",
    "name": "CHUMS 福袋 ウィメンズ Aセット",
    "price": 44000,
-   "contents": null,
+   "contents": "ダウンジャケット1点、トップス3点、ワンピース1点、小物1点の6点セット(70,000～80,000円相当)。オンライン限定で、セット・サイズごとに1人1点まで。",
    "channel": "ネット",
-   "startAt": null,
+   "startAt": "2026-12-02",
    "startTime": null,
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -29826,21 +29827,21 @@
    "category": "fashion",
    "brand": "CHUMS",
    "officialUrl": "https://www.chums.jp/shop/g/gFB00-0133-0000-04/",
-   "verifiedAt": "2026-12-11"
+   "verifiedAt": "2026-12-11",
+   "resultTime": null
   },
   {
    "id": "chums-fukubukuro-134",
    "companyId": "chums",
    "name": "CHUMS 福袋 メンズ Bセット",
    "price": 44000,
-   "contents": null,
+   "contents": "高機能アウター1点、トップス3点、ボトムス1点、小物1点の6点セット(70,000～80,000円相当)。オンライン限定で、セット・サイズごとに1人1点まで。",
    "channel": "ネット",
-   "startAt": null,
+   "startAt": "2026-12-02",
    "startTime": null,
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -29848,21 +29849,21 @@
    "category": "fashion",
    "brand": "CHUMS",
    "officialUrl": "https://www.chums.jp/shop/g/gFB00-0134-0000-04/",
-   "verifiedAt": "2026-12-11"
+   "verifiedAt": "2026-12-11",
+   "resultTime": null
   },
   {
    "id": "chums-fukubukuro-135",
    "companyId": "chums",
    "name": "CHUMS 福袋 ウィメンズ Bセット",
    "price": 44000,
-   "contents": null,
+   "contents": "高機能アウター1点、トップス3点、ワンピース1点、小物1点の6点セット(70,000～80,000円相当)。オンライン限定で、セット・サイズごとに1人1点まで。",
    "channel": "ネット",
-   "startAt": null,
+   "startAt": "2026-12-02",
    "startTime": null,
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -29870,21 +29871,21 @@
    "category": "fashion",
    "brand": "CHUMS",
    "officialUrl": "https://www.chums.jp/shop/g/gFB00-0135-0000-04/",
-   "verifiedAt": "2026-12-11"
+   "verifiedAt": "2026-12-11",
+   "resultTime": null
   },
   {
    "id": "chums-fukubukuro-136",
    "companyId": "chums",
    "name": "CHUMS 福袋 メンズ Cセット",
    "price": 27500,
-   "contents": null,
+   "contents": "アウター1点、トップス2点、ボトムス1点、小物1点の5点セット(40,000～50,000円相当)。オンライン限定で、セット・サイズごとに1人1点まで。",
    "channel": "ネット",
-   "startAt": null,
+   "startAt": "2026-12-02",
    "startTime": null,
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -29892,21 +29893,21 @@
    "category": "fashion",
    "brand": "CHUMS",
    "officialUrl": "https://www.chums.jp/shop/g/gFB00-0136-0000-04/",
-   "verifiedAt": "2026-12-11"
+   "verifiedAt": "2026-12-11",
+   "resultTime": null
   },
   {
    "id": "chums-fukubukuro-137",
    "companyId": "chums",
    "name": "CHUMS 福袋 ウィメンズ Cセット",
    "price": 27500,
-   "contents": null,
+   "contents": "アウター1点、トップス2点、ボトムス1点、小物1点の5点セット(40,000～50,000円相当)。オンライン限定で、セット・サイズごとに1人1点まで。",
    "channel": "ネット",
-   "startAt": null,
+   "startAt": "2026-12-02",
    "startTime": null,
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -29914,21 +29915,21 @@
    "category": "fashion",
    "brand": "CHUMS",
    "officialUrl": "https://www.chums.jp/shop/g/gFB00-0137-0000-04/",
-   "verifiedAt": "2026-12-11"
+   "verifiedAt": "2026-12-11",
+   "resultTime": null
   },
   {
    "id": "chums-fukubukuro-138",
    "companyId": "chums",
    "name": "CHUMS 福袋 メンズ Dセット",
    "price": 22000,
-   "contents": null,
+   "contents": "フリース1点、トップス3点、小物2点の6点セット(40,000円相当)。オンライン限定で、セット・サイズごとに1人1点まで。",
    "channel": "ネット",
-   "startAt": null,
+   "startAt": "2026-12-02",
    "startTime": null,
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -29936,21 +29937,21 @@
    "category": "fashion",
    "brand": "CHUMS",
    "officialUrl": "https://www.chums.jp/shop/g/gFB00-0138-0000-04/",
-   "verifiedAt": "2026-12-11"
+   "verifiedAt": "2026-12-11",
+   "resultTime": null
   },
   {
    "id": "chums-fukubukuro-139",
    "companyId": "chums",
    "name": "CHUMS 福袋 ウィメンズ Dセット",
    "price": 22000,
-   "contents": null,
+   "contents": "フリース1点、トップス3点、小物2点の6点セット(40,000円相当)。オンライン限定で、セット・サイズごとに1人1点まで。",
    "channel": "ネット",
-   "startAt": null,
+   "startAt": "2026-12-02",
    "startTime": null,
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -29958,21 +29959,21 @@
    "category": "fashion",
    "brand": "CHUMS",
    "officialUrl": "https://www.chums.jp/shop/g/gFB00-0139-0000-04/",
-   "verifiedAt": "2026-12-11"
+   "verifiedAt": "2026-12-11",
+   "resultTime": null
   },
   {
    "id": "chums-fukubukuro-140",
    "companyId": "chums",
    "name": "CHUMS 福袋 メンズ Eセット",
    "price": 22000,
-   "contents": null,
+   "contents": "ベスト1点、ライトアウター1点、トップス1点、バッグ1点、小物1点の5点セット(40,000円相当)。オンライン限定で、セット・サイズごとに1人1点まで。",
    "channel": "ネット",
-   "startAt": null,
+   "startAt": "2026-12-02",
    "startTime": null,
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -29980,21 +29981,21 @@
    "category": "fashion",
    "brand": "CHUMS",
    "officialUrl": "https://www.chums.jp/shop/g/gFB00-0140-0000-04/",
-   "verifiedAt": "2026-12-11"
+   "verifiedAt": "2026-12-11",
+   "resultTime": null
   },
   {
    "id": "chums-fukubukuro-141",
    "companyId": "chums",
    "name": "CHUMS 福袋 ウィメンズ Eセット",
    "price": 22000,
-   "contents": null,
+   "contents": "ベスト1点、ライトアウター1点、トップス1点、バッグ1点、小物1点の5点セット(40,000円相当)。オンライン限定で、セット・サイズごとに1人1点まで。",
    "channel": "ネット",
-   "startAt": null,
+   "startAt": "2026-12-02",
    "startTime": null,
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -30002,21 +30003,21 @@
    "category": "fashion",
    "brand": "CHUMS",
    "officialUrl": "https://www.chums.jp/shop/g/gFB00-0141-0000-04/",
-   "verifiedAt": "2026-12-11"
+   "verifiedAt": "2026-12-11",
+   "resultTime": null
   },
   {
    "id": "chums-fukubukuro-142",
    "companyId": "chums",
    "name": "CHUMS 福袋 メンズ Fセット",
    "price": 16500,
-   "contents": null,
+   "contents": "スウェット または パーカー1点、トップス1点、バッグ1点、小物2点の5点セット(30,000円相当)。オンライン限定で、セット・サイズごとに1人1点まで。",
    "channel": "ネット",
-   "startAt": null,
+   "startAt": "2026-12-02",
    "startTime": null,
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -30024,21 +30025,21 @@
    "category": "fashion",
    "brand": "CHUMS",
    "officialUrl": "https://www.chums.jp/shop/g/gFB00-0142-0000-04/",
-   "verifiedAt": "2026-12-11"
+   "verifiedAt": "2026-12-11",
+   "resultTime": null
   },
   {
    "id": "chums-fukubukuro-143",
    "companyId": "chums",
    "name": "CHUMS 福袋 ウィメンズ Fセット",
    "price": 16500,
-   "contents": null,
+   "contents": "スウェット または パーカー1点、トップス1点、バッグ1点、小物2点の5点セット(30,000円相当)。オンライン限定で、セット・サイズごとに1人1点まで。",
    "channel": "ネット",
-   "startAt": null,
+   "startAt": "2026-12-02",
    "startTime": null,
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -30046,21 +30047,21 @@
    "category": "fashion",
    "brand": "CHUMS",
    "officialUrl": "https://www.chums.jp/shop/g/gFB00-0143-0000-04/",
-   "verifiedAt": "2026-12-11"
+   "verifiedAt": "2026-12-11",
+   "resultTime": null
   },
   {
    "id": "chums-fukubukuro-144",
    "companyId": "chums",
    "name": "CHUMS 福袋 キッズ Gセット",
    "price": 16500,
-   "contents": null,
+   "contents": "アウター1点、トップス1点、ボトムス1点、小物1点、さらにおまけ1点の5点セット(30,000円相当)。オンライン限定で、セット・サイズごとに1人1点まで。",
    "channel": "ネット",
-   "startAt": null,
+   "startAt": "2026-12-02",
    "startTime": null,
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -30068,21 +30069,21 @@
    "category": "kids",
    "brand": "CHUMS",
    "officialUrl": "https://www.chums.jp/shop/g/gFB00-0144-0000-04/",
-   "verifiedAt": "2026-12-11"
+   "verifiedAt": "2026-12-11",
+   "resultTime": null
   },
   {
    "id": "chums-fukubukuro-145",
    "companyId": "chums",
    "name": "CHUMS 福袋 キッズ(女の子用) Hセット",
    "price": 16500,
-   "contents": null,
+   "contents": "フリース または フリースベスト1点、トップス1点、スカート または ワンピース1点、小物1点、さらにおまけ1点の5点セット(30,000円相当)。オンライン限定で、セット・サイズごとに1人1点まで。",
    "channel": "ネット",
-   "startAt": null,
+   "startAt": "2026-12-02",
    "startTime": null,
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -30090,21 +30091,21 @@
    "category": "kids",
    "brand": "CHUMS",
    "officialUrl": "https://www.chums.jp/shop/g/gFB00-0145-0000-04/",
-   "verifiedAt": "2026-12-11"
+   "verifiedAt": "2026-12-11",
+   "resultTime": null
   },
   {
    "id": "chums-fukubukuro-146",
    "companyId": "chums",
    "name": "CHUMS 福袋 メンズ Iセット",
    "price": 11000,
-   "contents": null,
+   "contents": "ロンT2点、Tシャツ1点、バッグ1点、小物1点の5点セット(20,000円相当)。オンライン限定で、セット・サイズごとに1人1点まで。",
    "channel": "ネット",
-   "startAt": null,
+   "startAt": "2026-12-02",
    "startTime": null,
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -30112,21 +30113,21 @@
    "category": "fashion",
    "brand": "CHUMS",
    "officialUrl": "https://www.chums.jp/shop/g/gFB00-0146-0000-04/",
-   "verifiedAt": "2026-12-11"
+   "verifiedAt": "2026-12-11",
+   "resultTime": null
   },
   {
    "id": "chums-fukubukuro-147",
    "companyId": "chums",
    "name": "CHUMS 福袋 ウィメンズ Iセット",
    "price": 11000,
-   "contents": null,
+   "contents": "ロンT2点、Tシャツ1点、バッグ1点、小物1点の5点セット(20,000円相当)。オンライン限定で、セット・サイズごとに1人1点まで。",
    "channel": "ネット",
-   "startAt": null,
+   "startAt": "2026-12-02",
    "startTime": null,
    "endAt": null,
    "endTime": null,
    "resultAt": null,
-   "resultTime": null,
    "saleAt": null,
    "saleTime": null,
    "payBy": null,
@@ -30134,7 +30135,8 @@
    "category": "fashion",
    "brand": "CHUMS",
    "officialUrl": "https://www.chums.jp/shop/g/gFB00-0147-0000-04/",
-   "verifiedAt": "2026-12-11"
+   "verifiedAt": "2026-12-11",
+   "resultTime": null
   },
   {
    "id": "uka-2027-scalp",
@@ -33238,13 +33240,13 @@
    "id": "no1-grip-2027-30000",
    "companyId": "no1-grip",
    "name": "NO1-GRIP 先取り福袋 30,000円コース",
-   "price": null,
+   "price": 33000,
    "contents": "30,000円(税別)。ゴルフグリップ13本と10%OFFクーポン。公式オンラインショップ限定。",
    "channel": "ネット",
    "startAt": "2026-12-18",
-   "startTime": null,
+   "startTime": "12:00",
    "endAt": "2026-12-28",
-   "endTime": null,
+   "endTime": "11:59",
    "resultAt": null,
    "saleAt": null,
    "saleTime": null,
@@ -33259,13 +33261,13 @@
    "id": "no1-grip-2027-50000",
    "companyId": "no1-grip",
    "name": "NO1-GRIP 先取り福袋 50,000円コース",
-   "price": null,
+   "price": 55000,
    "contents": "50,000円(税別)。ゴルフグリップ13本と10%OFFクーポン。公式オンラインショップ限定。",
    "channel": "ネット",
    "startAt": "2026-12-18",
-   "startTime": null,
+   "startTime": "12:00",
    "endAt": "2026-12-28",
-   "endTime": null,
+   "endTime": "11:59",
    "resultAt": null,
    "saleAt": null,
    "saleTime": null,
@@ -34291,7 +34293,7 @@
    "price": 3240,
    "contents": "豆腐しゅうまい、かにしゅうまいなどの冷凍惣菜。",
    "channel": "店頭",
-   "startAt": null,
+   "startAt": "2027-01-01",
    "startTime": null,
    "endAt": null,
    "endTime": null,
@@ -34312,7 +34314,7 @@
    "price": 5400,
    "contents": "豆腐しゅうまい、かにしゅうまいなどの冷凍惣菜。",
    "channel": "店頭",
-   "startAt": null,
+   "startAt": "2027-01-01",
    "startTime": null,
    "endAt": null,
    "endTime": null,
