@@ -702,12 +702,181 @@
     },
     "krispykreme-2027-クリスピー・クリーム2027オリジナル・グレーズドダズンハーフセット(店頭)": {
       "set": {
-        "price": 5000
+        "price": 5000,
+        "startAt": "2027-01-01",
+        "startTime": null,
+        "saleAt": null,
+        "saleTime": null
       }
     },
     "krispykreme-2027-クリスピー・クリーム2027干支ダズンプレミアムセット(店頭)": {
       "set": {
-        "price": 9000
+        "price": 9000,
+        "startAt": "2027-01-01",
+        "startTime": null,
+        "saleAt": null,
+        "saleTime": null
+      }
+    },
+    "sapporo-2027-サッポロビール2027松セット": {
+      "set": {
+        "status": "soldout"
+      }
+    },
+    "sapporo-2027-サッポロビール2027竹セット": {
+      "set": {
+        "status": "soldout"
+      }
+    },
+    "kaigroup-2027-関孫六新春6点セット〈2027〉": {
+      "set": {
+        "status": "soldout"
+      }
+    },
+    "letao-2027-a": {
+      "set": {
+        "status": "soldout"
+      }
+    },
+    "kayanoya-2027-matsu": {
+      "set": {
+        "status": "soldout"
+      }
+    },
+    "rimtea-2027-fuku": {
+      "set": {
+        "status": "soldout"
+      }
+    },
+    "riedel-2027-winter-10000": {
+      "set": {
+        "status": "soldout"
+      }
+    },
+    "jibunmakura-2027-bedding5": {
+      "set": {
+        "status": "soldout"
+      }
+    },
+    "reedit-2027-ticket": {
+      "set": {
+        "status": "soldout"
+      }
+    },
+    "perfectworld-2027-パーフェクト・ワールド・トーキョーswimmerhappybag2027": {
+      "set": {
+        "status": "soldout"
+      }
+    },
+    "majesticlegon-2027-marshmallow": {
+      "set": {
+        "status": "soldout"
+      }
+    },
+    "majesticlegon-2027-macaron": {
+      "set": {
+        "status": "soldout"
+      }
+    },
+    "supersportsxebio-2027-adidas-w": {
+      "set": {
+        "status": "soldout"
+      }
+    },
+    "supersportsxebio-2027-athleta-m": {
+      "set": {
+        "status": "soldout"
+      }
+    },
+    "itoyokado-2027-senbikiya": {
+      "set": {
+        "status": "soldout"
+      }
+    },
+    "no1-grip-2027-15000": {
+      "set": {
+        "status": "soldout"
+      }
+    },
+    "calbee-2027-matsu": {
+      "set": {
+        "endAt": "2026-12-21"
+      }
+    },
+    "attenir-2027-アテニアbeautybag(2026年11月)": {
+      "set": {
+        "endAt": "2026-12-21"
+      }
+    },
+    "mitsukoshi-2027-三越伊勢丹2027さわってみフェイスタオル10枚セット(年内届)": {
+      "set": {
+        "endAt": "2026-12-21"
+      }
+    },
+    "mitsukoshi-2027-三越伊勢丹2027さわってみタオル(年内届)": {
+      "set": {
+        "endAt": "2026-12-21"
+      }
+    },
+    "mitsukoshi-2027-三越伊勢丹2027furla腕時計・ネックレスセット(年内届)": {
+      "set": {
+        "endAt": "2026-12-21"
+      }
+    },
+    "mitsukoshi-2027-三越伊勢丹2027gherardiniゲラルディーニネクタイ3本セット(年内届)": {
+      "set": {
+        "endAt": "2026-12-21"
+      }
+    },
+    "mitsukoshi-2027-三越伊勢丹2027alphaカシミヤセーター・ベストセット(年内届)": {
+      "set": {
+        "endAt": "2026-12-21"
+      }
+    },
+    "odakyu-2027-小田急百貨店2027トロワグロアイス&シャーベット8個入り": {
+      "set": {
+        "endAt": "2026-12-21"
+      }
+    },
+    "odakyu-2027-小田急百貨店2027エシレグラスギフトセットeg-8": {
+      "set": {
+        "endAt": "2026-12-21"
+      }
+    },
+    "kamakurapasta-2027-鎌倉パスタ2027年(sou・sou×鎌倉パスタ)": {
+      "set": {
+        "startAt": "2027-01-01",
+        "startTime": null
+      }
+    },
+    "sirotan-2027-store": {
+      "set": {
+        "startAt": "2026-12-26",
+        "startTime": null,
+        "saleAt": null,
+        "saleTime": null
+      }
+    },
+    "zetteria-2027-ゼッテリアhappybag2027": {
+      "set": {
+        "startAt": "2026-12-23",
+        "startTime": "09:00",
+        "saleAt": null,
+        "saleTime": null
+      }
+    },
+    "aranziaronzo-2027-store": {
+      "set": {
+        "startAt": "2027-01-01",
+        "startTime": null,
+        "saleAt": null,
+        "saleTime": null
+      }
+    },
+    "mezzopiano-2027-2027(阪急うめだ本店)": {
+      "set": {
+        "saleAt": null,
+        "saleTime": null
       }
     }
   }
