@@ -1,7 +1,7 @@
 {
  "version": 1,
  "season": 2027,
- "generatedAt": "2026-12-24T07:47:42+09:00",
+ "generatedAt": "2026-12-24T08:30:11+09:00",
  "nextUrl": null,
  "companies": [
   {
@@ -38767,7 +38767,8 @@
    "category": "hobby",
    "brand": "京王百貨店",
    "officialUrl": "https://digitalpr.jp/r/150472",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://digitalpr.jp/simg/2943/150472/450_300_202612081642036b17b4cb76137.jpg"
   },
   {
    "id": "keio-2027-badminton",
@@ -38788,7 +38789,8 @@
    "category": "sports",
    "brand": "京王百貨店",
    "officialUrl": "https://digitalpr.jp/r/150472",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://digitalpr.jp/simg/2943/150472/450_221_202612081652166b17b730b7015.jpg"
   },
   {
    "id": "keio-2027-bodymake",
@@ -38809,7 +38811,8 @@
    "category": "sports",
    "brand": "京王百貨店",
    "officialUrl": "https://digitalpr.jp/r/150472",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://digitalpr.jp/simg/2943/150472/400_480_202612081643016b17b505a847f.jpg"
   },
   {
    "id": "keio-2027-ryuho",
@@ -38830,7 +38833,8 @@
    "category": "restaurant",
    "brand": "京王百貨店",
    "officialUrl": "https://digitalpr.jp/r/150472",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://digitalpr.jp/simg/2943/150472/450_300_202612081643086b17b50cc1b20.jpg"
   },
   {
    "id": "keio-2027-toyosu",
@@ -38851,7 +38855,8 @@
    "category": "food",
    "brand": "京王百貨店",
    "officialUrl": "https://digitalpr.jp/r/150472",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://digitalpr.jp/simg/2943/150472/450_341_202612081643456b17b53146ace.jpg"
   },
   {
    "id": "keio-2027-strawberry",
@@ -38872,7 +38877,8 @@
    "category": "food",
    "brand": "京王百貨店",
    "officialUrl": "https://digitalpr.jp/r/150472",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://digitalpr.jp/simg/2943/150472/450_360_202612081643546b17b53a09b02.jpg"
   },
   {
    "id": "keio-2027-food-set",
@@ -38893,7 +38899,8 @@
    "category": "food",
    "brand": "京王百貨店",
    "officialUrl": "https://digitalpr.jp/r/150472",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://digitalpr.jp/simg/2943/150472/450_360_202612081644236b17b557e5047.jpg"
   },
   {
    "id": "keio-2027-ladies-goods",
@@ -38914,7 +38921,8 @@
    "category": "fashion",
    "brand": "京王百貨店",
    "officialUrl": "https://digitalpr.jp/r/150472",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://digitalpr.jp/simg/2943/150472/450_450_202612081644306b17b55ec80be.jpg"
   },
   {
    "id": "keio-2027-gloves",
