@@ -3119,6 +3119,30 @@
    "requirement": "会員限定",
    "method": "抽選",
    "place": "ネット"
+  },
+  "keio-2027-sheep-tailor": {
+   "imageUrl": "https://digitalpr.jp/simg/2943/150472/450_300_202612081642036b17b4cb76137.jpg"
+  },
+  "keio-2027-badminton": {
+   "imageUrl": "https://digitalpr.jp/simg/2943/150472/450_221_202612081652166b17b730b7015.jpg"
+  },
+  "keio-2027-bodymake": {
+   "imageUrl": "https://digitalpr.jp/simg/2943/150472/400_480_202612081643016b17b505a847f.jpg"
+  },
+  "keio-2027-ryuho": {
+   "imageUrl": "https://digitalpr.jp/simg/2943/150472/450_300_202612081643086b17b50cc1b20.jpg"
+  },
+  "keio-2027-toyosu": {
+   "imageUrl": "https://digitalpr.jp/simg/2943/150472/450_341_202612081643456b17b53146ace.jpg"
+  },
+  "keio-2027-strawberry": {
+   "imageUrl": "https://digitalpr.jp/simg/2943/150472/450_360_202612081643546b17b53a09b02.jpg"
+  },
+  "keio-2027-food-set": {
+   "imageUrl": "https://digitalpr.jp/simg/2943/150472/450_360_202612081644236b17b557e5047.jpg"
+  },
+  "keio-2027-ladies-goods": {
+   "imageUrl": "https://digitalpr.jp/simg/2943/150472/450_450_202612081644306b17b55ec80be.jpg"
   }
  }
 }

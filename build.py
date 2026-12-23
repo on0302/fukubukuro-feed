@@ -11,7 +11,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 DATES = {"startAt", "endAt", "resultAt", "saleAt", "payBy", "verifiedAt", "receiveEndAt", "voucherExpiresAt"}
 TIMES = {"startTime", "endTime", "resultTime", "saleTime", "payByTime"}
 INTS = {"price", "priceMax", "limitTotal"}
-TEXTS = {"id", "companyId", "name", "contents", "officialUrl", "brand", "shipping", "requirement"}
+TEXTS = {"id", "companyId", "name", "contents", "officialUrl", "brand", "shipping", "requirement", "imageUrl"}
 CHOICES = {
     "channel": {"抽選", "先着", "予約", "店頭", "ネット"},
     "kind": {"product", "meta", "portal"},
@@ -43,6 +43,8 @@ def problem(k, v):
         ok = isinstance(v, str) and re.fullmatch(r"([01]\d|2[0-3]):[0-5]\d", v)
     elif k in INTS:
         ok = type(v) is int and (v >= 0 or (k == "priceMax" and v == -1))
+    elif k == "imageUrl":  # その福袋の画像。"" はページの画像を使わない指定
+        ok = isinstance(v, str) and (v == "" or v.startswith("https://"))
     elif k in TEXTS:
         ok = isinstance(v, str)
     elif k in CHOICES:
@@ -114,6 +116,7 @@ def test():
     assert validate(*run(more=[bag])[:2])                                         # id の重複
     for k, v in {"price": "1", "endAt": "2026-02-30", "endTime": "24:00", "status": "x", "details": {"items": 1}, "note": "x"}.items():
         assert validate([co], [{**bag, k: v}]), k
+    assert not validate([co], [{**bag, "imageUrl": ""}]) and validate([co], [{**bag, "imageUrl": "http://x"}])
     assert validate([co], [{**bag, "startAt": "2027-01-02", "endAt": "2027-01-01"}])
 
 
