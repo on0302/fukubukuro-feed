@@ -1,7 +1,7 @@
 {
  "version": 1,
  "season": 2027,
- "generatedAt": "2026-12-24T08:30:11+09:00",
+ "generatedAt": "2026-12-24T09:05:32+09:00",
  "nextUrl": null,
  "companies": [
   {
@@ -7540,7 +7540,8 @@
    "category": "food",
    "brand": "UCCカフェメルカード",
    "officialUrl": "https://www.coffeestyleucc.co.jp/mercard_luckybag2027/",
-   "verifiedAt": "2026-11-13"
+   "verifiedAt": "2026-11-13",
+   "imageUrl": "https://www.coffeestyleucc.co.jp/wp-content/uploads/2026/11/1-1-1024x1024.png"
   },
   {
    "id": "uccmercard-2027-計量豆3900円",
@@ -7710,7 +7711,8 @@
    "brand": "鎌倉紅谷",
    "officialUrl": "https://beniya-ajisai.co.jp/news/post_news/20729/",
    "verifiedAt": "2026-11-13",
-   "place": "両方"
+   "place": "両方",
+   "imageUrl": "https://beniya-ajisai.co.jp/cms/wp-content/uploads/2026/11/683cd4c0dc3e9cbeb2da46b6f9ce1b33-scaled.jpg"
   },
   {
    "id": "kamakurabeniya-2027-新春2027初夢27",
@@ -7731,7 +7733,8 @@
    "category": "food",
    "brand": "鎌倉紅谷",
    "officialUrl": "https://beniya-ajisai.co.jp/news/post_news/20729/",
-   "verifiedAt": "2026-11-13"
+   "verifiedAt": "2026-11-13",
+   "imageUrl": "https://beniya-ajisai.co.jp/cms/wp-content/uploads/2026/11/73991ed7692256b33f57fedd55d7d2c6-scaled.jpg"
   },
   {
    "id": "cheesegarden-2027-チーズガーデン2027公式オンライン限定",
@@ -8016,7 +8019,8 @@
    "category": "food",
    "brand": "PRESS BUTTER SAND",
    "officialUrl": "https://buttersand.com/news/happybox_2027/",
-   "verifiedAt": "2026-12-06"
+   "verifiedAt": "2026-12-06",
+   "imageUrl": "https://buttersand.com/cms/wp-content/uploads/2026/11/261028_099_a_re_1600x1080.jpg"
   },
   {
    "id": "ringo-2027-happybox2027グッズセット",
@@ -8196,7 +8200,8 @@
    "category": "kids",
    "brand": "BeBe/WASK(べべ)",
    "officialUrl": "https://bebe.co.jp/news/17714",
-   "verifiedAt": "2026-11-13"
+   "verifiedAt": "2026-11-13",
+   "imageUrl": "https://bebe.co.jp/wp-content/uploads/2026/09/26_08_30_0884-1024x768.jpg"
   },
   {
    "id": "owndays-2027-owndays2027",
@@ -8285,7 +8290,8 @@
    "brand": "ecostore",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000004552.000018505.html",
    "verifiedAt": "2026-11-13",
-   "place": "店頭"
+   "place": "店頭",
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/18505/4552/18505-4552-6e1d2f683216b827e5293f18084b88df-1500x1875.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "petemo-2027-ペットカート",
@@ -8704,7 +8710,8 @@
    "category": "living",
    "brand": "ビタクラフト",
    "officialUrl": "https://www.tobu-dept.jp/ikebukuro/event/detail/9253",
-   "verifiedAt": "2026-11-13"
+   "verifiedAt": "2026-11-13",
+   "imageUrl": "https://www.tobu-dept.jp/ikebukuro/tnb/event/2026/1112/fukubukuro/021.jpg"
   },
   {
    "id": "takashimaya-2027-全店共通京都・仁和寺デジタルデトックスの旅",
@@ -12685,7 +12692,8 @@
    "brand": "BeBe",
    "officialUrl": "https://www.takashimaya.co.jp/shopping/special/fukubukuro/",
    "verifiedAt": "2026-11-29",
-   "place": "ネット"
+   "place": "ネット",
+   "imageUrl": "https://www.takashimaya.co.jp/sto/image/product/product_image_main/6352/0002526352-001.jpg"
   },
   {
    "id": "takashimaya-2027-高島屋2027豊後絆屋かぼすぶりしゃぶと旨煮魚kz-6099",
@@ -14818,7 +14826,8 @@
    "officialUrl": "https://www.fiverecipe.co.jp/shanghaitangbao/news/entry-654.html",
    "verifiedAt": "2026-11-29",
    "method": "予約",
-   "place": "両方"
+   "place": "両方",
+   "imageUrl": "https://www.fiverecipe.co.jp/archives/002/202611/adb2517d7229b6d34448a9e91467b2b97f8c5ed49b13374af6ce5933f5e1b991.jpg"
   },
   {
    "id": "shanghaitb-2027-上海湯包小館2027気軽にシャンハイタンパオお試し",
@@ -14842,7 +14851,8 @@
    "verifiedAt": "2026-11-29",
    "method": "予約",
    "place": "両方",
-   "receiveEndAt": "2027-01-03"
+   "receiveEndAt": "2027-01-03",
+   "imageUrl": "https://www.fiverecipe.co.jp/archives/002/202611/af1d8a3cc73a515efd8d722e67a06c6030cacdc8e6bc1cfd32dfe8ad2566e017.jpg"
   },
   {
    "id": "itoen-2027-伊藤園2027【オンライン限定】緑茶5種+選べる茶器セット",
@@ -15560,7 +15570,8 @@
    "officialUrl": "https://www.tobu-dept.jp/ikebukuro/event/detail/9253",
    "verifiedAt": "2026-11-29",
    "method": "予約",
-   "place": "ネット"
+   "place": "ネット",
+   "imageUrl": "https://www.tobu-dept.jp/ikebukuro/tnb/event/2026/1112/fukubukuro/031.jpg"
   },
   {
    "id": "nikke-2027-ニッケボア毛布",
@@ -16915,7 +16926,8 @@
    "category": "food",
    "brand": "アマノフーズ",
    "officialUrl": "https://www.daimaru-matsuzakaya.jp/special/fukubukuro/",
-   "verifiedAt": "2026-12-11"
+   "verifiedAt": "2026-12-11",
+   "imageUrl": "https://www.daimaru-matsuzakaya.jp/ito/img_public/prod/810190/81019012/81019012/IMG_PATH_M/pc/81019012_1.jpg"
   },
   {
    "id": "daimaru-2027-黒船黒船(上野店店頭受取)",
@@ -17041,7 +17053,8 @@
    "category": "food",
    "brand": "アルカン",
    "officialUrl": "https://www.daimaru-matsuzakaya.jp/special/fukubukuro/",
-   "verifiedAt": "2026-12-11"
+   "verifiedAt": "2026-12-11",
+   "imageUrl": "https://www.daimaru-matsuzakaya.jp/ito/img_public/prod/810190/81019078/81019078/IMG_PATH_M/pc/81019078_1.jpg"
   },
   {
    "id": "daimaru-2027-ノリタケオーチャードガーデン2027年1万円",
@@ -19312,7 +19325,8 @@
    "category": "digital",
    "brand": "final",
    "officialUrl": "https://final-inc.com/pages/happy-bag2027",
-   "verifiedAt": "2026-11-29"
+   "verifiedAt": "2026-11-29",
+   "imageUrl": "https://final-inc.com/cdn/shop/files/26120_HAPPY-BAG_web_LP_tmb_19.jpg?v=1794901273&width=1500"
   },
   {
    "id": "mos-2027-【ブラックフライデー】鰻重バーガー入ライスバーガー",
@@ -22111,7 +22125,8 @@
    "officialUrl": "https://sucreyshopping.jp/shop/r/rProductType1-2-1/",
    "verifiedAt": "2026-11-29",
    "method": "先着",
-   "place": "ネット"
+   "place": "ネット",
+   "imageUrl": "https://sucreyshopping.jp/img/goods/S/ivo00000001.jpg"
   },
   {
    "id": "sucrey-2027-ハッピーバッグ2027キャラメルゴーストハウス",
@@ -22134,7 +22149,8 @@
    "officialUrl": "https://sucreyshopping.jp/shop/r/rProductType1-2-1/",
    "verifiedAt": "2026-11-29",
    "method": "先着",
-   "place": "ネット"
+   "place": "ネット",
+   "imageUrl": "https://sucreyshopping.jp/img/goods/S/cgh00000001.jpg"
   },
   {
    "id": "sucrey-2027-ハッピーバッグ2027東京ミルクチーズ工場",
@@ -22157,7 +22173,8 @@
    "officialUrl": "https://sucreyshopping.jp/shop/r/rProductType1-2-1/",
    "verifiedAt": "2026-11-29",
    "method": "先着",
-   "place": "ネット"
+   "place": "ネット",
+   "imageUrl": "https://sucreyshopping.jp/img/goods/S/tmcf00000003.jpg"
   },
   {
    "id": "sucrey-2027-ハッピーバッグ2027ザ・メープルマニア",
@@ -22180,7 +22197,8 @@
    "officialUrl": "https://sucreyshopping.jp/shop/r/rProductType1-2-1/",
    "verifiedAt": "2026-11-29",
    "method": "先着",
-   "place": "ネット"
+   "place": "ネット",
+   "imageUrl": "https://sucreyshopping.jp/img/goods/S/tmm00000008.jpg"
   },
   {
    "id": "sucrey-2027-ハッピーバッグ2027バターバトラー",
@@ -22203,7 +22221,8 @@
    "officialUrl": "https://sucreyshopping.jp/shop/r/rProductType1-2-1/",
    "verifiedAt": "2026-11-29",
    "method": "先着",
-   "place": "ネット"
+   "place": "ネット",
+   "imageUrl": "https://sucreyshopping.jp/img/goods/S/bb00000003.jpg"
   },
   {
    "id": "petemo-2027-オンラインストア犬用",
@@ -24437,7 +24456,8 @@
     "receive": "送料無料。"
    },
    "limitTotal": 2000,
-   "shipping": "送料無料"
+   "shipping": "送料無料",
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/71323/608/71323-608-550f56b4b299b80491db4b94678962c7-650x600.jpg?width=1950&height=1350&quality=85&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "royalhostdeli-2027-variety",
@@ -24466,7 +24486,8 @@
     "receive": "送料無料。"
    },
    "limitTotal": 1500,
-   "shipping": "送料無料"
+   "shipping": "送料無料",
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/71323/608/71323-608-5a820086ac3b5ec4c64443ab79371ff8-650x600.jpg?width=1950&height=1350&quality=85&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "kazokutei-2027-fukubukuro",
@@ -25096,7 +25117,8 @@
    "resultTime": null,
    "details": {
     "items": "土鍋圧力IH炊飯器、電気ケトル、オーブントースター、真空断熱ボトルのセット。"
-   }
+   },
+   "imageUrl": "https://www.tiger-corporation.com/contents/feature/campaign/lucky-bag2027/assets/images/bagA.png"
   },
   {
    "id": "tiger-2027-ouchigohan",
@@ -25121,7 +25143,8 @@
    "resultTime": null,
    "details": {
     "items": "圧力IH炊飯器、電気ケトル、ホットプレート、真空断熱ボトルのセット。"
-   }
+   },
+   "imageUrl": "https://www.tiger-corporation.com/contents/feature/campaign/lucky-bag2027/assets/images/bagB.png"
   },
   {
    "id": "tiger-2027-mybottle",
@@ -25146,7 +25169,8 @@
    "resultTime": null,
    "details": {
     "items": "真空断熱ボトル・炭酸ボトルの詰め合わせ。"
-   }
+   },
+   "imageUrl": "https://www.tiger-corporation.com/contents/feature/campaign/lucky-bag2027/assets/images/bagG.png"
   },
   {
    "id": "elecom-2027-mnl-recor",
@@ -25278,7 +25302,8 @@
    "resultTime": null,
    "details": {
     "items": "オーバルホットプレートにスチーマー(グレージュ)またはグリルプレート(ブラック)などを組み合わせたセット。"
-   }
+   },
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/90148/224/90148-224-6f7539d34abfbbbc74c313032a8efbf2-1650x1650.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "bruno-2027-compact",
@@ -25303,7 +25328,8 @@
    "resultTime": null,
    "details": {
     "items": "コンパクトホットプレート、セラミックコート鍋、グリルプレート、スパイスミルのセット。"
-   }
+   },
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/90148/224/90148-224-24d985f4548a6d57031c720b8b06b577-1650x1650.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "bruno-2027-cooker",
@@ -25328,7 +25354,8 @@
    "resultTime": null,
    "details": {
     "items": "圧力クッカー、レンジ調理器、箸セット。"
-   }
+   },
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/90148/224/90148-224-26d177b03d49d0e97f8a7a0020dd8b5c-1650x1650.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "bruno-2027-autocook06",
@@ -25353,7 +25380,8 @@
    "resultTime": null,
    "details": {
     "items": "自動調理ポット0.6Lとスープジャーのセット。"
-   }
+   },
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/90148/224/90148-224-db62ff93521f4bb0c60a15cfaa5c8920-1649x1650.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "hario-2027-cooking",
@@ -25378,7 +25406,8 @@
    "resultTime": null,
    "details": {
     "items": "耐熱ガラス製品などの調理向けセット。中身公開型。"
-   }
+   },
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/68597/83/68597-83-091268b3ecef67f29f32ec93df4179b3-3900x3900.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "hario-2027-coffee",
@@ -25403,7 +25432,8 @@
    "resultTime": null,
    "details": {
     "items": "コーヒー器具のセット。中身公開型。"
-   }
+   },
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/68597/83/68597-83-03c4586ba5e1f4ed6d528d7fb8b8c90c-3900x3900.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "hario-2027-cat",
@@ -25428,7 +25458,8 @@
    "resultTime": null,
    "details": {
     "items": "猫向け用品のセット。中身公開型。"
-   }
+   },
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/68597/83/68597-83-b90d18ec8dc387853775dcc1489de55d-3900x3900.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "hario-2027-dog",
@@ -25453,7 +25484,8 @@
    "resultTime": null,
    "details": {
     "items": "犬向け用品のセット。中身公開型。"
-   }
+   },
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/68597/83/68597-83-be256af3aedd32df985a958637d984e6-3900x3900.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "maruzenjunkudo-2027-ballpen-1man",
@@ -25578,7 +25610,8 @@
    "resultTime": null,
    "details": {
     "items": "生地の詰め合わせ。"
-   }
+   },
+   "imageUrl": "https://www.yuzawaya.co.jp/landingpage/fukubukuro/img/kizi11.png"
   },
   {
    "id": "yuzawaya-2027-beads",
@@ -26329,7 +26362,8 @@
     "receive": "お届けは原則2027年1/1以降。"
    },
    "method": "予約",
-   "place": "ネット"
+   "place": "ネット",
+   "imageUrl": "https://store.megasports.jp/cms/pages/feature/fukubukuro/goods08.jpg"
   },
   {
    "id": "megasports-2027-underarmour",
@@ -26794,7 +26828,8 @@
     "items": "リバティ生地のクッション・トート・ポーチ、タオルなどのセット。",
     "conditions": "限定10セット。"
    },
-   "limitTotal": 10
+   "limitTotal": 10,
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/30117/2705/30117-2705-8c07e114e38bee804bdfc092f1ae57d4-1772x1182.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "tokyostationhotel-2027-tea",
@@ -26819,7 +26854,8 @@
    "resultTime": null,
    "details": {
     "items": "ペアのカップ&ソーサー、ティーポット、フレーバーティー2缶。"
-   }
+   },
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/30117/2705/30117-2705-8cef31e504e47976a79aff88c500926f-1772x1182.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "tokyostationhotel-2027-coffee",
@@ -26844,7 +26880,8 @@
    "resultTime": null,
    "details": {
     "items": "カップ&ソーサー、ティーポット、コーヒー2種。"
-   }
+   },
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/30117/2705/30117-2705-fbbc4fb440e3c8d5ec87b9e3bdb9237c-1772x1182.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "yokohamabaytokyu-2027-family",
@@ -27311,7 +27348,8 @@
    "brand": "イトーヨーカドー",
    "officialUrl": "https://iyec.itoyokado.co.jp/shop/r/rW5/",
    "verifiedAt": "2026-12-11",
-   "resultTime": null
+   "resultTime": null,
+   "imageUrl": "https://iyec.itoyokado.co.jp/img/goods/S/4901625273670.jpg"
   },
   {
    "id": "itoyokado-2027-tfal",
@@ -27336,7 +27374,8 @@
    "resultTime": null,
    "details": {
     "items": "電気ケトルとフライパンのセット。"
-   }
+   },
+   "imageUrl": "https://iyec.itoyokado.co.jp/img/goods/S/4905314156725.jpg"
   },
   {
    "id": "dinos-2027-unagi",
@@ -27785,7 +27824,8 @@
     "items": "シフォンケーキ2台とカッサータ2つなど（送料込）。",
     "receive": "お届けは12/26〜1/31。"
    },
-   "shipping": "送料込"
+   "shipping": "送料込",
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/83419/248/83419-248-12f406b2e46775638113d2c10bd813ed-1536x1024.png?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "thisischiffoncake-2027-sand",
@@ -27919,7 +27959,8 @@
    "details": {
     "items": "限定の橙ぽん酢やだし等の詰め合わせと限定の琺瑯保存容器。",
     "receive": "12/18以降お届け。"
-   }
+   },
+   "imageUrl": "https://www.kubara.jp/files/products/20261105103518_h0qfYAQx_410.jpg?1797993756"
   },
   {
    "id": "kayanoya-2027-ume",
@@ -27945,7 +27986,8 @@
    "details": {
     "items": "限定の橙ぽん酢やだし等の詰め合わせとぽち袋。",
     "receive": "12/18以降お届け。"
-   }
+   },
+   "imageUrl": "https://www.kubara.jp/files/products/20261105103708_Z8cfLmHB_410.jpg?1797993756"
   },
   {
    "id": "yamaya-2027-premium",
@@ -27971,7 +28013,8 @@
    "details": {
     "items": "宮崎牛、もつ鍋、明太子、いくらなど計9品。",
     "receive": "1月上旬より順次発送。"
-   }
+   },
+   "imageUrl": "https://www.onlineshop-yamaya.com/upload_file/img/lp/2026/fukubukuro/fb_261009_08_pc.webp"
   },
   {
    "id": "yamaya-2027-kyushu",
@@ -27997,7 +28040,8 @@
    "details": {
     "items": "明太子、もつ鍋、馬刺しなど計8品。",
     "receive": "1月上旬より順次発送。"
-   }
+   },
+   "imageUrl": "https://www.onlineshop-yamaya.com/upload_file/img/lp/2026/fukubukuro/fb_261009_12_pc.webp"
   },
   {
    "id": "yamaya-2027-mentai",
@@ -28023,7 +28067,8 @@
    "details": {
     "items": "明太子、明太いわしなど計7品。",
     "receive": "1月上旬より順次発送。"
-   }
+   },
+   "imageUrl": "https://www.onlineshop-yamaya.com/upload_file/img/lp/2026/fukubukuro/fb_261009_16_pc.webp"
   },
   {
    "id": "yamaya-2027-umadashi",
@@ -28109,7 +28154,8 @@
     "howToBuy": "全国の直営ショップで年始の初売りから。",
     "conditions": "数量限定。"
    },
-   "place": "店頭"
+   "place": "店頭",
+   "imageUrl": "https://www.keycoffee.co.jp/cms/images/news/261210_02.jpg"
   },
   {
    "id": "keycoffee-2027-5shu",
@@ -28352,7 +28398,8 @@
    "details": {
     "items": "紅茶14種(茶葉13種とティーバッグ缶)とトートバッグ。",
     "receive": "12/17以降発送。"
-   }
+   },
+   "imageUrl": "https://www.london-tearoom-shop.com/pic-labo/lb2027_r_main.jpg"
   },
   {
    "id": "basilur-2027-10000",
@@ -28433,7 +28480,8 @@
     "items": "ミニBOOK缶を集めたセット。",
     "howToBuy": "第二弾は12/15 20時発売。",
     "conditions": "数量限定。"
-   }
+   },
+   "imageUrl": "https://image1.shopserve.jp/basilurtea.jp/pic-labo/llimg/20261130_368740eb07e621396447d5f251eb94f4.jpg?t=20261130215700"
   },
   {
    "id": "basilur-2027-select-mini",
@@ -28651,7 +28699,8 @@
     "items": "ジャム・シロップ・コンポートの詰め合わせ。",
     "conditions": "数量限定。",
     "receive": "1/1以降お届け。"
-   }
+   },
+   "imageUrl": "https://makeshop-multi-images.akamaized.net/kobetea1925/itemimages/0000000006673_IxXQ886.png"
   },
   {
    "id": "fukujuen-2027-a",
@@ -29008,7 +29057,8 @@
    "details": {
     "items": "日本酒720ml×6本、限定品の購入権、割引クーポン。",
     "receive": "12/16頃から発送。"
-   }
+   },
+   "imageUrl": "https://makeshop-multi-images.akamaized.net/igeta1972/shopimages/55/02/7_000000000255.jpg?1796955204"
   },
   {
    "id": "igeta-2027-plus",
@@ -29030,7 +29080,8 @@
    "brand": "秋田清酒(出羽鶴・刈穂)",
    "officialUrl": "https://shop.igeta.jp/shopdetail/000000000255/",
    "verifiedAt": "2026-12-11",
-   "resultTime": null
+   "resultTime": null,
+   "imageUrl": "https://makeshop-multi-images.akamaized.net/igeta1972/itemimages/0000000002543_TeepmDo.jpg"
   },
   {
    "id": "igeta-2027-miracle",
@@ -29367,7 +29418,8 @@
    "resultTime": null,
    "details": {
     "items": "スティックブレンダー、保存容器セット、ふきん。"
-   }
+   },
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/90148/224/90148-224-ecda245ad3495052a8c5eb6df546cacb-1650x1650.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "bruno-2027-store-mini",
@@ -29772,7 +29824,8 @@
    "resultTime": null,
    "details": {
     "items": "オリジナルタオルのバスタオル2枚とフェイスタオル2枚。"
-   }
+   },
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/82557/1223/82557-1223-c069f5b7b59edbb25f86f5ca4c469d36-1759x588.png?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "idc-otsuka-2027-foot",
@@ -29797,7 +29850,8 @@
    "resultTime": null,
    "details": {
     "items": "ムートンスリッパとカシミヤのレッグウォーマー。"
-   }
+   },
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/82557/1223/82557-1223-d902388affcf73870638ffefed65b678-1537x661.png?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "idc-otsuka-2027-sleep",
@@ -29874,7 +29928,8 @@
    "resultTime": null,
    "details": {
     "items": "人気のエッセンシャルオイル10本。"
-   }
+   },
+   "imageUrl": "https://makeshop-multi-images.akamaized.net/charisherb/itemimages/000000006731_b8N5o3N.png"
   },
   {
    "id": "charis-2027-aroma",
@@ -29899,7 +29954,8 @@
    "resultTime": null,
    "details": {
     "items": "部屋で香りを楽しむアロマ用品のセット。"
-   }
+   },
+   "imageUrl": "https://makeshop-multi-images.akamaized.net/charisherb/itemimages/000000006733_xrH08oX.png"
   },
   {
    "id": "richcandle-2027-store",
@@ -30299,7 +30355,8 @@
    "details": {
     "items": "販売価格2万円相当の東方グッズ入り。",
     "receive": "12/1以降の注文は2027年1/11以降に順次出荷予定。"
-   }
+   },
+   "imageUrl": "https://shop.akbh.jp/cdn/shop/articles/20261028_IZNG_LuckyBag_Blog.jpg?v=1793270515"
   },
   {
    "id": "hobicole-2027-air144",
@@ -30413,7 +30470,8 @@
    },
    "receiveEndAt": "2027-01-02",
    "method": "予約",
-   "place": "店頭"
+   "place": "店頭",
+   "imageUrl": "https://www.benelic-flower.com/info/wp-content/uploads/2026/12/池袋・ルクア-1024x1024.jpg"
   },
   {
    "id": "aranziaronzo-2027-store",
@@ -30840,7 +30898,8 @@
    "brand": "a.v.v(アー・ヴェ・ヴェ)",
    "officialUrl": "https://www.itokin.net/topics/detail/20261118_MALLTOP_HAPPYBAG",
    "verifiedAt": "2026-12-11",
-   "resultTime": null
+   "resultTime": null,
+   "imageUrl": "https://www.itokin.net/img/item/K2XAD29200/K2XAD29200_5700_0_20261113141102_pz.jpg"
   },
   {
    "id": "michelklein-2027-mk-main",
@@ -32643,7 +32702,8 @@
     "howToBuy": "オンラインストア限定。",
     "conditions": "数量限定でなくなり次第終了。"
    },
-   "place": "ネット"
+   "place": "ネット",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/0550/3893/5201/files/2027____740x740_1a530305-e142-4390-b52b-18e041ccb9b8.jpg?v=1796712904"
   },
   {
    "id": "thanko-2027-utsubukuro",
@@ -32973,7 +33033,8 @@
     "receive": "送料無料。"
    },
    "place": "ネット",
-   "shipping": "送料無料"
+   "shipping": "送料無料",
+   "imageUrl": "https://www.rakuten.ne.jp/gold/keitai/feature/2027fukubukuro/img/thumb_8-f27neo.jpg"
   },
   {
    "id": "hamee-2027-film-battery",
@@ -33031,7 +33092,8 @@
     "receive": "送料無料。"
    },
    "place": "ネット",
-   "shipping": "送料無料"
+   "shipping": "送料無料",
+   "imageUrl": "https://www.rakuten.ne.jp/gold/keitai/feature/2027fukubukuro/img/thumb_8-f26ref.jpg"
   },
   {
    "id": "hamee-2027-beblingaero",
@@ -33060,7 +33122,8 @@
     "receive": "送料無料。"
    },
    "place": "ネット",
-   "shipping": "送料無料"
+   "shipping": "送料無料",
+   "imageUrl": "https://www.rakuten.ne.jp/gold/keitai/feature/2027fukubukuro/img/thumb_8-f27ac.jpg"
   },
   {
    "id": "hamee-2027-charm-strap",
@@ -33226,7 +33289,8 @@
     "howToBuy": "先行応募は2026-12-07終了。通常販売は2027-01-04 13:00開始(1人3セットまで)。",
     "conditions": "中身の指定不可。",
     "receive": "送料負担あり無料。"
-   }
+   },
+   "imageUrl": "https://www.amanofd.jp/common/amano/lp/fukubako2027/img/amn_img06.jpg"
   },
   {
    "id": "amano-foods-2027-b-set",
@@ -33251,7 +33315,8 @@
    "details": {
     "items": "おみそ汁40食・金のだしおみそ汁10食・たまごスープ10食の計60食。",
     "howToBuy": "先行応募は2026-12-07終了。通常販売は2027-01-04 13:00開始(1人3セットまで)。"
-   }
+   },
+   "imageUrl": "https://www.amanofd.jp/common/amano/lp/fukubako2027/img/amn_img09.jpg"
   },
   {
    "id": "amano-foods-2027-web-limited",
@@ -34516,7 +34581,8 @@
    "category": "fashion",
    "brand": "FUMIKODA",
    "officialUrl": "https://fumikoda.jp/blogs/news/happy-bag-2027",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/1528/3857/files/HAPPYBAG2027_30000mens.png?v=1796706697"
   },
   {
    "id": "fumikoda-2027-66000",
@@ -34579,7 +34645,8 @@
    "category": "other",
    "brand": "京急百貨店",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000356.000016556.html",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/16556/356/16556-356-e75613abf684ff98c459a95006b28059-3900x2600.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "keikyu-store-2027-sleep",
@@ -34600,7 +34667,8 @@
    "category": "other",
    "brand": "京急百貨店",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000356.000016556.html",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/16556/356/16556-356-8914599dfb68190109fdb6852a549b29-960x640.jpg?width=1950&height=1350&quality=85&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "keikyu-store-2027-flower",
@@ -34642,7 +34710,8 @@
    "category": "other",
    "brand": "京急百貨店",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000356.000016556.html",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/16556/356/16556-356-5a83a92e7b20f8e88184ce360eb0c847-2999x1999.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "matsujiro-2027-cafe",
@@ -34663,7 +34732,8 @@
    "category": "food",
    "brand": "松治郎の舗",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000035.000153634.html",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/153634/35/153634-35-c1900547ae219ee2fb9e8021282e3be5-920x468.jpg?width=1950&height=1350&quality=85&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "matsujiro-2027-uruoi",
@@ -34684,7 +34754,8 @@
    "category": "food",
    "brand": "松治郎の舗",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000035.000153634.html",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/153634/35/153634-35-69fd3b05509fb5bcaff061f71ba4cf41-920x468.jpg?width=1950&height=1350&quality=85&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "matsujiro-2027-life",
@@ -34705,7 +34776,8 @@
    "category": "food",
    "brand": "松治郎の舗",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000035.000153634.html",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/153634/35/153634-35-6358beff403cbfdc2470d1b8106407d4-920x468.jpg?width=1950&height=1350&quality=85&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "matsujiro-2027-gohoubi",
@@ -34726,7 +34798,8 @@
    "category": "food",
    "brand": "松治郎の舗",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000035.000153634.html",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/153634/35/153634-35-ff3bde997591f7b4b6100673cf106ed4-920x468.jpg?width=1950&height=1350&quality=85&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "belmise-2027-premium",
@@ -34831,7 +34904,8 @@
    "category": "food",
    "brand": "ビオセボン",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000006250.000007505.html",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/7505/6250/7505-6250-a95200347273b5131cda523bdb31ba8c-241x160.png?width=1950&height=1350&quality=85&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "yoshiko-2027-fukubukuro",
@@ -35085,7 +35159,8 @@
    "category": "food",
    "brand": "チャンピオンカレー",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000142.000015963.html",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/15963/142/15963-142-87d6fc2f2500ee7b80f35df33f61bc50-850x850.png?width=1950&height=1350&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "champion-curry-2027-manpuku",
@@ -35127,7 +35202,8 @@
    "category": "food",
    "brand": "チャンピオンカレー",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000142.000015963.html",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/15963/142/15963-142-2db45b344d67df99bc52b89165094c22-1920x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=720&height=480"
   },
   {
    "id": "jeweliss-2027-brooch-buffet",
@@ -35275,7 +35351,8 @@
    "category": "fashion",
    "brand": "ラフォーレ原宿",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000439.000005658.html",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/5658/439/5658-439-9d57753190b1a37a7dc74670b3209180-2160x2700.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "laforet-harajuku-2027-vayrell-shoes",
@@ -35380,7 +35457,8 @@
    "category": "digital",
    "brand": "Hamee",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000001749.000009971.html",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/9971/1749/9971-1749-54e0864d99ca2a05f5cf2b29d19b3010-1080x668.jpg?width=1950&height=1350&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "map-design-gallery-2027-blanket",
@@ -35527,7 +35605,8 @@
    "category": "living",
    "brand": "大塚家具",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000450.000009231.html",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/9231/450/9231-450-433532a2b063c17bb602f6f03ada1ae6-1392x711.png?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "logos-2027-panel-great",
@@ -35674,7 +35753,8 @@
    "category": "digital",
    "brand": "サンコー",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000525.000111905.html",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/111905/525/111905-525-a66a5551189ed3a59562f91410d8bce7-1000x1000.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "osakaohsho-2027-ec-ume",
@@ -35926,7 +36006,8 @@
    "category": "food",
    "brand": "フルーツピークス",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000221.000054019.html",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/54019/221/54019-221-12a9cab26d5008b04447485ce34e41b2-3900x2599.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "aokifruit-2027-set-5k",
@@ -36241,7 +36322,8 @@
    "category": "food",
    "brand": "梅の花テイクアウトショップ",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000333.000079479.html",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/79479/333/79479-333-d2e7ff4c8c4fb928f1a1a10382d2d154-2500x2500.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "umenohana-2027-5000",
@@ -36262,7 +36344,8 @@
    "category": "food",
    "brand": "梅の花テイクアウトショップ",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000333.000079479.html",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/79479/333/79479-333-b9b7e9656f46ab4f549760941605d5ae-2500x2500.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "chunshuitang-2027",
@@ -36493,7 +36576,8 @@
    "category": "cosme",
    "brand": "クリニーク",
    "officialUrl": "https://www.cosme.com/static/feature/dir/hatsuuri/",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://www.cosme.com/upload/save_image/product/00/42/89/42/428942_1.jpg?12150303"
   },
   {
    "id": "atcosme-2027-fas",
@@ -36514,7 +36598,8 @@
    "category": "cosme",
    "brand": "FAS",
    "officialUrl": "https://www.cosme.com/static/feature/dir/hatsuuri/",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://www.cosme.com/upload/save_image/product/00/43/19/06/431906_1.jpg?12041749"
   },
   {
    "id": "atcosme-2027-givenchy",
@@ -36535,7 +36620,8 @@
    "category": "cosme",
    "brand": "ジバンシイ",
    "officialUrl": "https://www.cosme.com/static/feature/dir/hatsuuri/",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://www.cosme.com/upload/save_image/product/00/43/25/30/432530_1.jpg?12041748"
   },
   {
    "id": "atcosme-2027-eucerin",
@@ -36598,7 +36684,8 @@
    "category": "cosme",
    "brand": "江原道",
    "officialUrl": "https://www.cosme.com/static/feature/dir/hatsuuri/",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://www.cosme.com/upload/save_image/product/00/43/19/50/431950_1.jpg?12240304"
   },
   {
    "id": "atcosme-2027-rogergallet",
@@ -36619,7 +36706,8 @@
    "category": "cosme",
    "brand": "ロジェ・ガレ",
    "officialUrl": "https://www.cosme.com/static/feature/dir/hatsuuri/",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://www.cosme.com/upload/save_image/product/00/43/22/60/432260_1.jpg?12240303"
   },
   {
    "id": "atcosme-2027-weleda",
@@ -36682,7 +36770,8 @@
    "category": "cosme",
    "brand": "MARVIS",
    "officialUrl": "https://www.cosme.com/static/feature/dir/hatsuuri/",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://www.cosme.com/upload/save_image/product/00/43/16/90/431690_1.jpg?12041749"
   },
   {
    "id": "atcosme-2027-axxzia",
@@ -36976,7 +37065,8 @@
    "category": "food",
    "brand": "松屋銀座",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000177.000067027.html",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/67027/177/67027-177-ab5837aaa4778e8709fe3a4a272f9431-2000x2000.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "matsuya-2027-yokan",
@@ -37018,7 +37108,8 @@
    "category": "food",
    "brand": "松屋銀座",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000177.000067027.html",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/67027/177/67027-177-bdde6959aabd48c11a83f5dd4388ef57-2000x2000.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "matsuya-2027-kumamoto-beef",
@@ -37039,7 +37130,8 @@
    "category": "food",
    "brand": "松屋銀座",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000177.000067027.html",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/67027/177/67027-177-369915f4721a0ed214ad17012f3f2f5b-2000x2000.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "matsuya-2027-yatsushiro",
@@ -37060,7 +37152,8 @@
    "category": "food",
    "brand": "松屋銀座",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000177.000067027.html",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/67027/177/67027-177-9a25e1d33f0cd49a249846699bc3ee7b-2000x2000.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "matsuya-2027-kumamoto-sake",
@@ -37081,7 +37174,8 @@
    "category": "food",
    "brand": "松屋銀座",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000177.000067027.html",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/67027/177/67027-177-257469faa17cf8a56243726ec024f935-1057x614.jpg?width=1950&height=1350&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "matsuya-2027-tobe",
@@ -37123,7 +37217,8 @@
    "category": "fashion",
    "brand": "松屋銀座",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000177.000067027.html",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/67027/177/67027-177-35cb34c2ed8e23a0e58a98b232b374dc-2000x2000.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "matsuya-2027-mekiki",
@@ -37165,7 +37260,8 @@
    "category": "fashion",
    "brand": "松屋銀座",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000177.000067027.html",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/67027/177/67027-177-88b177a2bae5739601a0785d1cbc5614-2000x2000.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "matsuya-2027-asakusa-deli",
@@ -37186,7 +37282,8 @@
    "category": "food",
    "brand": "松屋浅草",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000177.000067027.html",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/67027/177/67027-177-71787371ab7e4af05de9166a254de72b-3900x2600.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "matsuya-2027-shoemaker",
@@ -37207,7 +37304,8 @@
    "category": "kids",
    "brand": "松屋浅草",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000177.000067027.html",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/67027/177/67027-177-24329f76531f14d6b61019ba7b48fff4-3307x2205.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "matsuya-2027-asakusa-manpuku",
@@ -37228,7 +37326,8 @@
    "category": "other",
    "brand": "松屋浅草",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000177.000067027.html",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/67027/177/67027-177-1e3e050535a9bd305ec62ab8a16fab51-768x702.jpg?width=1950&height=1350&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "azabudai-2027-sembikiya",
@@ -37291,7 +37390,8 @@
    "category": "living",
    "brand": "フラグランツァ",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000461.000048109.html",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/48109/461/48109-461-058c6dc3bbf6dbf69812b249505c4c89-628x416.png?width=1950&height=1350&quality=85&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "azabudai-2027-thann",
@@ -37333,7 +37433,8 @@
    "category": "cosme",
    "brand": "アマン",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000461.000048109.html",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/48109/461/48109-461-1a438418c93a5401b8567e2c4c0a8f15-624x412.png?width=1950&height=1350&quality=85&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "fujibed-2027-bedding3",
@@ -38284,7 +38385,8 @@
    "category": "restaurant",
    "brand": "ニシキヤキッチン",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000241.000079206.html",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/79206/241/79206-241-6223587792bef936bbab4236bebf2d48-700x800.jpg?width=1950&height=1350&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "nishikiya-2027-newyear",
@@ -38305,7 +38407,8 @@
    "category": "restaurant",
    "brand": "ニシキヤキッチン",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000241.000079206.html",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/79206/241/79206-241-7413f99ecc18c649eae5680612b4664a-700x800.jpg?width=1950&height=1350&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "nishikiya-2027-kyukyoku",
@@ -38389,7 +38492,8 @@
    "category": "restaurant",
    "brand": "ニシキヤキッチン",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000243.000079206.html",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/79206/243/79206-243-49e35c6e790920fb2599dd2bb0ec9624-1299x1006.png?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "atcosme-2027-takami",
@@ -38410,7 +38514,8 @@
    "category": "cosme",
    "brand": "タカミ",
    "officialUrl": "https://www.cosme.com/static/feature/dir/hatsuuri/",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://www.cosme.com/upload/save_image/product/00/43/16/66/431666_1.jpg?12050442"
   },
   {
    "id": "atcosme-2027-clarins",
@@ -38431,7 +38536,8 @@
    "category": "cosme",
    "brand": "クラランス",
    "officialUrl": "https://www.cosme.com/static/feature/dir/hatsuuri/",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://www.cosme.com/upload/save_image/product/00/43/25/46/432546_1.jpg?12010301"
   },
   {
    "id": "atcosme-2027-orbis",
@@ -38452,7 +38558,8 @@
    "category": "cosme",
    "brand": "オルビス",
    "officialUrl": "https://www.cosme.com/static/feature/dir/hatsuuri/",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://www.cosme.com/upload/save_image/product/00/42/95/04/429504_1.jpg?12240306"
   },
   {
    "id": "atcosme-2027-saebeaute",
@@ -38515,7 +38622,8 @@
    "category": "cosme",
    "brand": "EMMY JOLIE",
    "officialUrl": "https://www.cosme.com/static/feature/dir/hatsuuri/",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://www.cosme.com/upload/save_image/product/00/43/22/16/432216_1.jpg?12041748"
   },
   {
    "id": "atcosme-2027-nuxe-b",
@@ -38578,7 +38686,8 @@
    "category": "cosme",
    "brand": "SHIRORU",
    "officialUrl": "https://www.cosme.com/static/feature/dir/hatsuuri/",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://www.cosme.com/upload/save_image/product/00/43/19/46/431946_1.jpg?12041748"
   },
   {
    "id": "atcosme-2027-clinique-makeup",
@@ -38746,7 +38855,8 @@
    "category": "fashion",
    "brand": "Cath Kidston",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000643.000004775.html",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/4775/643/4775-643-8c335b01fb93ed8f67a81d2d71935db4-1080x1350.png?format=jpeg&auto=webp&fit=bounds&width=720&height=480"
   },
   {
    "id": "keio-2027-sheep-tailor",
@@ -49878,7 +49988,8 @@
    "category": "sports",
    "brand": null,
    "officialUrl": "https://www.sanfrecce.co.jp/news/goods/13136",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://static.www.sanfrecce.co.jp/images/news/2026/12/1207_01_02.jpg?=v2"
   },
   {
    "id": "sanfrecce-2027-special",
@@ -49899,7 +50010,8 @@
    "category": "sports",
    "brand": null,
    "officialUrl": "https://www.sanfrecce.co.jp/news/goods/13136",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://static.www.sanfrecce.co.jp/images/news/2026/12/1207_01_05.jpg?=v2"
   },
   {
    "id": "sanfrecce-2027-kids",
@@ -50214,7 +50326,8 @@
    "category": "cosme",
    "brand": null,
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000225.000072998.html",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/72998/225/72998-225-2ba806e6948ff0711cc6f215c32208a7-1200x1200.png?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "kvillage-meon-2027-r7-3",
@@ -50235,7 +50348,8 @@
    "category": "cosme",
    "brand": null,
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000225.000072998.html",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/72998/225/72998-225-017c19a6c5ab34721c48898e2e659408-1200x1200.png?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "kvillage-meon-2027-r7-4",
@@ -50256,7 +50370,8 @@
    "category": "cosme",
    "brand": null,
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000225.000072998.html",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/72998/225/72998-225-809eb7e788d1b346b49cdd2f33946938-1200x1200.png?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "kvillage-meon-2027-r7-5",
@@ -50277,7 +50392,8 @@
    "category": "cosme",
    "brand": null,
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000225.000072998.html",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/72998/225/72998-225-bcf9c4b03f35c24577ed41379c7cdfef-1200x1200.png?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "kvillage-meon-2027-r7-6",
@@ -50298,7 +50414,8 @@
    "category": "cosme",
    "brand": null,
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000225.000072998.html",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/72998/225/72998-225-f089f18a95ebf60533861cb45ceb8450-1200x1200.png?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "kvillage-meon-2027-r7-7",
@@ -50319,7 +50436,8 @@
    "category": "cosme",
    "brand": null,
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000225.000072998.html",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/72998/225/72998-225-f713bb1db1be5bc36924044cf594f74b-1200x1200.png?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "portopia-2027-south-suite",
@@ -56186,7 +56304,8 @@
    "category": "digital",
    "brand": "タイガー魔法瓶",
    "officialUrl": "https://www.tiger-corporation.com/ja/jpn/product/lucky-bag2027/",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://www.tiger-corporation.com/contents/feature/campaign/lucky-bag2027/assets/images/bagC.png"
   },
   {
    "id": "tiger-2027-morning",
@@ -56207,7 +56326,8 @@
    "category": "digital",
    "brand": "タイガー魔法瓶",
    "officialUrl": "https://www.tiger-corporation.com/ja/jpn/product/lucky-bag2027/",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://www.tiger-corporation.com/contents/feature/campaign/lucky-bag2027/assets/images/bagD.png"
   },
   {
    "id": "tiger-2027-jisui",
@@ -56228,7 +56348,8 @@
    "category": "digital",
    "brand": "タイガー魔法瓶",
    "officialUrl": "https://www.tiger-corporation.com/ja/jpn/product/lucky-bag2027/",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://www.tiger-corporation.com/contents/feature/campaign/lucky-bag2027/assets/images/bagE.png"
   },
   {
    "id": "tiger-2027-danran",
@@ -56249,7 +56370,8 @@
    "category": "digital",
    "brand": "タイガー魔法瓶",
    "officialUrl": "https://www.tiger-corporation.com/ja/jpn/product/lucky-bag2027/",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://www.tiger-corporation.com/contents/feature/campaign/lucky-bag2027/assets/images/bagF.png"
   },
   {
    "id": "tiger-2027-odekake",
@@ -56270,7 +56392,8 @@
    "category": "digital",
    "brand": "タイガー魔法瓶",
    "officialUrl": "https://www.tiger-corporation.com/ja/jpn/product/lucky-bag2027/",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://www.tiger-corporation.com/contents/feature/campaign/lucky-bag2027/assets/images/bagH.png"
   },
   {
    "id": "tiger-2027-showa",
@@ -56291,7 +56414,8 @@
    "category": "digital",
    "brand": "タイガー魔法瓶",
    "officialUrl": "https://www.tiger-corporation.com/ja/jpn/product/lucky-bag2027/",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://www.tiger-corporation.com/contents/feature/campaign/lucky-bag2027/assets/images/bagI.png"
   },
   {
    "id": "bruno-2027-autocook10",
@@ -56312,7 +56436,8 @@
    "category": "living",
    "brand": "BRUNO",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000224.000090148.html",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/90148/224/90148-224-4070c27061ab14b98984cf48fee5218a-1651x1650.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "bruno-2027-cleaner",
@@ -56333,7 +56458,8 @@
    "category": "living",
    "brand": "BRUNO",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000224.000090148.html",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/90148/224/90148-224-2f4150ed3c8d8d93778d2b6388b8c784-1650x1650.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "bruno-2027-dryer",
@@ -56354,7 +56480,8 @@
    "category": "living",
    "brand": "BRUNO",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000224.000090148.html",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/90148/224/90148-224-81e3b49fa11e8cc7782595b15fade0db-1650x1650.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "bruno-2027-ems",
@@ -56375,7 +56502,8 @@
    "category": "living",
    "brand": "BRUNO",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000224.000090148.html",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/90148/224/90148-224-ed4c57250c4ebfa7fb45247b29bf6b9a-1650x1650.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "bruno-2027-hutte",
@@ -56417,7 +56545,8 @@
    "category": "living",
    "brand": "MILESTO",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000224.000090148.html",
-   "verifiedAt": "2026-12-13"
+   "verifiedAt": "2026-12-13",
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/90148/224/90148-224-25928109d85633e54129037f734ae236-1650x1650.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "odakyu-2027-russellhobbs-10000-1",
@@ -56758,7 +56887,8 @@
    "method": "先着",
    "limitTotal": 10,
    "shipping": null,
-   "receiveEndAt": null
+   "receiveEndAt": null,
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/157222/221/157222-221-aff23589e2a0fa8645f020fc956831be-3900x2925.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "minamichita-beachland-2027-seal-hug",
@@ -56836,7 +56966,8 @@
    "method": "先着",
    "limitTotal": 5,
    "shipping": null,
-   "receiveEndAt": null
+   "receiveEndAt": null,
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/157222/221/157222-221-ce7d942ee4bfe28a58be53d505ca00c9-3900x2600.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "minamichita-beachland-2027-sealion",
@@ -56862,7 +56993,8 @@
    "method": "先着",
    "limitTotal": 5,
    "shipping": null,
-   "receiveEndAt": null
+   "receiveEndAt": null,
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/157222/221/157222-221-d7dc2169541fd7215cb5433b3217fdb9-3900x2925.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "agetenya-2027-fukubukuro",
@@ -57590,7 +57722,8 @@
    "method": null,
    "limitTotal": null,
    "shipping": null,
-   "receiveEndAt": null
+   "receiveEndAt": null,
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/31747/820/31747-820-6b72be592dda42bf7fee700d6b7249d4-650x927.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "gindaco-2027-6000",
@@ -57616,7 +57749,8 @@
    "method": null,
    "limitTotal": null,
    "shipping": null,
-   "receiveEndAt": null
+   "receiveEndAt": null,
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/31747/820/31747-820-3e6c43ec4edc43f1b92d1a023094436c-649x930.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "gaburichicken-2027-sc-kotobuki",
@@ -58032,7 +58166,8 @@
    "method": null,
    "limitTotal": null,
    "shipping": null,
-   "receiveEndAt": null
+   "receiveEndAt": null,
+   "imageUrl": "https://www.crafthearttokai.jp/static/news/2027fukubukuro/images/fukubukuro03.png"
   },
   {
    "id": "wego-2027-kirakira",
@@ -58058,7 +58193,8 @@
    "method": null,
    "limitTotal": null,
    "shipping": null,
-   "receiveEndAt": null
+   "receiveEndAt": null,
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/57274/182/57274-182-b076a732ba5ba26b1312a7f291306a6a-2025x2700.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "wego-2027-fuwafuwa",
@@ -58084,7 +58220,8 @@
    "method": null,
    "limitTotal": null,
    "shipping": null,
-   "receiveEndAt": null
+   "receiveEndAt": null,
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/57274/182/57274-182-2c9267f4349247c2ca379c94ce18a420-2025x2700.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "tomatoonion-2027-fukubukuro",
@@ -58136,7 +58273,8 @@
    "method": null,
    "limitTotal": null,
    "shipping": null,
-   "receiveEndAt": null
+   "receiveEndAt": null,
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/24774/208/24774-208-e4a85b1fa7b2d94597498f62453ff4e2-1040x780.jpg?width=1950&height=1350&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "noseshop-2027-online-newcomer",
@@ -58448,7 +58586,8 @@
    "method": null,
    "limitTotal": null,
    "shipping": null,
-   "receiveEndAt": null
+   "receiveEndAt": null,
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/64061/228/64061-228-bfb0a19706ce62cfaf364f728f15bb1c-1221x870.png?width=1950&height=1350&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "tagosaku-2027-medetai",
@@ -58526,7 +58665,8 @@
    "method": null,
    "limitTotal": null,
    "shipping": null,
-   "receiveEndAt": null
+   "receiveEndAt": null,
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/18863/788/18863-788-3f0f75fdde8818645c07fc2704b77cf4-1000x701.jpg?width=1950&height=1350&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "akachan-2027-yokubari",
@@ -58682,7 +58822,8 @@
    "method": null,
    "limitTotal": null,
    "shipping": null,
-   "receiveEndAt": null
+   "receiveEndAt": null,
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/18863/788/18863-788-a7ab1b23089b45aeb35d416ae8610369-1000x404.jpg?width=1950&height=1350&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "akachan-2027-happy",
@@ -61022,7 +61163,8 @@
    "method": null,
    "limitTotal": null,
    "shipping": null,
-   "receiveEndAt": null
+   "receiveEndAt": null,
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/157689/26/157689-26-9861a391cd30b0a503995c2773e995dc-1920x2560.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "heath-2027-store",
@@ -61308,7 +61450,8 @@
    "method": null,
    "limitTotal": null,
    "shipping": null,
-   "receiveEndAt": null
+   "receiveEndAt": null,
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/18505/4711/18505-4711-55a9afdc1d7d187968e1817f24e532b8-1081x1081.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "freshness-2027-store",
@@ -61386,7 +61529,8 @@
    "method": "先着",
    "limitTotal": 50,
    "shipping": null,
-   "receiveEndAt": null
+   "receiveEndAt": null,
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/61749/57/61749-57-980f24e7c173757b7ff642426d30ad7d-882x882.png?width=1950&height=1350&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "amidaike-2027-namba",
@@ -61438,7 +61582,8 @@
    "method": "先着",
    "limitTotal": 160,
    "shipping": null,
-   "receiveEndAt": null
+   "receiveEndAt": null,
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/61749/57/61749-57-daca8213c6b035613589396a8a771b7e-3900x3120.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "umihaku-hiroshima-2027-fukubukuro",
@@ -62757,7 +62902,8 @@
    "officialUrl": "https://www.birkenstock.com/jp/lucky-bags/",
    "verifiedAt": "2026-12-22",
    "place": "ネット",
-   "method": "先着"
+   "method": "先着",
+   "imageUrl": "https://www.birkenstock.com/on/demandware.static/-/Library-Sites-birkenstock-apac/default/dwf5c04160/flyout/kids/arizona.jpg"
   },
   {
    "id": "birkenstock-2027-boston",
@@ -62803,7 +62949,8 @@
    "officialUrl": "https://www.birkenstock.com/jp/lucky-bags/",
    "verifiedAt": "2026-12-22",
    "place": "ネット",
-   "method": "先着"
+   "method": "先着",
+   "imageUrl": "https://www.birkenstock.com/dw/image/v2/BLTQ_PRD/on/demandware.static/-/Sites-master-catalog-apac/default/dw8f40bc56/1032012/1032012.jpg?sw=490&sh=490&sm=fit&q=65"
   },
   {
    "id": "birkenstock-2027-shoes",
@@ -62826,7 +62973,8 @@
    "officialUrl": "https://www.birkenstock.com/jp/lucky-bags/",
    "verifiedAt": "2026-12-22",
    "place": "ネット",
-   "method": "先着"
+   "method": "先着",
+   "imageUrl": "https://www.birkenstock.com/dw/image/v2/BLTQ_PRD/on/demandware.static/-/Sites-master-catalog-apac/default/dwf8608a25/1031945/1031945.jpg?sw=490&sh=490&sm=fit&q=65"
   },
   {
    "id": "birkenstock-2027-kids",
@@ -63030,7 +63178,8 @@
    "officialUrl": "https://fukubukuro.spashan.jp/",
    "verifiedAt": "2026-12-22",
    "place": "ネット",
-   "method": "先着"
+   "method": "先着",
+   "imageUrl": "https://fukubukuro.spashan.jp/assets/bag10.jpg"
   },
   {
    "id": "spashan-2027-3man",
@@ -63164,7 +63313,8 @@
    "brand": "OSMIC FIRST",
    "officialUrl": "https://osmicfirst.jp/f/fukubukuro2027",
    "verifiedAt": "2026-12-22",
-   "place": "両方"
+   "place": "両方",
+   "imageUrl": "https://osmic.itembox.cloud/item/fukubukuro2027/fk27lp_03.jpg"
   },
   {
    "id": "osmicfirst-2027-3hon",
@@ -63186,7 +63336,8 @@
    "brand": "OSMIC FIRST",
    "officialUrl": "https://osmicfirst.jp/f/fukubukuro2027",
    "verifiedAt": "2026-12-22",
-   "place": "両方"
+   "place": "両方",
+   "imageUrl": "https://osmic.itembox.cloud/item/fukubukuro2027/fk27lp_05.jpg"
   },
   {
    "id": "beyondsweets-2027-l",
@@ -63842,7 +63993,8 @@
    "brand": "VEIMIA",
    "officialUrl": "https://www.veimia.com/pages/26christmas-newyear-sale",
    "verifiedAt": "2026-12-22",
-   "place": "ネット"
+   "place": "ネット",
+   "imageUrl": "https://www.veimia.com/cdn/shop/files/buratoppu-fukubukuro-1.jpg?v=1796368758"
   },
   {
    "id": "veimia-2027-small",
@@ -63886,7 +64038,8 @@
    "brand": "VEIMIA",
    "officialUrl": "https://www.veimia.com/pages/26christmas-newyear-sale",
    "verifiedAt": "2026-12-22",
-   "place": "ネット"
+   "place": "ネット",
+   "imageUrl": "https://www.veimia.com/cdn/shop/files/hoseibura-fukubukuro-1.jpg?v=1796369025"
   },
   {
    "id": "veimia-2027-wasou",
@@ -63908,7 +64061,8 @@
    "brand": "VEIMIA",
    "officialUrl": "https://www.veimia.com/pages/26christmas-newyear-sale",
    "verifiedAt": "2026-12-22",
-   "place": "ネット"
+   "place": "ネット",
+   "imageUrl": "https://www.veimia.com/cdn/shop/files/wasoubura-fukubukuro-1.jpg?v=1796353721"
   },
   {
    "id": "veimia-2027-leggings",
@@ -63952,7 +64106,8 @@
    "brand": "VEIMIA",
    "officialUrl": "https://www.veimia.com/pages/26christmas-newyear-sale",
    "verifiedAt": "2026-12-22",
-   "place": "ネット"
+   "place": "ネット",
+   "imageUrl": "https://www.veimia.com/cdn/shop/files/hoseisitagi-fukubukuro-1.jpg?v=1796364983"
   },
   {
    "id": "purehada-2027-sd",
@@ -64450,7 +64605,8 @@
    "brand": "marcs",
    "officialUrl": "https://marcs.shop/",
    "verifiedAt": "2026-12-22",
-   "place": "ネット"
+   "place": "ネット",
+   "imageUrl": "https://img07.shop-pro.jp/PA01392/731/product/195154144_th.jpg?cmsp_timestamp=20261214192323"
   },
   {
    "id": "marcs-2027-light",
@@ -64516,7 +64672,8 @@
    "brand": "marcs",
    "officialUrl": "https://marcs.shop/",
    "verifiedAt": "2026-12-22",
-   "place": "ネット"
+   "place": "ネット",
+   "imageUrl": "https://img07.shop-pro.jp/PA01392/731/product/195156138_th.jpg?cmsp_timestamp=20261211144726"
   },
   {
    "id": "marcs-2027-giftbox",
@@ -64538,7 +64695,8 @@
    "brand": "marcs",
    "officialUrl": "https://marcs.shop/",
    "verifiedAt": "2026-12-22",
-   "place": "ネット"
+   "place": "ネット",
+   "imageUrl": "https://img07.shop-pro.jp/PA01392/731/product/195117894_th.jpg?cmsp_timestamp=20261214193232"
   },
   {
    "id": "cilabo-2027-kin",
@@ -64561,7 +64719,8 @@
    "officialUrl": "https://www.ci-labo.com/campaign/fukubukuro.html",
    "verifiedAt": "2026-12-22",
    "place": "ネット",
-   "limitTotal": 2000
+   "limitTotal": 2000,
+   "imageUrl": "https://www.ci-labo.com/on/demandware.static/-/Sites-ci-labo-Library/default/dwdda70bce/campaigns/2701/fukubukuro/img/19261201.jpg"
   },
   {
    "id": "cilabo-2027-kin2",
@@ -64676,7 +64835,8 @@
    "officialUrl": "https://www.ci-labo.com/campaign/fukubukuro.html",
    "verifiedAt": "2026-12-22",
    "place": "ネット",
-   "limitTotal": 150
+   "limitTotal": 150,
+   "imageUrl": "https://www.ci-labo.com/on/demandware.static/-/Sites-ci-labo-Library/default/dwdbd458f4/campaigns/2701/fukubukuro/img/18261207.jpg"
   },
   {
    "id": "cilabo-2027-placenta",
@@ -64768,7 +64928,8 @@
    "officialUrl": "https://www.ci-labo.com/campaign/fukubukuro.html",
    "verifiedAt": "2026-12-22",
    "place": "ネット",
-   "limitTotal": 200
+   "limitTotal": 200,
+   "imageUrl": "https://www.ci-labo.com/on/demandware.static/-/Sites-ci-labo-Library/default/dwe9c6b67e/campaigns/2701/fukubukuro/img/19261207.jpg"
   },
   {
    "id": "cilabo-2027-shiwa",
@@ -64883,7 +65044,8 @@
    "officialUrl": "https://www.ci-labo.com/campaign/fukubukuro.html",
    "verifiedAt": "2026-12-22",
    "place": "ネット",
-   "limitTotal": 400
+   "limitTotal": 400,
+   "imageUrl": "https://www.ci-labo.com/on/demandware.static/-/Sites-ci-labo-Library/default/dw02bdc12b/campaigns/2701/fukubukuro/img/19261203.jpg"
   },
   {
    "id": "cilabo-2027-binkan",
@@ -64906,7 +65068,8 @@
    "officialUrl": "https://www.ci-labo.com/campaign/fukubukuro.html",
    "verifiedAt": "2026-12-22",
    "place": "ネット",
-   "limitTotal": 400
+   "limitTotal": 400,
+   "imageUrl": "https://www.ci-labo.com/on/demandware.static/-/Sites-ci-labo-Library/default/dw3803f03c/campaigns/2701/fukubukuro/img/19261205.jpg"
   },
   {
    "id": "cilabo-2027-vc100",
@@ -64929,7 +65092,8 @@
    "officialUrl": "https://www.ci-labo.com/campaign/fukubukuro.html",
    "verifiedAt": "2026-12-22",
    "place": "ネット",
-   "limitTotal": 800
+   "limitTotal": 800,
+   "imageUrl": "https://www.ci-labo.com/on/demandware.static/-/Sites-ci-labo-Library/default/dw800610c1/images/Header/202511/skincare/productLine/nav_productline_vc100line_sp.png"
   },
   {
    "id": "cilabo-2027-vc100l",
@@ -65021,7 +65185,8 @@
    "officialUrl": "https://www.ci-labo.com/campaign/fukubukuro.html",
    "verifiedAt": "2026-12-22",
    "place": "ネット",
-   "limitTotal": 100
+   "limitTotal": 100,
+   "imageUrl": "https://www.ci-labo.com/on/demandware.static/-/Sites-ci-labo-Library/default/dwba15841a/campaigns/2701/fukubukuro/img/19261208.jpg"
   },
   {
    "id": "cilabo-2027-retinol",
@@ -65044,7 +65209,8 @@
    "officialUrl": "https://www.ci-labo.com/campaign/fukubukuro.html",
    "verifiedAt": "2026-12-22",
    "place": "ネット",
-   "limitTotal": 800
+   "limitTotal": 800,
+   "imageUrl": "https://www.ci-labo.com/on/demandware.static/-/Sites-ci-labo-Library/default/dw61fb07c1/campaigns/2701/fukubukuro/img/19261209.jpg"
   },
   {
    "id": "cilabo-2027-donyu",
@@ -65067,7 +65233,8 @@
    "officialUrl": "https://www.ci-labo.com/campaign/fukubukuro.html",
    "verifiedAt": "2026-12-22",
    "place": "ネット",
-   "limitTotal": 700
+   "limitTotal": 700,
+   "imageUrl": "https://www.ci-labo.com/on/demandware.static/-/Sites-ci-labo-Library/default/dw41e1135a/campaigns/2701/fukubukuro/img/19261211.jpg"
   },
   {
    "id": "cilabo-2027-scalp",
@@ -65090,7 +65257,8 @@
    "officialUrl": "https://www.ci-labo.com/campaign/fukubukuro.html",
    "verifiedAt": "2026-12-22",
    "place": "ネット",
-   "limitTotal": 1000
+   "limitTotal": 1000,
+   "imageUrl": "https://www.ci-labo.com/on/demandware.static/-/Sites-ci-labo-Library/default/dw23fce48b/campaigns/2701/fukubukuro/img/19261225.jpg"
   },
   {
    "id": "cilabo-2027-goma",
@@ -71927,7 +72095,8 @@
    "method": "抽選",
    "limitTotal": 1,
    "shipping": null,
-   "receiveEndAt": null
+   "receiveEndAt": null,
+   "imageUrl": "https://www.mitokeisei.co.jp/qjmtv/wp-content/uploads/2026/10/2027_fk_littleb.jpg"
   },
   {
    "id": "mito-keisei-2027-every-littled",
@@ -71953,7 +72122,8 @@
    "method": "抽選",
    "limitTotal": 1,
    "shipping": null,
-   "receiveEndAt": null
+   "receiveEndAt": null,
+   "imageUrl": "https://www.mitokeisei.co.jp/qjmtv/wp-content/uploads/2026/10/2027_fk_every.jpg"
   },
   {
    "id": "mito-keisei-2027-jimny-classic",
@@ -71979,7 +72149,8 @@
    "method": "抽選",
    "limitTotal": 1,
    "shipping": null,
-   "receiveEndAt": null
+   "receiveEndAt": null,
+   "imageUrl": "https://www.mitokeisei.co.jp/qjmtv/wp-content/uploads/2026/10/2027_fk_classic.jpg"
   },
   {
    "id": "mito-keisei-2027-jimny-apio",
@@ -72005,7 +72176,8 @@
    "method": "抽選",
    "limitTotal": 1,
    "shipping": null,
-   "receiveEndAt": null
+   "receiveEndAt": null,
+   "imageUrl": "https://www.mitokeisei.co.jp/qjmtv/wp-content/uploads/2026/10/2027_fk_apio.jpg"
   },
   {
    "id": "mito-keisei-2027-hollyhock",
@@ -72629,7 +72801,8 @@
    "method": null,
    "limitTotal": 3,
    "shipping": null,
-   "receiveEndAt": null
+   "receiveEndAt": null,
+   "imageUrl": "https://www.mitsukoshi.mistore.jp/sendai/shops/other/other_shopnews/newyear/shopnews028/_jcr_content/root/sectioning_235533930/sectioning/sectioning_374231828/sectioning/sectioning/sectioning_119669614/sectioning/sectioning_560113776_1262160303/image.coreimg.jpeg/1796110638293/%E3%82%B9%E3%83%A9%E3%82%A4%E3%83%894.jpeg"
   },
   {
    "id": "mitsukoshi-2027-sendai-gold-shimaenaga",
@@ -74407,7 +74580,8 @@
    "method": null,
    "limitTotal": null,
    "shipping": null,
-   "receiveEndAt": null
+   "receiveEndAt": null,
+   "imageUrl": "https://allheartscompany.com/wp-content/uploads/2026/11/6b4795349a39099c9ce1c37eec2ac107-300x200.jpg"
   },
   {
    "id": "oggi-2027-fukubukuro",
@@ -79393,7 +79567,8 @@
    "category": "sports",
    "brand": "YUMICORE",
    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000079.000052596.html",
-   "verifiedAt": "2026-12-23"
+   "verifiedAt": "2026-12-23",
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/52596/79/52596-79-e41807d72e3caefa78c5d88807fa7d78-3900x1301.png?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
   },
   {
    "id": "syabumaru-2027-set026-092-1",
